@@ -19,10 +19,8 @@ function photo(url,page,caption,credit,index,label){
   return '<div class="visual">'+
     '<img alt="'+esc(caption)+'" src="'+esc(url)+'" loading="eager">'+
     '<div class="photo-fallback" hidden>Photograph unavailable<br><a style="color:white;font:14px DM Sans,Arial,sans-serif" href="'+esc(page)+'" target="_blank" rel="noopener noreferrer">Open original photo ↗</a></div>'+
-    '<span class="photo-kicker">'+esc(label || 'FIELD NOTES / BOLIVIA')+'</span>'+
-    '<span class="photo-number">'+esc(index)+'</span>'+
-    '<div class="photo-footer"><div class="photo-caption">'+esc(caption)+'<br><span style="opacity:.7;font-size:10px">'+esc(credit)+'</span></div>'+
-    '<a class="photo-link" href="'+esc(page)+'" target="_blank" rel="noopener noreferrer" aria-label="Open photograph and licence">Photo source ↗</a></div>'+
+    '<div class="photo-footer"><div class="photo-caption">'+esc(caption)+' · '+esc(credit)+'</div>'+
+    '<a class="photo-link" href="'+esc(page)+'" target="_blank" rel="noopener noreferrer" aria-label="Open photograph and licence">↗</a></div>'+
     '</div>';
 }
 function panel(html){
@@ -33,12 +31,10 @@ function button(text,action,kind){
 }
 function intro(){
   const img=photo(COVER.url,COVER.page,'Mi Teleférico over La Paz','Parallelepiped09 · CC0','00 / 10','AN UNLIKELY FIELD GUIDE');
-  const right='<div class="kicker">THE UNOFFICIAL INTRODUCTION</div>'+
-    '<h1 class="display hero">Welcome<br>to <em>Bolivia.</em></h1>'+
+  const right='<h1 class="display hero">Welcome<br>to <em>Bolivia.</em></h1>'+
     '<p class="dek">A country of improbable things.</p>'+
-    '<p class="lead">A navy without an ocean. Dinosaurs on a cliff. Zebras directing traffic. And that’s barely the beginning.</p>'+
-    '<div class="rule"></div><div class="micro">10 REAL STORIES &nbsp; / &nbsp; 11 REAL PHOTOGRAPHS &nbsp; / &nbsp; ENDLESS CONVERSATIONS</div>'+
-    '<div class="ctas">'+button('Begin the journey <span aria-hidden="true">↗</span>','begin')+button('Explore the chapters →','chapters','text')+'</div>';
+    '<p class="lead">Ten extraordinary stories. Real photographs. And a few questions about your part of the world.</p>'+
+    '<div class="ctas">'+button('Explore Bolivia <span aria-hidden="true">↗</span>','begin')+'</div>';
   return img+panel(right);
 }
 function chapterLabel(n,f,which){
@@ -50,50 +46,40 @@ function fact(n){
   const meta='<div class="inline-meta">'+esc(f.place)+'<span class="sep"></span>'+esc(f.tag)+'</div>';
   let right='';
   if(phase===0){
-    right=chapterLabel(n,f,'THE DISCOVERY')+meta+
-      '<h1 class="display">'+esc(f.title)+'</h1>'+
-      '<div class="rule"></div><p class="prompt">'+esc(f.hook)+'</p>'+
-      '<p class="tease">'+esc(f.tease)+'</p>'+
-      '<div class="ctas">'+button('Reveal the story <span aria-hidden="true">↗</span>','reveal')+'</div>'+
-      '<div class="phase-note">01 / GUESS FIRST · THERE ARE NO WRONG ANSWERS</div>';
+    right='<h1 class="display">'+esc(f.title)+'</h1>'+
+      '<p class="prompt">'+esc(f.hook)+'</p>'+
+      '<div class="ctas">'+button('Reveal the story <span aria-hidden="true">↗</span>','reveal')+'</div>';
   }else if(phase===1){
-    right=chapterLabel(n,f,'THE REVEAL')+
-      '<h1 class="display">'+esc(f.title)+'</h1>'+
+    right='<h1 class="display">'+esc(f.title)+'</h1>'+
       '<p class="story-copy">'+esc(f.story)+'</p>'+
-      '<div class="rule"></div><p class="story-extra">'+esc(f.extra)+'</p>'+
+      '<p class="story-extra">'+esc(f.extra)+'</p>'+
       '<div class="ctas">'+button('Let’s talk about it <span aria-hidden="true">↗</span>','discuss')+
-      button('← Back to the question','clue','text')+'</div>';
+      button('← The question','clue','text')+'</div>';
   }else{
-    right=chapterLabel(n,f,'YOUR TURN')+
-      '<h1 class="display">The <em>conversation.</em></h1>'+
-      '<div class="discuss-block"><div class="discuss-label">LOOK A LITTLE DEEPER</div>'+
+    right='<h1 class="display">Over to <em>you.</em></h1>'+
+      '<div class="discuss-block"><div class="discuss-label">Something to consider</div>'+
       '<p class="discuss-question">'+esc(f.q[qIndex%f.q.length])+'</p></div>'+
-      '<div class="discuss-block"><div class="discuss-label">BACK TO YOUR COUNTRY / CITY</div>'+
+      '<div class="discuss-block"><div class="discuss-label">In your country</div>'+
       '<p class="discuss-question">'+esc(f.home[qIndex%f.home.length])+'</p></div>'+
-      '<div class="vocab-line"><b>Words to keep</b> &nbsp; '+f.words.map(w=>'<b>'+esc(w[0])+'</b> — '+esc(w[1])).join(' &nbsp; · &nbsp; ')+'</div>'+
-      '<div class="ctas">'+button('Another angle <span aria-hidden="true">↻</span>','angle')+
+      '<div class="vocab-line">'+f.words.map(w=>'<b>'+esc(w[0])+'</b> — '+esc(w[1])).join(' &nbsp; · &nbsp; ')+'</div>'+
+      '<div class="ctas">'+button('Another question <span aria-hidden="true">↻</span>','angle')+
       button('← The story','story','text')+'</div>';
   }
   return img+panel(right);
 }
 function ending(){
   const img=photo(COVER.url,COVER.page,'Cable cars above the mountains of La Paz','Parallelepiped09 · CC0','FIN / 10','ONE COUNTRY, A THOUSAND STORIES');
-  const right='<div class="kicker">NOW IT’S YOUR TURN</div>'+
-    '<h1 class="display">Every country has an <em>extraordinary story.</em></h1>'+
-    '<p class="dek">What’s yours?</p>'+
-    '<div class="rule"></div>'+
-    '<div class="discuss-label">A QUESTION FOR YOU</div>'+
+  const right='<h1 class="display">Every country has an <em>extraordinary story.</em></h1>'+
     '<p class="prompt">'+esc(endingQuestions[closingQuestion%endingQuestions.length])+'</p>'+
     '<div class="ctas">'+button('Another question ↻','ending-next')+
-    button('Revisit the stories →','chapters','text')+'</div>'+
-    '<div class="phase-note">END OF THE JOURNEY / THE CONVERSATION CONTINUES</div>';
+    button('Explore the stories →','chapters','text')+'</div>';
   return img+panel(right);
 }
 function render(){
   $('screen').innerHTML=slide===0?intro():slide===total-1?ending():fact(slide);
-  $('pageCount').textContent=String(slide+1).padStart(2,'0')+' / '+String(total).padStart(2,'0');
-  $('pageLabel').textContent=slide===0?'INTRODUCTION':slide===total-1?'THE FINALE':'STORY '+String(slide).padStart(2,'0')+' OF '+FACTS.length;
   $('progressFill').style.width=(100*(slide+1)/total)+'%';
+  $('progress').setAttribute('aria-valuenow',String(slide+1));
+  $('progress').setAttribute('aria-valuetext',String(slide+1)+' of '+total+' slides');
   $('prev').disabled=slide===0;
   $('next').disabled=slide===total-1;
   $('next').textContent=slide===total-2?'Final thoughts →':'Next story →';
