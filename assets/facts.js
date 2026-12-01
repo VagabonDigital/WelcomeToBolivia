@@ -302,16 +302,17 @@ const FACTS=[
         "the natural environment where an animal lives"
       ]
     ],
-    "photo": "pink-river-dolphins-bolivia.webp",
-    "credit": "Good News Dose · original photographer and reuse rights unverified",
+    "photo": "User-selected pink river dolphin photograph",
+    "photoFraming": "mirror",
+    "credit": "User-selected Google image thumbnail · original photographer and location unverified",
     "caption": "Pink river dolphin surfacing.",
     "source": "https://bolivia.conservation.org/concursos/especies-amenazadas/delfin-boliviano-de-rio",
-    "photoUrl": "https://goodnewsdose.com/wp-content/uploads/2026/10/pink-river-dolphins-bolivia.webp",
-    "photoPage": "https://goodnewsdose.com/wp-content/uploads/2026/10/pink-river-dolphins-bolivia.webp",
+    "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyfq6wFfVjMN_tJhpT49gsky5AG-W8WU5c8TgQkY35RSxhJo6EAPW0a2ul&s=10",
+    "photoPage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyfq6wFfVjMN_tJhpT49gsky5AG-W8WU5c8TgQkY35RSxhJo6EAPW0a2ul&s=10",
     "photoFallbackUrl": "assets/photos/dolphin.jpg",
     "photoFallbackPage": "https://commons.wikimedia.org/wiki/File:Inia_geoffrensis_boliviensis_9274062.jpg",
     "photoFallbackCredit": "Ramon and Suzanne Vargas · CC BY-SA 4.0",
-    "displayCaption": "Bolivian river dolphin · Amazon Basin",
+    "displayCaption": "Pink river dolphin · Amazon Basin",
     "photoFallbackCaption": "Bolivian river dolphin · Amazon Basin"
   },
   {

@@ -88,3 +88,6 @@ button:focus-visible,a:focus-visible{outline:3px solid #e49c53;outline-offset:3p
 /* Compact slide position beside the existing progress bar. */
 .progress-group{display:flex;align-items:center;justify-content:center;gap:10px;flex:1;min-width:0}.progress-group .progress{margin:0;min-width:0;flex-shrink:1}.progress-count{font:500 11px 'DM Mono',monospace;color:var(--ink);white-space:nowrap;flex-shrink:0}@media(max-width:540px){.progress-group{gap:6px}.progress-count{font-size:10px}}
 
+
+/* Mirror the selected dolphin photograph without modifying the source. */
+img[data-photo-framing="mirror"]{scale:-1 1}
