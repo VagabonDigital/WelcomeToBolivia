@@ -100,12 +100,15 @@ const FACTS=[
         "to move something into a sloping position"
       ]
     ],
-    "photo": "Cal Orcko fossil tracks 1.jpg",
-    "credit": "John Martin Perry · Wikimedia Commons",
-    "caption": "Real fossil trackways on the steep Cal Orck’o wall.",
+    "photo": "Dino_Wall_Bolivia_-_Hero_Image.webp",
+    "credit": "Photographer and reuse rights unverified · user-selected Contentful image",
+    "caption": "Dinosaur footprints on the steep Cal Orck’o wall near Sucre.",
     "source": "https://www.parquecretacicosucre.com/",
-    "photoUrl": "assets/photos/dinosaurs.jpg",
-    "photoPage": "https://commons.wikimedia.org/wiki/File:Cal_Orcko_fossil_tracks_1.jpg"
+    "photoUrl": "https://images.ctfassets.net/xt1eyv33iu7n/2RiqLg4yr35TaV6hiobaLM/7bf6202df270cc8e250305d617749594/Dino_Wall_Bolivia_-_Hero_Image.webp",
+    "photoPage": "https://images.ctfassets.net/xt1eyv33iu7n/2RiqLg4yr35TaV6hiobaLM/7bf6202df270cc8e250305d617749594/Dino_Wall_Bolivia_-_Hero_Image.webp",
+    "photoFallbackUrl": "assets/photos/dinosaurs.jpg",
+    "photoFallbackPage": "https://commons.wikimedia.org/wiki/File:Cal_Orcko_fossil_tracks_1.jpg",
+    "photoFallbackCredit": "John Martin Perry · Wikimedia Commons"
   },
   {
     "icon": "🦓",
