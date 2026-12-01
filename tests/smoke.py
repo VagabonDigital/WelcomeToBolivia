@@ -47,6 +47,11 @@ def check_layout(width,height,strict_intro=True):
     assert info["titleTop"]>=-1,"Intro title starts above panel"
     assert info["titleBottom"]<=1,"Intro title extends below panel"
     assert info["imageWidth"]>100,"Cover image failed to load"
+    cover = driver.execute_script("""
+      const im=document.querySelector('.visual img');
+      return {source:im.currentSrc, fallback:im.dataset.fallbackAttempted==='1', loaded:im.naturalWidth>100}
+    """)
+    print(f"COVER {width}x{height}: {json.dumps(cover)}",flush=True)
     if strict_intro:
         assert info["panelScroll"]<=3,"Intro requires scrolling on desktop"
     return info
