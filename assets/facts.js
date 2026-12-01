@@ -174,12 +174,15 @@ const FACTS=[
         "at risk of disappearing forever"
       ]
     ],
-    "photo": "Telmatobius culeus VA.jpg",
-    "credit": "Bloopityboop · CC BY-SA 4.0",
-    "caption": "A real Titicaca water frog photographed at an aquarium.",
+    "photo": "1456034456-img.jpg",
+    "credit": "EcoWatch · original photographer and reuse rights unverified",
+    "caption": "Titicaca water frog underwater.",
     "source": "https://www.zsl.org/",
-    "photoUrl": "assets/photos/frog.jpg",
-    "photoPage": "https://commons.wikimedia.org/wiki/File:Telmatobius_culeus_VA.jpg"
+    "photoUrl": "https://www.ecowatch.com/wp-content/uploads/2021/10/1456034456-img.jpg",
+    "photoPage": "https://www.ecowatch.com/wp-content/uploads/2021/10/1456034456-img.jpg",
+    "photoFallbackUrl": "assets/photos/frog.jpg",
+    "photoFallbackPage": "https://commons.wikimedia.org/wiki/File:Telmatobius_culeus_VA.jpg",
+    "photoFallbackCredit": "Bloopityboop · CC BY-SA 4.0"
   },
   {
     "icon": "🪞",
