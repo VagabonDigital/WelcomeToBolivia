@@ -35,7 +35,7 @@ function intro(){
   const img=photo(COVER.url,COVER.page,'Tomarapi church · Nevado Sajama, Bolivia',COVER.credit,'00 / '+FACTS.length,'AN UNLIKELY FIELD GUIDE');
   const right='<h1 class="display hero">Welcome to<br><em>Bolivia.</em></h1>'+
     '<p class="dek">A country of improbable things.</p>'+
-    '<p class="lead">Eleven extraordinary stories. Real photographs. And a few questions about your part of the world.</p>'+
+    '<p class="lead">Eleven extraordinary stories. Remarkable images. And a few questions about your part of the world.</p>'+
     '<div class="ctas">'+button('Explore Bolivia','begin')+'</div>';
   return img+panel(right);
 }
@@ -145,7 +145,7 @@ function initDialogs(){
   });
 }
 function buildPrint(){
-  $('onlyPrint').innerHTML='<div class="printpage"><img src="'+esc(COVER.url)+'" onerror="this.onerror=null;this.src=\'assets/photos/cover.jpg\'" alt=""><div class="printtext"><h2>AN UNLIKELY FIELD GUIDE</h2><h1>Welcome to Bolivia</h1><p>Eleven surprising true stories, real photographs, and interesting questions linking Bolivia to a student’s own city, country and culture.</p><h2>TEACHING FLOW</h2><p>01 · Ask for a prediction</p><p>02 · Reveal the fascinating story</p><p>03 · Explore a question about the student’s world</p></div></div>'+
+  $('onlyPrint').innerHTML='<div class="printpage"><img src="'+esc(COVER.url)+'" onerror="this.onerror=null;this.src=\'assets/photos/cover.jpg\'" alt=""><div class="printtext"><h2>AN UNLIKELY FIELD GUIDE</h2><h1>Welcome to Bolivia</h1><p>Eleven surprising true stories, remarkable images, and interesting questions linking Bolivia to a student’s own city, country and culture.</p><h2>TEACHING FLOW</h2><p>01 · Ask for a prediction</p><p>02 · Reveal the fascinating story</p><p>03 · Explore a question about the student’s world</p></div></div>'+
     FACTS.map((f,i)=>'<div class="printpage"><img src="'+esc(f.photoUrl)+'" alt=""><div class="printtext">'+
     '<h2>'+String(i+1).padStart(2,'0')+' · '+esc(f.tag)+'</h2>'+
     '<h1>'+esc(f.title)+'</h1><p class="pq">GUESS: '+esc(f.hook)+'</p>'+
