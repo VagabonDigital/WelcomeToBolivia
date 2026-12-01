@@ -17,7 +17,7 @@ const endingQuestions=[
 
 const PHOTO_CAPTIONS=[
   'Naval personnel · Ceremonial formation',
-  'Backwards clock · La Paz',
+  'Legislative Palace · Plaza Murillo, La Paz',
   'Dinosaur footprints · Cal Orck’o, Sucre',
   'Cebrita traffic educator · La Paz',
   'Titicaca water frog · Aquarium photograph',
@@ -29,7 +29,7 @@ const PHOTO_CAPTIONS=[
 ];
 function photo(url,page,caption,credit,index,label){
   return '<div class="visual">'+
-    '<img alt="'+esc(caption)+'" src="'+esc(url)+'" loading="eager"'+(url===COVER.url?' data-cover-trial="1"':url===FACTS[0].photoUrl?' data-navy-trial="1"':'')+'>'+
+    '<img alt="'+esc(caption)+'" src="'+esc(url)+'" loading="eager"'+(url===COVER.url?' data-cover-trial="1"':url===FACTS[0].photoUrl?' data-navy-trial="1"':url===FACTS[1].photoUrl?' data-clock-trial="1"':'')+'>'+
     '<div class="photo-fallback" hidden>Photograph unavailable</div>'+
     '<div class="photo-footer"><div class="photo-caption">'+esc(caption)+'</div></div>'+
     '</div>';
@@ -109,6 +109,14 @@ function render(){
         img.src=FACTS[0].photoFallbackUrl;
         const caption=img.parentElement.querySelector('.photo-caption');
         if(caption)caption.textContent='Bolivian Navy · Lake Titicaca';
+        return;
+      }
+      if(img.dataset.clockTrial==='1' && img.dataset.fallbackAttempted!=='1'){
+        img.dataset.fallbackAttempted='1';
+        img.src=FACTS[1].photoFallbackUrl;
+        img.alt='Backwards clock · La Paz';
+        const caption=img.parentElement.querySelector('.photo-caption');
+        if(caption)caption.textContent='Backwards clock · La Paz';
         return;
       }
       img.hidden=true;
