@@ -9,10 +9,10 @@ const phases=Array(FACTS.length).fill(0);
 const questionNumbers=Array(FACTS.length).fill(0);
 let closingQuestion=0;
 const endingQuestions=[
-  'What is one extraordinary place in your country that every visitor should see?',
+  'What story about a place you know would make a visitor want to go there?',
   'What do foreigners often misunderstand about your city or country?',
-  'Which local tradition would completely surprise someone from Bolivia?',
-  'If your country had its own Truth Trap, what would the first question be?'
+  'Which tradition from your own life would you most enjoy sharing with a visitor?',
+  'If you were creating a lesson like this about your country, what surprising story would you tell first?'
 ];
 
 const PHOTO_CAPTIONS=[
@@ -70,7 +70,7 @@ function fact(n){
     right='<h1 class="display">Over to <em>you.</em></h1>'+
       '<div class="discuss-block"><div class="discuss-label">Something to consider</div>'+
       '<p class="discuss-question">'+esc(f.q[qIndex%f.q.length])+'</p></div>'+
-      '<div class="discuss-block"><div class="discuss-label">In your country</div>'+
+      '<div class="discuss-block"><div class="discuss-label">A different angle</div>'+
       '<p class="discuss-question">'+esc(f.home[qIndex%f.home.length])+'</p></div>'+
       '<div class="vocab-line">'+f.words.map(w=>'<b>'+esc(w[0])+'</b> — '+esc(w[1])).join(' &nbsp; · &nbsp; ')+'</div>'+
       '<div class="ctas">'+button('Another question','angle')+
@@ -160,7 +160,7 @@ function buildPrint(){
     '<h1>'+esc(f.title)+'</h1><p class="pq">GUESS: '+esc(f.hook)+'</p>'+
     '<p>'+esc(f.story)+'</p><p>'+esc(f.extra)+'</p><h2>THINK DEEPER</h2>'+
     f.q.map(q=>'<p class="pq">• '+esc(q)+'</p>').join('')+
-    '<h2>BACK TO YOUR COUNTRY</h2>'+f.home.map(q=>'<p class="pq">• '+esc(q)+'</p>').join('')+
+    '<h2>A DIFFERENT ANGLE</h2>'+f.home.map(q=>'<p class="pq">• '+esc(q)+'</p>').join('')+
     '</div></div>').join('');
 }
 $('screen').addEventListener('click',e=>{
