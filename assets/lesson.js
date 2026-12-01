@@ -16,7 +16,7 @@ const endingQuestions=[
 ];
 
 const PHOTO_CAPTIONS=[
-  'Bolivian Navy · Lake Titicaca',
+  'Naval personnel · Ceremonial formation',
   'Backwards clock · La Paz',
   'Dinosaur footprints · Cal Orck’o, Sucre',
   'Cebrita traffic educator · La Paz',
@@ -29,7 +29,7 @@ const PHOTO_CAPTIONS=[
 ];
 function photo(url,page,caption,credit,index,label){
   return '<div class="visual">'+
-    '<img alt="'+esc(caption)+'" src="'+esc(url)+'" loading="eager"'+(url===COVER.url?' data-cover-trial="1"':'')+'>'+
+    '<img alt="'+esc(caption)+'" src="'+esc(url)+'" loading="eager"'+(url===COVER.url?' data-cover-trial="1"':url===FACTS[0].photoUrl?' data-navy-trial="1"':'')+'>'+
     '<div class="photo-fallback" hidden>Photograph unavailable</div>'+
     '<div class="photo-footer"><div class="photo-caption">'+esc(caption)+'</div></div>'+
     '</div>';
@@ -102,6 +102,13 @@ function render(){
         img.src=COVER.fallbackUrl;
         const caption=img.parentElement.querySelector('.photo-caption');
         if(caption)caption.textContent='Mi Teleférico · La Paz, Bolivia';
+        return;
+      }
+      if(img.dataset.navyTrial==='1' && img.dataset.fallbackAttempted!=='1'){
+        img.dataset.fallbackAttempted='1';
+        img.src=FACTS[0].photoFallbackUrl;
+        const caption=img.parentElement.querySelector('.photo-caption');
+        if(caption)caption.textContent='Bolivian Navy · Lake Titicaca';
         return;
       }
       img.hidden=true;
