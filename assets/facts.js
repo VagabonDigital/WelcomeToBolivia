@@ -259,38 +259,41 @@ const FACTS=[
     "photoFallbackCredit": "Jbmurray · CC BY-SA 4.0"
   },
   {
-    "icon": "🗣️",
-    "tag": "IDENTITY / LANGUAGES",
-    "place": "ACROSS BOLIVIA",
-    "title": "One country. Many voices.",
-    "hook": "Take a guess: how many official languages does Bolivia have?",
-    "tease": "The answer is much, much higher than two.",
-    "story": "Bolivia’s 2009 Constitution recognises Spanish and 36 Indigenous languages, including Aymara, Quechua and Guaraní. That does not mean every Bolivian speaks them all; the languages belong to different communities, and some are endangered.",
-    "extra": "This is one of the clearest reminders that a national border does not define a single culture or way of speaking.",
+    "icon": "🤼",
+    "tag": "EL ALTO / CULTURE",
+    "place": "EL ALTO, BOLIVIA",
+    "title": "The flying cholitas",
+    "hook": "What do you think the crowd is cheering for in this extraordinary scene?",
+    "tease": "Traditional dress meets professional wrestling.",
+    "story": "In El Alto, high above La Paz, Indigenous women known as cholitas became stars of professional wrestling in the early 2000s. They leap from the ropes, perform dramatic throws and entertain cheering crowds while wearing traditional layered skirts called polleras. The matches combine choreographed theatre with real athletic skill.",
+    "extra": "For many of the wrestlers, wearing the pollera in the ring is also a celebration of Aymara identity and a way to challenge stereotypes about Indigenous women.",
     "q": [
-      "If you could wake up tomorrow speaking any three languages fluently, which would you choose?",
-      "What word in any language do you simply love the sound of?"
+      "If you became a professional wrestler, what would your stage name be?",
+      "What song would play as you made your spectacular entrance into the ring?"
     ],
     "home": [
-      "What expression in a language you speak is particularly difficult to translate into English?",
-      "If you invented a word for a feeling that has no name, what feeling would you choose?"
+      "Which famous person would you love to see in a wrestling match?",
+      "If you could invent a wild new sport that people would actually pay to watch, what would it be?"
     ],
     "words": [
       [
-        "linguistic diversity",
-        "the variety of languages spoken in a place"
+        "choreographed",
+        "planned and rehearsed movements"
       ],
       [
-        "heritage",
-        "traditions and culture passed between generations"
+        "stereotype",
+        "a fixed and often unfair idea about a group of people"
       ]
     ],
-    "photo": "Mujeres aymaras en Comanche (1).jpg",
-    "credit": "Carlillasa · CC BY-SA 4.0",
-    "caption": "Aymara community members in La Paz Department (illustrative photograph).",
-    "source": "https://www.oas.org/dil/esp/Constitucion_Bolivia.pdf",
-    "photoUrl": "assets/photos/languages.jpg",
-    "photoPage": "https://commons.wikimedia.org/wiki/File:Mujeres_aymaras_en_Comanche_%281%29.jpg"
+    "photo": "2-CholitasLuchadoras.jpg",
+    "credit": "Terra Alta Bolivia · original photographer and reuse rights unverified",
+    "caption": "Cholita wrestlers performing in El Alto, Bolivia.",
+    "source": "https://www.nationalgeographic.com/culture/article/flying-cholitas-indigenous-women-bolivia-wrestling",
+    "photoUrl": "https://i0.wp.com/terraaltabolivia.com/wp-content/uploads/2026/07/2-CholitasLuchadoras.jpg?fit=1600%2C1066&quality=72&ssl=1",
+    "photoPage": "https://terraaltabolivia.com/en/guias/cholitas-wrestlers-history-where-to-watch/",
+    "photoFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Cholita_wrestling_in_El_Alto.jpg",
+    "photoFallbackPage": "https://commons.wikimedia.org/wiki/File:Cholita_wrestling_in_El_Alto.jpg",
+    "photoFallbackCredit": "Néstor Lacle · CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/"
   },
   {
     "icon": "🐬",
