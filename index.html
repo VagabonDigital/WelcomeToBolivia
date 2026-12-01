@@ -19,8 +19,8 @@
       <span class="brand-sub">World Stories</span>
     </a>
     <div class="right">
-      <button class="utility" id="indexBtn">Chapters <span aria-hidden="true">⌄</span></button>
-      <button class="utility" id="fullBtn" title="Toggle full screen" aria-label="Toggle full screen"><span class="symbol">⛶</span></button>
+      <button class="utility" id="indexBtn" aria-haspopup="dialog">Chapters <svg class="chevron" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button class="utility icon-utility" id="fullBtn" title="Toggle full screen" aria-label="Toggle full screen"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M21 16v3a2 2 0 0 1-2 2h-3M3 16v3a2 2 0 0 0 2 2h3"/></svg></button>
     </div>
   </header>
 
@@ -31,9 +31,9 @@
   </main>
 
   <footer class="footer">
-    <button class="footer-nav" id="prev" disabled>← Previous</button>
+    <button class="footer-nav" id="prev" disabled>Previous</button>
     <div class="progress" id="progress" role="progressbar" aria-label="Lesson progress" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><span id="progressFill" style="width:8.3%"></span></div>
-    <button class="footer-nav next" id="next">Next story →</button>
+    <button class="footer-nav next" id="next">Next story</button>
   </footer>
 </div>
 
@@ -45,7 +45,7 @@
     <p>Work through the journey, or open whichever story sparks the best conversation.</p>
     <div class="chapter-list" id="chaptersList"></div>
     <div class="modal-tools">
-      <button class="text-button" id="printBtn">Print or save as PDF ↗</button>
+      <button class="text-button" id="printBtn">Print or save as PDF</button>
     </div>
   </div>
 </div>
