@@ -322,12 +322,15 @@ const FACTS=[
         "the natural environment where an animal lives"
       ]
     ],
-    "photo": "Inia geoffrensis boliviensis 9274062.jpg",
-    "credit": "Ramon and Suzanne Vargas · CC BY-SA 4.0",
-    "caption": "A genuine Bolivian river dolphin in its river habitat.",
+    "photo": "pink-river-dolphins-bolivia.webp",
+    "credit": "Good News Dose · original photographer and reuse rights unverified",
+    "caption": "Pink river dolphin surfacing.",
     "source": "https://bolivia.conservation.org/concursos/especies-amenazadas/delfin-boliviano-de-rio",
-    "photoUrl": "assets/photos/dolphin.jpg",
-    "photoPage": "https://commons.wikimedia.org/wiki/File:Inia_geoffrensis_boliviensis_9274062.jpg"
+    "photoUrl": "https://goodnewsdose.com/wp-content/uploads/2026/10/pink-river-dolphins-bolivia.webp",
+    "photoPage": "https://goodnewsdose.com/wp-content/uploads/2026/10/pink-river-dolphins-bolivia.webp",
+    "photoFallbackUrl": "assets/photos/dolphin.jpg",
+    "photoFallbackPage": "https://commons.wikimedia.org/wiki/File:Inia_geoffrensis_boliviensis_9274062.jpg",
+    "photoFallbackCredit": "Ramon and Suzanne Vargas · CC BY-SA 4.0"
   },
   {
     "icon": "🗿",
