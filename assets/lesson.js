@@ -17,7 +17,7 @@ const endingQuestions=[
 
 function photo(url,page,caption,credit,index,label){
   return '<div class="visual">'+
-    '<img alt="'+esc(caption)+'" src="'+esc(url)+'" loading="eager">'+
+    '<img alt="'+esc(caption)+'" src="'+esc(url)+'" loading="eager"'+(url===COVER.url?' data-cover-trial="1"':'')+'>'+
     '<div class="photo-fallback" hidden>Photograph unavailable<br><a style="color:white;font:14px DM Sans,Arial,sans-serif" href="'+esc(page)+'" target="_blank" rel="noopener noreferrer">Open original photo ↗</a></div>'+
     '<div class="photo-footer"><div class="photo-caption">'+esc(caption)+' · '+esc(credit)+'</div>'+
     '<a class="photo-link" href="'+esc(page)+'" target="_blank" rel="noopener noreferrer" aria-label="Open photograph and licence">↗</a></div>'+
@@ -30,7 +30,7 @@ function button(text,action,kind){
   return '<button class="'+(kind==='text'?'text-button':'primary')+'" data-action="'+esc(action)+'">'+text+'</button>';
 }
 function intro(){
-  const img=photo(COVER.url,COVER.page,'Mi Teleférico over La Paz','Parallelepiped09 · CC0','00 / 10','AN UNLIKELY FIELD GUIDE');
+  const img=photo(COVER.url,COVER.page,'La Paz, Bolivia',COVER.credit,'00 / 10','AN UNLIKELY FIELD GUIDE');
   const right='<h1 class="display hero">Welcome<br>to <em>Bolivia.</em></h1>'+
     '<p class="dek">A country of improbable things.</p>'+
     '<p class="lead">Ten extraordinary stories. Real photographs. And a few questions about your part of the world.</p>'+
@@ -68,7 +68,7 @@ function fact(n){
   return img+panel(right);
 }
 function ending(){
-  const img=photo(COVER.url,COVER.page,'Cable cars above the mountains of La Paz','Parallelepiped09 · CC0','FIN / 10','ONE COUNTRY, A THOUSAND STORIES');
+  const img=photo(COVER.fallbackUrl,COVER.fallbackPage,'Cable cars above the mountains of La Paz',COVER.fallbackCredit,'FIN / 10','ONE COUNTRY, A THOUSAND STORIES');
   const right='<h1 class="display">Every country has an <em>extraordinary story.</em></h1>'+
     '<p class="prompt">'+esc(endingQuestions[closingQuestion%endingQuestions.length])+'</p>'+
     '<div class="ctas">'+button('Another question ↻','ending-next')+
@@ -86,10 +86,19 @@ function render(){
   $('next').textContent=slide===total-2?'Final thoughts →':'Next story →';
   $('screen').querySelectorAll('.visual img').forEach(img=>{
     img.addEventListener('error',()=>{
+      if(img.dataset.coverTrial==='1' && img.dataset.fallbackAttempted!=='1'){
+        img.dataset.fallbackAttempted='1';
+        img.src=COVER.fallbackUrl;
+        const caption=img.parentElement.querySelector('.photo-caption');
+        if(caption)caption.textContent='Mi Teleférico over La Paz · '+COVER.fallbackCredit;
+        const link=img.parentElement.querySelector('.photo-link');
+        if(link)link.href=COVER.fallbackPage;
+        return;
+      }
       img.hidden=true;
       const fallback=img.parentElement.querySelector('.photo-fallback');
       if(fallback)fallback.hidden=false;
-    },{once:true});
+    });
   });
 }
 function go(n){
@@ -121,7 +130,7 @@ function initDialogs(){
     FACTS.map((f,i)=>'<button data-slide="'+(i+1)+'"><span class="no">'+String(i+1).padStart(2,'0')+'</span>'+esc(f.title)+'</button>').join('')+
     '<button data-slide="'+(total-1)+'"><span class="no">11</span> Your extraordinary story</button>';
   $('creditsList').innerHTML=
-    '<div class="credit-row"><b>Cover:</b> Mi Teleférico — Parallelepiped09 · CC0. <a target="_blank" rel="noopener noreferrer" href="'+esc(COVER.page)+'">Original & licence ↗</a></div>'+
+    '<div class="credit-row"><b>Intro photo trial:</b> Airbnb-hosted image; photographer and reuse rights not verified. <a target="_blank" rel="noopener noreferrer" href="'+esc(COVER.page)+'">Source ↗</a>. If unavailable, the lesson shows the original photograph by '+esc(COVER.fallbackCredit)+' (<a target="_blank" rel="noopener noreferrer" href="'+esc(COVER.fallbackPage)+'">licence ↗</a>).</div>'+
     FACTS.map((f,i)=>'<div class="credit-row"><b>'+String(i+1).padStart(2,'0')+'. '+esc(f.title)+':</b> '+esc(f.credit)+'. <a target="_blank" rel="noopener noreferrer" href="'+esc(f.photoPage)+'">Original & licence ↗</a></div>').join('');
   document.querySelectorAll('.drawer').forEach(dialog=>{
     dialog.addEventListener('click',e=>{
@@ -132,7 +141,7 @@ function initDialogs(){
   });
 }
 function buildPrint(){
-  $('onlyPrint').innerHTML='<div class="printpage"><img src="'+esc(COVER.url)+'" alt=""><div class="printtext"><h2>AN UNLIKELY FIELD GUIDE</h2><h1>Welcome to Bolivia</h1><p>Ten surprising true stories, real photographs, and interesting questions linking Bolivia to a student’s own city, country and culture.</p><h2>TEACHING FLOW</h2><p>01 · Ask for a prediction</p><p>02 · Reveal the fascinating story</p><p>03 · Explore a question about the student’s world</p></div></div>'+
+  $('onlyPrint').innerHTML='<div class="printpage"><img src="'+esc(COVER.url)+'" onerror="this.onerror=null;this.src=\'assets/photos/cover.jpg\'" alt=""><div class="printtext"><h2>AN UNLIKELY FIELD GUIDE</h2><h1>Welcome to Bolivia</h1><p>Ten surprising true stories, real photographs, and interesting questions linking Bolivia to a student’s own city, country and culture.</p><h2>TEACHING FLOW</h2><p>01 · Ask for a prediction</p><p>02 · Reveal the fascinating story</p><p>03 · Explore a question about the student’s world</p></div></div>'+
     FACTS.map((f,i)=>'<div class="printpage"><img src="'+esc(f.photoUrl)+'" alt=""><div class="printtext">'+
     '<h2>'+String(i+1).padStart(2,'0')+' · '+esc(f.tag)+'</h2>'+
     '<h1>'+esc(f.title)+'</h1><p class="pq">GUESS: '+esc(f.hook)+'</p>'+
