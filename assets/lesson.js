@@ -15,22 +15,11 @@ const endingQuestions=[
   "If you could take me on a mystery tour of a place you know well, where would we end up?"
 ];
 
-const PHOTO_CAPTIONS=[
-  'Naval personnel · Ceremonial formation',
-  'Legislative Palace · Plaza Murillo, La Paz',
-  'Dinosaur footprints · Cal Orck’o, Sucre',
-  'Cebrita traffic educator · La Paz',
-  'Titicaca water frog · Aquarium photograph',
-  'Salar de Uyuni · Potosí Department',
-  'Mining landscape · location unverified',
-  'Cholita wrestling · El Alto, Bolivia',
-  'Bolivian river dolphin · Amazon Basin',
-  'Gate of the Sun · Tiwanaku',
-  'Mi Teleférico · La Paz, Bolivia'
-];
 function photo(url,page,caption,credit,index,label){
+  const source=url===COVER.url?{photoFallbackUrl:COVER.fallbackUrl,photoFallbackCaption:'Mi Teleférico · La Paz, Bolivia'}:FACTS.find(f=>f.photoUrl===url);
+  const fallback=source?.photoFallbackUrl?' data-fallback-url="'+esc(source.photoFallbackUrl)+'" data-fallback-caption="'+esc(source.photoFallbackCaption||caption)+'"':'';
   return '<div class="visual">'+
-    '<img alt="'+esc(caption)+'" src="'+esc(url)+'" loading="eager"'+(url===COVER.url?' data-cover-trial="1"':url===FACTS[0].photoUrl?' data-navy-trial="1"':url===FACTS[1].photoUrl?' data-clock-trial="1"':url===FACTS[2].photoUrl?' data-dino-trial="1"':url===FACTS[3].photoUrl?' data-zebra-trial="1"':url===FACTS[10].photoUrl?' data-teleferico-trial="1"':url===FACTS[4].photoUrl?' data-frog-trial="1"':url===FACTS[5].photoUrl?' data-salar-trial="1"':url===FACTS[6].photoUrl?' data-potosi-trial="1"':url===FACTS[7].photoUrl?' data-cholita-trial="1"':url===FACTS[8].photoUrl?' data-dolphin-trial="1"':'')+'>'+
+    '<img alt="'+esc(caption)+'" src="'+esc(url)+'" loading="eager"'+fallback+'>'+
     '<div class="photo-fallback" hidden>Photograph unavailable</div>'+
     '<div class="photo-footer"><div class="photo-caption">'+esc(caption)+'</div></div>'+
     '</div>';
@@ -54,7 +43,7 @@ function chapterLabel(n,f,which){
 }
 function fact(n){
   const f=FACTS[n-1],phase=phases[n-1],qIndex=questionNumbers[n-1];
-  const img=photo(f.photoUrl,f.photoPage,PHOTO_CAPTIONS[n-1],f.credit,String(n).padStart(2,'0')+' / '+FACTS.length,f.place);
+  const img=photo(f.photoUrl,f.photoPage,f.displayCaption||f.caption,f.credit,String(n).padStart(2,'0')+' / '+FACTS.length,f.place);
   const meta='<div class="inline-meta">'+esc(f.place)+'<span class="sep"></span>'+esc(f.tag)+'</div>';
   let right='';
   if(phase===0){
@@ -99,76 +88,22 @@ function render(){
   $('next').disabled=slide===total-1;
   $('next').textContent=slide===total-2?'Final thoughts':'Next story';
   $('screen').querySelectorAll('.visual img').forEach(img=>{
-    img.addEventListener('error',()=>{
-      if(img.dataset.coverTrial==='1' && img.dataset.fallbackAttempted!=='1'){
+    const handleError=()=>{
+      if(img.dataset.fallbackUrl && img.dataset.fallbackAttempted!=='1'){
         img.dataset.fallbackAttempted='1';
-        img.src=COVER.fallbackUrl;
+        const text=img.dataset.fallbackCaption;
+        img.alt=text;
         const caption=img.parentElement.querySelector('.photo-caption');
-        if(caption)caption.textContent='Mi Teleférico · La Paz, Bolivia';
-        return;
-      }
-      if(img.dataset.navyTrial==='1' && img.dataset.fallbackAttempted!=='1'){
-        img.dataset.fallbackAttempted='1';
-        img.src=FACTS[0].photoFallbackUrl;
-        const caption=img.parentElement.querySelector('.photo-caption');
-        if(caption)caption.textContent='Bolivian Navy · Lake Titicaca';
-        return;
-      }
-      if(img.dataset.clockTrial==='1' && img.dataset.fallbackAttempted!=='1'){
-        img.dataset.fallbackAttempted='1';
-        img.src=FACTS[1].photoFallbackUrl;
-        img.alt='Backwards clock · La Paz';
-        const caption=img.parentElement.querySelector('.photo-caption');
-        if(caption)caption.textContent='Backwards clock · La Paz';
-        return;
-      }
-      if(img.dataset.dinoTrial==='1' && img.dataset.fallbackAttempted!=='1'){
-        img.dataset.fallbackAttempted='1';
-        img.src=FACTS[2].photoFallbackUrl;
-        return;
-      }
-      if(img.dataset.zebraTrial==='1' && img.dataset.fallbackAttempted!=='1'){
-        img.dataset.fallbackAttempted='1';
-        img.src=FACTS[3].photoFallbackUrl;
-        return;
-      }
-      if(img.dataset.telefericoTrial==='1' && img.dataset.fallbackAttempted!=='1'){
-        img.dataset.fallbackAttempted='1';
-        img.src=FACTS[10].photoFallbackUrl;
-        return;
-      }
-      if(img.dataset.frogTrial==='1' && img.dataset.fallbackAttempted!=='1'){
-        img.dataset.fallbackAttempted='1';
-        img.src=FACTS[4].photoFallbackUrl;
-        return;
-      }
-      if(img.dataset.salarTrial==='1' && img.dataset.fallbackAttempted!=='1'){
-        img.dataset.fallbackAttempted='1';
-        img.src=FACTS[5].photoFallbackUrl;
-        return;
-      }
-      if(img.dataset.potosiTrial==='1' && img.dataset.fallbackAttempted!=='1'){
-        img.dataset.fallbackAttempted='1';
-        img.src=FACTS[6].photoFallbackUrl;
-        img.alt='Cerro Rico · Potosí';
-        const caption=img.parentElement.querySelector('.photo-caption');
-        if(caption)caption.textContent='Cerro Rico · Potosí';
-        return;
-      }
-      if(img.dataset.cholitaTrial==='1' && img.dataset.fallbackAttempted!=='1'){
-        img.dataset.fallbackAttempted='1';
-        img.src=FACTS[7].photoFallbackUrl;
-        return;
-      }
-      if(img.dataset.dolphinTrial==='1' && img.dataset.fallbackAttempted!=='1'){
-        img.dataset.fallbackAttempted='1';
-        img.src=FACTS[8].photoFallbackUrl;
+        if(caption)caption.textContent=text;
+        img.src=img.dataset.fallbackUrl;
         return;
       }
       img.hidden=true;
       const fallback=img.parentElement.querySelector('.photo-fallback');
       if(fallback)fallback.hidden=false;
-    });
+    };
+    img.addEventListener('error',handleError);
+    if(img.complete && !img.naturalWidth)handleError();
   });
 }
 function go(n){

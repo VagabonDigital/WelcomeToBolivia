@@ -91,13 +91,23 @@ try:
     assert driver.execute_script("return slide")==5,"Chapter navigation failed"
     photo_fails=[]
     fact_count=driver.execute_script("return FACTS.length")
-    assert fact_count==11, "New cable car chapter missing"
+    assert fact_count==11, "Expected eleven stories"
+    expected_order=["The place where you walk through the sky","The flying cholitas","The city that commutes through the clouds","The vertical dinosaur highway","The frog wearing a baggy suit","The navy with no ocean","The zebra crossing… with actual zebras","Pink dolphins in a landlocked country","The clock that went backwards","The civilisation before the Incas","The mountain that changed global history"]
+    assert driver.execute_script("return FACTS.map(f=>f.title)")==expected_order,"Story order changed"
+    assert driver.execute_script("return Array.from(document.querySelectorAll('#chaptersList [data-slide]')).slice(1,-1).map(b=>b.textContent.trim().replace(/^\\d+\\s*/,''))")==expected_order,"Chapter menu out of order"
+    assert driver.execute_script("return Array.from(document.querySelectorAll('#onlyPrint .printpage h1')).slice(1).map(h=>h.textContent)")==expected_order,"Print order incorrect"
     for i in range(1,fact_count+1):
         driver.execute_script("go(arguments[0])",i)
         wait.until(lambda d:d.execute_script("return document.querySelector('.visual img').complete"))
         natural=driver.execute_script("return document.querySelector('.visual img').naturalWidth")
+        assert driver.execute_script("return document.querySelector('.panel .display').textContent")==expected_order[i-1], "Wrong story rendered"
+        assert driver.execute_script("""
+            const f=FACTS[slide-1], im=document.querySelector('.visual img');
+            const expected=im.dataset.fallbackAttempted==='1'?f.photoFallbackCaption:f.displayCaption;
+            return document.querySelector('.photo-caption').textContent===expected;
+        """), "Wrong photo caption"
         if i==1:
-            print("NAVY IMAGE:",json.dumps(driver.execute_script("""
+            print("OPENING STORY IMAGE:",json.dumps(driver.execute_script("""
               const im=document.querySelector('.visual img');
               return {source:im.currentSrc, fallback:im.dataset.fallbackAttempted==='1', naturalWidth:im.naturalWidth}
             """)),flush=True)
@@ -105,11 +115,13 @@ try:
     assert not photo_fails,f"Photo failures: {photo_fails}"
     assert driver.execute_script("return document.querySelectorAll('#onlyPrint .printpage').length")==fact_count+1,"Print pages missing"
     assert driver.execute_script("return document.querySelectorAll('#chaptersList [data-slide]').length")==fact_count+2,"Chapter entries missing"
+    driver.execute_script("go(FACTS.findIndex(f=>f.title==='The city that commutes through the clouds')+1)")
     assert driver.execute_script("return document.querySelector('.panel .display').textContent")=="The city that commutes through the clouds"
     driver.execute_script("document.querySelector('[data-action=reveal]').click()")
     assert "Guinness" in driver.execute_script("return document.querySelector('.story-copy').textContent")
     driver.execute_script("document.querySelector('[data-action=discuss]').click()")
-    assert driver.execute_script("return phases[FACTS.length-1]")==2
+    assert driver.execute_script("return phases[slide-1]")==2
+    driver.execute_script("go(FACTS.length)")
     driver.execute_script("document.querySelector('#next').click()")
     assert driver.execute_script("return document.querySelector('#screen').dataset.phase")=="ending"
     assert driver.execute_script("return document.querySelector('#progress').getAttribute('aria-valuemax')")==str(fact_count+2)
