@@ -96,8 +96,9 @@ try:
     assert driver.execute_script("return FACTS.map(f=>f.title)")==expected_order,"Story order changed"
     assert driver.execute_script("return Array.from(document.querySelectorAll('#chaptersList [data-slide]')).slice(1,-1).map(b=>b.textContent.trim().replace(/^\\d+\\s*/,''))")==expected_order,"Chapter menu out of order"
     assert driver.execute_script("return Array.from(document.querySelectorAll('#onlyPrint .printpage h1')).slice(1).map(h=>h.textContent)")==expected_order,"Print order incorrect"
+    # Start each story in clue mode; earlier interaction checks leave story one in discussion mode.
     for i in range(1,fact_count+1):
-        driver.execute_script("go(arguments[0])",i)
+        driver.execute_script("phases[arguments[0]-1]=0; go(arguments[0])",i)
         wait.until(lambda d:d.execute_script("return document.querySelector('.visual img').complete"))
         natural=driver.execute_script("return document.querySelector('.visual img').naturalWidth")
         assert driver.execute_script("return document.querySelector('.panel .display').textContent")==expected_order[i-1], "Wrong story rendered"
