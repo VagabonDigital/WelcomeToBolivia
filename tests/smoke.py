@@ -90,7 +90,9 @@ try:
     driver.execute_script("document.querySelector('[data-slide=\"5\"]').click()")
     assert driver.execute_script("return slide")==5,"Chapter navigation failed"
     photo_fails=[]
-    for i in range(1,11):
+    fact_count=driver.execute_script("return FACTS.length")
+    assert fact_count==11, "New cable car chapter missing"
+    for i in range(1,fact_count+1):
         driver.execute_script("go(arguments[0])",i)
         wait.until(lambda d:d.execute_script("return document.querySelector('.visual img').complete"))
         natural=driver.execute_script("return document.querySelector('.visual img').naturalWidth")
@@ -101,7 +103,17 @@ try:
             """)),flush=True)
         if natural<100:photo_fails.append(i)
     assert not photo_fails,f"Photo failures: {photo_fails}"
-    assert driver.execute_script("return document.querySelectorAll('#onlyPrint .printpage').length")==11,"Print pages missing"
+    assert driver.execute_script("return document.querySelectorAll('#onlyPrint .printpage').length")==fact_count+1,"Print pages missing"
+    assert driver.execute_script("return document.querySelectorAll('#chaptersList [data-slide]').length")==fact_count+2,"Chapter entries missing"
+    assert driver.execute_script("return document.querySelector('.panel .display').textContent")=="The city that commutes through the clouds"
+    driver.execute_script("document.querySelector('[data-action=reveal]').click()")
+    assert "Guinness" in driver.execute_script("return document.querySelector('.story-copy').textContent")
+    driver.execute_script("document.querySelector('[data-action=discuss]').click()")
+    assert driver.execute_script("return phases[FACTS.length-1]")==2
+    driver.execute_script("document.querySelector('#next').click()")
+    assert driver.execute_script("return document.querySelector('#screen').dataset.phase")=="ending"
+    assert driver.execute_script("return document.querySelector('#progress').getAttribute('aria-valuemax')")==str(fact_count+2)
+    assert driver.execute_script("return document.querySelector('#progressCount').textContent")==f"{fact_count+2} / {fact_count+2}"
     print("PASS: two-line intro, aligned chevron, readable story type, 4 viewports, all photographs, reveal, discuss, questions, chapter navigation and print.",flush=True)
 finally:
     driver.quit()

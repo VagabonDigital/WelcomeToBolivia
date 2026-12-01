@@ -350,6 +350,43 @@ const FACTS=[
     "source": "https://whc.unesco.org/en/list/567/",
     "photoUrl": "assets/photos/tiwanaku.jpg",
     "photoPage": "https://commons.wikimedia.org/wiki/File:Puerta_del_Sol%2C_Tiwanaku.jpg"
+  },
+  {
+    "icon": "🚡",
+    "tag": "LA PAZ / CITY LIFE",
+    "place": "LA PAZ + EL ALTO",
+    "title": "The city that commutes through the clouds",
+    "hook": "What if your morning commute involved flying over an entire city?",
+    "tease": "Here, cable cars are everyday public transport.",
+    "story": "Mi Teleférico opened in 2014, linking La Paz and El Alto above steep hillsides and busy streets. With ten colour-coded lines and more than 30 kilometres of cable, it holds the Guinness World Record for the largest public-transit cable car network. For many residents, a ride high above the city is simply part of getting to work or school.",
+    "extra": "The cabins offer a spectacular view of the city and the Andes — without needing to be a tourist.",
+    "q": [
+      "If you could build a cable car from your front door to anywhere in your city, where would it go?",
+      "Would you rather travel to work by cable car, boat or hot-air balloon?"
+    ],
+    "home": [
+      "Who would you love to share a cable car with for an hour?",
+      "If you could design your own cable car cabin, what would it look like inside?"
+    ],
+    "words": [
+      [
+        "commute",
+        "the regular journey between home and work or school"
+      ],
+      [
+        "gondola",
+        "a cabin that carries people along a suspended cable"
+      ]
+    ],
+    "photo": "User-selected Mi Teleférico photograph",
+    "credit": "Google image thumbnail · original photographer and reuse rights unverified",
+    "caption": "Mi Teleférico above La Paz, Bolivia.",
+    "source": "https://www.guinnessworldrecords.com/world-records/451860-largest-public-transit-cable-car-network",
+    "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQooQEQcP338MnEwHr4lJ8gy7PZyaIc5HUQStqgZ6QYXfRRAPAjOyLYqm7a&s=10",
+    "photoPage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQooQEQcP338MnEwHr4lJ8gy7PZyaIc5HUQStqgZ6QYXfRRAPAjOyLYqm7a&s=10",
+    "photoFallbackUrl": "assets/photos/cover.jpg",
+    "photoFallbackPage": "https://commons.wikimedia.org/wiki/File:Mi_Telef%C3%A9rico%2C_La_Paz%2C_Bolivia_%28cropped%29.jpg",
+    "photoFallbackCredit": "Parallelepiped09 · CC0"
   }
 ];
 const COVER={

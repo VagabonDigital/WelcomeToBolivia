@@ -25,11 +25,12 @@ const PHOTO_CAPTIONS=[
   'Cerro Rico · Potosí',
   'Aymara community · La Paz Department',
   'Bolivian river dolphin · Amazon Basin',
-  'Gate of the Sun · Tiwanaku'
+  'Gate of the Sun · Tiwanaku',
+  'Mi Teleférico · La Paz, Bolivia'
 ];
 function photo(url,page,caption,credit,index,label){
   return '<div class="visual">'+
-    '<img alt="'+esc(caption)+'" src="'+esc(url)+'" loading="eager"'+(url===COVER.url?' data-cover-trial="1"':url===FACTS[0].photoUrl?' data-navy-trial="1"':url===FACTS[1].photoUrl?' data-clock-trial="1"':url===FACTS[2].photoUrl?' data-dino-trial="1"':url===FACTS[3].photoUrl?' data-zebra-trial="1"':'')+'>'+
+    '<img alt="'+esc(caption)+'" src="'+esc(url)+'" loading="eager"'+(url===COVER.url?' data-cover-trial="1"':url===FACTS[0].photoUrl?' data-navy-trial="1"':url===FACTS[1].photoUrl?' data-clock-trial="1"':url===FACTS[2].photoUrl?' data-dino-trial="1"':url===FACTS[3].photoUrl?' data-zebra-trial="1"':url===FACTS[10].photoUrl?' data-teleferico-trial="1"':'')+'>'+
     '<div class="photo-fallback" hidden>Photograph unavailable</div>'+
     '<div class="photo-footer"><div class="photo-caption">'+esc(caption)+'</div></div>'+
     '</div>';
@@ -41,19 +42,19 @@ function button(text,action,kind){
   return '<button class="'+(kind==='text'?'text-button':'primary')+'" data-action="'+esc(action)+'">'+text+'</button>';
 }
 function intro(){
-  const img=photo(COVER.url,COVER.page,'Tomarapi church · Nevado Sajama, Bolivia',COVER.credit,'00 / 10','AN UNLIKELY FIELD GUIDE');
+  const img=photo(COVER.url,COVER.page,'Tomarapi church · Nevado Sajama, Bolivia',COVER.credit,'00 / '+FACTS.length,'AN UNLIKELY FIELD GUIDE');
   const right='<h1 class="display hero">Welcome to<br><em>Bolivia.</em></h1>'+
     '<p class="dek">A country of improbable things.</p>'+
-    '<p class="lead">Ten extraordinary stories. Real photographs. And a few questions about your part of the world.</p>'+
+    '<p class="lead">Eleven extraordinary stories. Real photographs. And a few questions about your part of the world.</p>'+
     '<div class="ctas">'+button('Explore Bolivia','begin')+'</div>';
   return img+panel(right);
 }
 function chapterLabel(n,f,which){
-  return '<div class="kicker">'+String(n).padStart(2,'0')+' / 10 &nbsp; · &nbsp; '+esc(which || f.tag)+'</div>';
+  return '<div class="kicker">'+String(n).padStart(2,'0')+' / '+FACTS.length+' &nbsp; · &nbsp; '+esc(which || f.tag)+'</div>';
 }
 function fact(n){
   const f=FACTS[n-1],phase=phases[n-1],qIndex=questionNumbers[n-1];
-  const img=photo(f.photoUrl,f.photoPage,PHOTO_CAPTIONS[n-1],f.credit,String(n).padStart(2,'0')+' / 10',f.place);
+  const img=photo(f.photoUrl,f.photoPage,PHOTO_CAPTIONS[n-1],f.credit,String(n).padStart(2,'0')+' / '+FACTS.length,f.place);
   const meta='<div class="inline-meta">'+esc(f.place)+'<span class="sep"></span>'+esc(f.tag)+'</div>';
   let right='';
   if(phase===0){
@@ -79,7 +80,7 @@ function fact(n){
   return img+panel(right);
 }
 function ending(){
-  const img=photo(COVER.fallbackUrl,COVER.fallbackPage,'Mi Teleférico · La Paz, Bolivia',COVER.fallbackCredit,'FIN / 10','ONE COUNTRY, A THOUSAND STORIES');
+  const img=photo(COVER.fallbackUrl,COVER.fallbackPage,'Mi Teleférico · La Paz, Bolivia',COVER.fallbackCredit,'FIN / '+FACTS.length,'ONE COUNTRY, A THOUSAND STORIES');
   const right='<h1 class="display">Every country has an <em>extraordinary story.</em></h1>'+
     '<p class="prompt">'+esc(endingQuestions[closingQuestion%endingQuestions.length])+'</p>'+
     '<div class="ctas">'+button('Another question','ending-next')+
@@ -90,6 +91,8 @@ function render(){
   $('screen').dataset.phase=slide===0?'intro':slide===total-1?'ending':['clue','story','discuss'][phases[slide-1]];
   $('screen').innerHTML=slide===0?intro():slide===total-1?ending():fact(slide);
   $('progressFill').style.width=(100*(slide+1)/total)+'%';
+  $('progress').setAttribute('aria-valuemax',String(total));
+  $('progressCount').textContent=(slide+1)+' / '+total;
   $('progress').setAttribute('aria-valuenow',String(slide+1));
   $('progress').setAttribute('aria-valuetext',String(slide+1)+' of '+total+' slides');
   $('prev').disabled=slide===0;
@@ -129,6 +132,11 @@ function render(){
         img.src=FACTS[3].photoFallbackUrl;
         return;
       }
+      if(img.dataset.telefericoTrial==='1' && img.dataset.fallbackAttempted!=='1'){
+        img.dataset.fallbackAttempted='1';
+        img.src=FACTS[10].photoFallbackUrl;
+        return;
+      }
       img.hidden=true;
       const fallback=img.parentElement.querySelector('.photo-fallback');
       if(fallback)fallback.hidden=false;
@@ -162,7 +170,7 @@ function initDialogs(){
   $('chaptersList').innerHTML=
     '<button data-slide="0"><span class="no">00</span> Welcome to Bolivia</button>'+
     FACTS.map((f,i)=>'<button data-slide="'+(i+1)+'"><span class="no">'+String(i+1).padStart(2,'0')+'</span>'+esc(f.title)+'</button>').join('')+
-    '<button data-slide="'+(total-1)+'"><span class="no">11</span> Your extraordinary story</button>';
+    '<button data-slide="'+(total-1)+'"><span class="no">'+String(total-1).padStart(2,'0')+'</span> Your extraordinary story</button>';
   document.querySelectorAll('.drawer').forEach(dialog=>{
     dialog.addEventListener('click',e=>{
       if(e.target===dialog||e.target.closest('[data-close]'))closeDialog(dialog.id);
@@ -172,7 +180,7 @@ function initDialogs(){
   });
 }
 function buildPrint(){
-  $('onlyPrint').innerHTML='<div class="printpage"><img src="'+esc(COVER.url)+'" onerror="this.onerror=null;this.src=\'assets/photos/cover.jpg\'" alt=""><div class="printtext"><h2>AN UNLIKELY FIELD GUIDE</h2><h1>Welcome to Bolivia</h1><p>Ten surprising true stories, real photographs, and interesting questions linking Bolivia to a student’s own city, country and culture.</p><h2>TEACHING FLOW</h2><p>01 · Ask for a prediction</p><p>02 · Reveal the fascinating story</p><p>03 · Explore a question about the student’s world</p></div></div>'+
+  $('onlyPrint').innerHTML='<div class="printpage"><img src="'+esc(COVER.url)+'" onerror="this.onerror=null;this.src=\'assets/photos/cover.jpg\'" alt=""><div class="printtext"><h2>AN UNLIKELY FIELD GUIDE</h2><h1>Welcome to Bolivia</h1><p>Eleven surprising true stories, real photographs, and interesting questions linking Bolivia to a student’s own city, country and culture.</p><h2>TEACHING FLOW</h2><p>01 · Ask for a prediction</p><p>02 · Reveal the fascinating story</p><p>03 · Explore a question about the student’s world</p></div></div>'+
     FACTS.map((f,i)=>'<div class="printpage"><img src="'+esc(f.photoUrl)+'" alt=""><div class="printtext">'+
     '<h2>'+String(i+1).padStart(2,'0')+' · '+esc(f.tag)+'</h2>'+
     '<h1>'+esc(f.title)+'</h1><p class="pq">GUESS: '+esc(f.hook)+'</p>'+
