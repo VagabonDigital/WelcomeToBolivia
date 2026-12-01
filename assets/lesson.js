@@ -69,9 +69,9 @@ function fact(n){
   }
   return img+panel(right);
 }
-const ENDING_PHOTO={url:"https://images.squarespace-cdn.com/content/v1/6408c230f94208781e2e63f5/cf35e0bb-ae2c-499d-9c3d-3ee21975befa/Cusco%2BPeru.jpg",page:'https://www.wanderlustretravels.com/blog/exploring-the-magic-of-peru-in-12-days',caption:'Traditional Andean culture · Bolivia'};
+const ENDING_PHOTO={url:"https://media.craiyon.com/gallery-previews/91148b1e50123e5a745b6203c69afc08f05937c8326ea801ade4f08c40173fec/de2e4268399c25e6c7b30903f7ee297b1ca7b1ffc35e3cd3fd933df3b1d59d2c-w640-clean.webp",page:"https://media.craiyon.com/gallery-previews/91148b1e50123e5a745b6203c69afc08f05937c8326ea801ade4f08c40173fec/de2e4268399c25e6c7b30903f7ee297b1ca7b1ffc35e3cd3fd933df3b1d59d2c-w640-clean.webp",caption:'Living traditions · The Andes'}; // AI-generated cultural illustration, not a documentary photograph.
 function ending(){
-  const img=photo(ENDING_PHOTO.url,ENDING_PHOTO.page,ENDING_PHOTO.caption,'Photographer unverified','FIN / '+FACTS.length,'ONE COUNTRY, A THOUSAND STORIES');
+  const img=photo(ENDING_PHOTO.url,ENDING_PHOTO.page,ENDING_PHOTO.caption,'Craiyon · AI-generated illustration','FIN / '+FACTS.length,'ONE COUNTRY, A THOUSAND STORIES');
   const right='<h1 class="display">Every country has an <em>extraordinary story.</em></h1>'+
     '<p class="prompt">'+esc(endingQuestions[closingQuestion%endingQuestions.length])+'</p>'+
     '<div class="ctas">'+button('Another question','ending-next')+
