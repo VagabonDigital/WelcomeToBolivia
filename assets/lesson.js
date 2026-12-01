@@ -16,7 +16,7 @@ const endingQuestions=[
 ];
 
 function photo(url,page,caption,credit,index,label){
-  const source=url===COVER.url?{photoFallbackUrl:COVER.fallbackUrl,photoFallbackCaption:'Mi Teleférico · La Paz, Bolivia'}:FACTS.find(f=>f.photoUrl===url);
+  const source=url===ENDING_PHOTO.url?{photoFallbackUrl:COVER.fallbackUrl,photoFallbackCaption:'Mi Teleférico · La Paz, Bolivia'}:url===COVER.url?{photoFallbackUrl:COVER.fallbackUrl,photoFallbackCaption:'Mi Teleférico · La Paz, Bolivia'}:FACTS.find(f=>f.photoUrl===url);
   const fallback=source?.photoFallbackUrl?' data-fallback-url="'+esc(source.photoFallbackUrl)+'" data-fallback-caption="'+esc(source.photoFallbackCaption||caption)+'"':'';
   const framing=source?.photoFraming?' data-photo-framing="'+esc(source.photoFraming)+'"':'';
   return '<div class="visual">'+
@@ -69,8 +69,9 @@ function fact(n){
   }
   return img+panel(right);
 }
+const ENDING_PHOTO={url:"https://images.squarespace-cdn.com/content/v1/6408c230f94208781e2e63f5/cf35e0bb-ae2c-499d-9c3d-3ee21975befa/Cusco%2BPeru.jpg",page:'https://www.wanderlustretravels.com/blog/exploring-the-magic-of-peru-in-12-days',caption:'Quechua traditions · Sacred Valley, Peru'};
 function ending(){
-  const img=photo(COVER.fallbackUrl,COVER.fallbackPage,'Mi Teleférico · La Paz, Bolivia',COVER.fallbackCredit,'FIN / '+FACTS.length,'ONE COUNTRY, A THOUSAND STORIES');
+  const img=photo(ENDING_PHOTO.url,ENDING_PHOTO.page,ENDING_PHOTO.caption,'Photographer unverified','FIN / '+FACTS.length,'ONE COUNTRY, A THOUSAND STORIES');
   const right='<h1 class="display">Every country has an <em>extraordinary story.</em></h1>'+
     '<p class="prompt">'+esc(endingQuestions[closingQuestion%endingQuestions.length])+'</p>'+
     '<div class="ctas">'+button('Another question','ending-next')+
