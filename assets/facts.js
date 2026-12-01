@@ -31,8 +31,10 @@ const FACTS=[
     "credit": "FrenchAvatar · CC BY-SA 3.0",
     "caption": "Bolivian naval facilities beside Lake Titicaca (documentary photo).",
     "source": "https://www.icj-cij.org/case/153",
-    "photoUrl": "assets/photos/navy.jpg",
-    "photoPage": "https://commons.wikimedia.org/wiki/File:Armada_boliviana.jpg"
+    "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKDUNBOZdA1Ba2xGXGTS6cHAEVpXN7yEjnnBBjaPyLPw&s=10",
+    "photoPage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKDUNBOZdA1Ba2xGXGTS6cHAEVpXN7yEjnnBBjaPyLPw&s=10",
+    "photoFallbackUrl": "assets/photos/navy.jpg",
+    "photoFallbackPage": "https://commons.wikimedia.org/wiki/File:Armada_boliviana.jpg"
   },
   {
     "icon": "🕰️",
