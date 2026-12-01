@@ -1,0 +1,347 @@
+/* Original editorial content from WelcomeToBolivia, preserved through the visual redesign. */
+const FACTS=[
+  {
+    "icon": "⚓",
+    "tag": "HISTORY / COASTLINE",
+    "place": "LAKE TITICACA + PACIFIC HISTORY",
+    "title": "The navy with no ocean",
+    "hook": "How can a country have a navy when it has no coastline?",
+    "tease": "Once upon a time, this country DID have a beach…",
+    "story": "Bolivia had more than 400 km of Pacific coastline before Chile occupied its port of Antofagasta in 1879 during the War of the Pacific. Chile retained the territory after an 1884 truce, and a 1904 treaty established the border. Today, landlocked Bolivia still has a navy operating on Lake Titicaca and inland waterways.",
+    "extra": "Every 23 March, Bolivia commemorates Día del Mar (Day of the Sea). The issue is still emotionally significant to many Bolivians.",
+    "q": [
+      "How would losing access to the ocean change everyday life in a country?",
+      "Is a coastline mainly an economic advantage, or can it be part of national identity?"
+    ],
+    "home": [
+      "Does your country have a coastline? How important is the sea to your culture?",
+      "What historical event still causes strong feelings in your country?"
+    ],
+    "words": [
+      [
+        "landlocked",
+        "surrounded by land, without a coast"
+      ],
+      [
+        "commemorate",
+        "to remember an event in a public or meaningful way"
+      ]
+    ],
+    "photo": "Armada boliviana.jpg",
+    "credit": "FrenchAvatar · CC BY-SA 3.0",
+    "caption": "Bolivian naval facilities beside Lake Titicaca (documentary photo).",
+    "source": "https://www.icj-cij.org/case/153",
+    "photoUrl": "assets/photos/navy.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Armada_boliviana.jpg"
+  },
+  {
+    "icon": "🕰️",
+    "tag": "LA PAZ / CULTURE",
+    "place": "PLAZA MURILLO, LA PAZ",
+    "title": "The clock that went backwards",
+    "hook": "What if a government decided that clocks should run the other way?",
+    "tease": "This one really happened in La Paz.",
+    "story": "In 2014, the clock on Bolivia’s Legislative Palace was changed so its numerals and hands ran anticlockwise. Known as the Clock of the South, it symbolised a challenge to Northern Hemisphere conventions and recognised southern and Andean perspectives. On 6 November 2025, it returned to the conventional clockwise direction.",
+    "extra": "The symbolism is more interesting than the mechanics: why do we treat one cultural convention as universal?",
+    "q": [
+      "Is changing a clock a clever symbol, or an unnecessary complication?",
+      "What everyday rule would you reverse just to make people think?"
+    ],
+    "home": [
+      "What custom in your city seems strange to foreigners but normal to locals?",
+      "Do you know a public building in your country with a surprising story?"
+    ],
+    "words": [
+      [
+        "convention",
+        "a generally accepted way of doing something"
+      ],
+      [
+        "anticlockwise",
+        "moving in the opposite direction from clock hands"
+      ]
+    ],
+    "photo": "Reloj con números en orden antihorario del Palacio de gobierno.jpg",
+    "credit": "Camila Villarroel Montaño · CC BY-SA 4.0",
+    "caption": "The famous reversed-number clock in La Paz.",
+    "source": "https://www.unitel.bo/",
+    "photoUrl": "assets/photos/clock.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Reloj_con_n%C3%BAmeros_en_orden_antihorario_del_Palacio_de_gobierno.jpg"
+  },
+  {
+    "icon": "🦖",
+    "tag": "SUCRE / PREHISTORY",
+    "place": "CAL ORCK’O, NEAR SUCRE",
+    "title": "The vertical dinosaur highway",
+    "hook": "Why are thousands of dinosaur footprints on the side of a cliff?",
+    "tease": "Dinosaurs were not secretly climbing walls.",
+    "story": "At Cal Orck’o near Sucre, thousands of dinosaur footprints have survived on a huge limestone face. Roughly 68 million years ago, dinosaurs crossed soft ground here. Later geological forces pushed and tilted the layers until the former surface became a steep wall.",
+    "extra": "It is a spectacular example of how geology can completely change the orientation of a landscape.",
+    "q": [
+      "What clues could scientists use to identify the dinosaurs that left the tracks?",
+      "Would you rather discover a new dinosaur species or a lost ancient city?"
+    ],
+    "home": [
+      "Are there dinosaur fossils, unusual rocks or famous caves in your country?",
+      "If construction workers discovered ancient footprints in your city, what should happen next?"
+    ],
+    "words": [
+      [
+        "fossilised",
+        "preserved as a trace in rock"
+      ],
+      [
+        "tilt",
+        "to move something into a sloping position"
+      ]
+    ],
+    "photo": "Cal Orcko fossil tracks 1.jpg",
+    "credit": "John Martin Perry · Wikimedia Commons",
+    "caption": "Real fossil trackways on the steep Cal Orck’o wall.",
+    "source": "https://www.parquecretacicosucre.com/",
+    "photoUrl": "assets/photos/dinosaurs.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Cal_Orcko_fossil_tracks_1.jpg"
+  },
+  {
+    "icon": "🦓",
+    "tag": "LA PAZ / CITY LIFE",
+    "place": "THE STREETS OF LA PAZ",
+    "title": "The zebra crossing… with actual zebras",
+    "hook": "Why would a city employ people dressed as enormous zebras?",
+    "tease": "The costumes have a surprisingly serious purpose.",
+    "story": "La Paz launched its Cebras Educadores Urbanos programme in 2001. Young educators dressed as zebras help people cross roads, encourage drivers to respect crossings, and promote kindness and civic responsibility. The zebra stripes are a joke with a purpose.",
+    "extra": "It turns public education into street theatre — a surprisingly human response to an ordinary transport problem.",
+    "q": [
+      "Would you be more likely to follow a traffic rule if a zebra reminded you?",
+      "What funny costume would you choose to teach people an important lesson?"
+    ],
+    "home": [
+      "What is the most unusual solution your city has found to a problem?",
+      "Are drivers courteous in your city? What would you change first?"
+    ],
+    "words": [
+      [
+        "civic",
+        "relating to a city and its community"
+      ],
+      [
+        "courteous",
+        "polite and considerate towards others"
+      ]
+    ],
+    "photo": "La Paz traffic zebra.jpg",
+    "credit": "Dvortygirl · CC BY-SA 2.0",
+    "caption": "A real Cebrita helping educate pedestrians and drivers.",
+    "source": "https://lapaz.bo/",
+    "photoUrl": "assets/photos/zebras.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:La_Paz_traffic_zebra.jpg"
+  },
+  {
+    "icon": "🐸",
+    "tag": "LAKE TITICACA / WILDLIFE",
+    "place": "LAKE TITICACA",
+    "title": "The frog wearing a baggy suit",
+    "hook": "Why would a frog need enormous folds of loose skin?",
+    "tease": "It is not a fashion decision.",
+    "story": "The Titicaca water frog (Telmatobius culeus) is a large, fully aquatic amphibian adapted to life in a cold, oxygen-poor high-altitude lake. Its loose, folded skin increases the area through which it can absorb oxygen underwater.",
+    "extra": "This remarkable frog faces serious threats, including pollution and disease.",
+    "q": [
+      "What seems stranger: an animal that adapts to its environment, or humans changing the environment?",
+      "If you could give yourself one animal adaptation, what would it be?"
+    ],
+    "home": [
+      "What unusual or endangered animal lives in your country?",
+      "Do people in your city protect local wildlife, or mostly ignore it?"
+    ],
+    "words": [
+      [
+        "adaptation",
+        "a feature that helps an organism survive"
+      ],
+      [
+        "endangered",
+        "at risk of disappearing forever"
+      ]
+    ],
+    "photo": "Telmatobius culeus VA.jpg",
+    "credit": "Bloopityboop · CC BY-SA 4.0",
+    "caption": "A real Titicaca water frog photographed at an aquarium.",
+    "source": "https://www.zsl.org/",
+    "photoUrl": "assets/photos/frog.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Telmatobius_culeus_VA.jpg"
+  },
+  {
+    "icon": "🪞",
+    "tag": "UYUNI / LANDSCAPES",
+    "place": "SALAR DE UYUNI",
+    "title": "The place where you walk through the sky",
+    "hook": "Where on Earth can the ground reflect the entire sky?",
+    "tease": "The answer is a gigantic salt desert.",
+    "story": "Salar de Uyuni is the largest salt flat on Earth, covering roughly 10,000 square kilometres. In wetter periods, a shallow film of water reflects clouds and mountains so clearly that the horizon almost disappears. The broad, uniform surface has also been useful for checking measurements made by satellites.",
+    "extra": "It is both a photographer’s dream and a useful natural laboratory.",
+    "q": [
+      "Would you prefer to visit it when it is dry, or when the sky is reflected everywhere?",
+      "Do you think photographs can ever capture what makes a place extraordinary?"
+    ],
+    "home": [
+      "What is the most surreal natural landscape in your country?",
+      "Where would you take a traveller who had only one day to experience your city?"
+    ],
+    "words": [
+      [
+        "surreal",
+        "strange, dreamlike or almost unreal"
+      ],
+      [
+        "reflection",
+        "an image formed by light bouncing from a surface"
+      ]
+    ],
+    "photo": "SAL - Reflections in shallow water at Salar de Uyuni, Bolivia, 2013.jpg",
+    "credit": "Josep M. Gracia · CC BY-SA 4.0",
+    "caption": "The remarkable mirror effect on Salar de Uyuni.",
+    "source": "https://science.nasa.gov/",
+    "photoUrl": "assets/photos/salar.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:SAL_-_Reflections_in_shallow_water_at_Salar_de_Uyuni%2C_Bolivia%2C_2013.jpg"
+  },
+  {
+    "icon": "⛰️",
+    "tag": "POTOSÍ / HISTORY",
+    "place": "CERRO RICO, POTOSÍ",
+    "title": "The mountain that changed global history",
+    "hook": "Can one mountain make an empire rich?",
+    "tease": "This one played a huge role in world trade.",
+    "story": "Cerro Rico, overlooking Potosí, supplied enormous amounts of silver to colonial Spain. By the 16th century, Potosí had become a major mining and industrial centre. The silver influenced global trade — but the wealth also depended in part on brutal systems of forced Indigenous labour.",
+    "extra": "The story is about technological ambition, enormous wealth and the people who paid the human cost.",
+    "q": [
+      "Can a place be called prosperous if much of its wealth leaves the country?",
+      "Which matters more in history: technological achievement or who benefited from it?"
+    ],
+    "home": [
+      "What resource or industry helped your city become important?",
+      "Does your country have a historical success story with a difficult side to it?"
+    ],
+    "words": [
+      [
+        "prosperity",
+        "wealth and economic success"
+      ],
+      [
+        "exploitation",
+        "treating people unfairly for someone else’s gain"
+      ]
+    ],
+    "photo": "Cerro Rico over Potosí, Bolivia.jpg",
+    "credit": "Jbmurray · CC BY-SA 4.0",
+    "caption": "The real Cerro Rico rising above Potosí.",
+    "source": "https://whc.unesco.org/en/list/420/",
+    "photoUrl": "assets/photos/potosi.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Cerro_Rico_over_Potos%C3%AD%2C_Bolivia.jpg"
+  },
+  {
+    "icon": "🗣️",
+    "tag": "IDENTITY / LANGUAGES",
+    "place": "ACROSS BOLIVIA",
+    "title": "One country. Thirty-seven official languages.",
+    "hook": "How many official languages can a single country have?",
+    "tease": "The answer is much, much higher than two.",
+    "story": "Bolivia’s 2009 Constitution recognises Spanish and 36 Indigenous languages, including Aymara, Quechua and Guaraní. That does not mean every Bolivian speaks them all; the languages belong to different communities, and some are endangered.",
+    "extra": "This is one of the clearest reminders that a national border does not define a single culture or way of speaking.",
+    "q": [
+      "Does making a language official actually help keep it alive?",
+      "If you could learn one disappearing language, would you? Why?"
+    ],
+    "home": [
+      "Which languages do people speak in your country or your own family?",
+      "Are there accents, dialects or local expressions that outsiders misunderstand?"
+    ],
+    "words": [
+      [
+        "linguistic diversity",
+        "the variety of languages spoken in a place"
+      ],
+      [
+        "heritage",
+        "traditions and culture passed between generations"
+      ]
+    ],
+    "photo": "Mujeres aymaras en Comanche (1).jpg",
+    "credit": "Carlillasa · CC BY-SA 4.0",
+    "caption": "Aymara community members in La Paz Department (illustrative photograph).",
+    "source": "https://www.oas.org/dil/esp/Constitucion_Bolivia.pdf",
+    "photoUrl": "assets/photos/languages.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Mujeres_aymaras_en_Comanche_%281%29.jpg"
+  },
+  {
+    "icon": "🐬",
+    "tag": "BENI / AMAZON",
+    "place": "BOLIVIAN AMAZON BASIN",
+    "title": "Pink dolphins in a landlocked country",
+    "hook": "Where would you look for a pink dolphin in a country with no sea?",
+    "tease": "Definitely not in an ocean.",
+    "story": "The bufeo, or Bolivian river dolphin (Inia boliviensis), lives in freshwater rivers in Bolivia’s Amazon basin. It can show greyish to pink colouration. River rapids and other natural barriers helped isolate these dolphins from related populations downstream.",
+    "extra": "Bolivia contains very different ecosystems: high-altitude Andean lakes in the west and tropical lowlands in the east.",
+    "q": [
+      "Which is more surprising: pink dolphins or a giant high-altitude lake frog?",
+      "Why might river dolphins be especially vulnerable to changes in waterways?"
+    ],
+    "home": [
+      "What animal would surprise visitors to your country?",
+      "Does your country contain very different climates or ecosystems?"
+    ],
+    "words": [
+      [
+        "freshwater",
+        "water that is not salty"
+      ],
+      [
+        "habitat",
+        "the natural environment where an animal lives"
+      ]
+    ],
+    "photo": "Inia geoffrensis boliviensis 9274062.jpg",
+    "credit": "Ramon and Suzanne Vargas · CC BY-SA 4.0",
+    "caption": "A genuine Bolivian river dolphin in its river habitat.",
+    "source": "https://bolivia.conservation.org/concursos/especies-amenazadas/delfin-boliviano-de-rio",
+    "photoUrl": "assets/photos/dolphin.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Inia_geoffrensis_boliviensis_9274062.jpg"
+  },
+  {
+    "icon": "🗿",
+    "tag": "TIWANAKU / ANCIENT WORLD",
+    "place": "NEAR LAKE TITICACA",
+    "title": "The civilisation before the Incas",
+    "hook": "Who built monumental cities here long before the Incas?",
+    "tease": "The Incas were not the beginning of Andean civilisation.",
+    "story": "Tiwanaku was the centre of a powerful pre-Inca society near Lake Titicaca. Its influence flourished especially around AD 500–900. Monumental stone architecture, ceremonial sites and ingenious farming systems reveal a sophisticated civilisation centuries before the Inca expansion.",
+    "extra": "The striking Gate of the Sun is one of the best-known surviving monuments.",
+    "q": [
+      "Why do some ancient civilisations become famous while others are largely forgotten?",
+      "What do you think is the greatest clue about how people lived centuries ago?"
+    ],
+    "home": [
+      "Which civilisation or culture shaped your country before the modern nation existed?",
+      "What ancient site near your city would you most like to visit?"
+    ],
+    "words": [
+      [
+        "civilisation",
+        "a complex society with institutions, settlements and culture"
+      ],
+      [
+        "monumental",
+        "very large, impressive or historically important"
+      ]
+    ],
+    "photo": "Puerta del Sol, Tiwanaku.jpg",
+    "credit": "Fabricio Nina · CC BY 4.0",
+    "caption": "The Gate of the Sun at Tiwanaku, Bolivia.",
+    "source": "https://whc.unesco.org/en/list/567/",
+    "photoUrl": "assets/photos/tiwanaku.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Puerta_del_Sol%2C_Tiwanaku.jpg"
+  }
+];
+const COVER={
+  "url": "assets/photos/cover.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mi_Telef%C3%A9rico%2C_La_Paz%2C_Bolivia_%28cropped%29.jpg"
+};
