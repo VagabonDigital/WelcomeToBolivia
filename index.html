@@ -19,10 +19,7 @@
       <span class="brand-sub">World Stories</span>
     </a>
     <div class="right">
-      <span class="header-page" id="pageLabel">INTRODUCTION</span>
-      <button class="utility" id="indexBtn"><span class="symbol">☰</span> Chapters</button>
-      <button class="utility" id="creditsBtn">Photo credits</button>
-      <button class="utility print" id="printBtn" title="Print the entire lesson or save as PDF">Print</button>
+      <button class="utility" id="indexBtn">Chapters <span aria-hidden="true">⌄</span></button>
       <button class="utility" id="fullBtn" title="Toggle full screen" aria-label="Toggle full screen"><span class="symbol">⛶</span></button>
     </div>
   </header>
@@ -35,8 +32,7 @@
 
   <footer class="footer">
     <button class="footer-nav" id="prev" disabled>← Previous</button>
-    <div class="progress" role="progressbar" aria-label="Lesson progress"><span id="progressFill" style="width:8.3%"></span></div>
-    <span class="progress-label" id="pageCount">01 / 12</span>
+    <div class="progress" id="progress" role="progressbar" aria-label="Lesson progress" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><span id="progressFill" style="width:8.3%"></span></div>
     <button class="footer-nav next" id="next">Next story →</button>
   </footer>
 </div>
@@ -48,6 +44,10 @@
     <h2>Explore the stories.</h2>
     <p>Work through the journey, or open whichever story sparks the best conversation.</p>
     <div class="chapter-list" id="chaptersList"></div>
+    <div class="modal-tools">
+      <button class="text-button" id="creditsBtn">Photograph credits ↗</button>
+      <button class="text-button" id="printBtn">Print or save as PDF ↗</button>
+    </div>
   </div>
 </div>
 
