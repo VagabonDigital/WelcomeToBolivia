@@ -63,12 +63,15 @@ const FACTS=[
         "moving in the opposite direction from clock hands"
       ]
     ],
-    "photo": "Reloj con números en orden antihorario del Palacio de gobierno.jpg",
-    "credit": "Camila Villarroel Montaño · CC BY-SA 4.0",
-    "caption": "The famous reversed-number clock in La Paz.",
+    "photo": "Palacio Quemado y Plaza Murillo (2).JPG",
+    "credit": "José Porras (Elemaki) · CC BY 3.0 · https://creativecommons.org/licenses/by/3.0/",
+    "caption": "Legislative Palace and Plaza Murillo, La Paz (2007; before the clock was reversed).",
     "source": "https://www.unitel.bo/",
-    "photoUrl": "assets/photos/clock.jpg",
-    "photoPage": "https://commons.wikimedia.org/wiki/File:Reloj_con_n%C3%BAmeros_en_orden_antihorario_del_Palacio_de_gobierno.jpg"
+    "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Palacio_Quemado_y_Plaza_Murillo_%282%29.JPG",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Palacio_Quemado_y_Plaza_Murillo_(2).JPG",
+    "photoFallbackUrl": "assets/photos/clock.jpg",
+    "photoFallbackPage": "https://commons.wikimedia.org/wiki/File:Reloj_con_n%C3%BAmeros_en_orden_antihorario_del_Palacio_de_gobierno.jpg",
+    "photoFallbackCredit": "Camila Villarroel Montaño · CC BY-SA 4.0"
   },
   {
     "icon": "🦖",
