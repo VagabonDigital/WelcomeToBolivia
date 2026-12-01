@@ -248,12 +248,15 @@ const FACTS=[
         "treating people unfairly for someone else’s gain"
       ]
     ],
-    "photo": "Cerro Rico over Potosí, Bolivia.jpg",
-    "credit": "Jbmurray · CC BY-SA 4.0",
-    "caption": "The real Cerro Rico rising above Potosí.",
+    "photo": "User-selected mining landscape",
+    "credit": "Google image thumbnail · location, photographer and reuse rights unverified",
+    "caption": "Mining landscape · location unverified",
     "source": "https://whc.unesco.org/en/list/420/",
-    "photoUrl": "assets/photos/potosi.jpg",
-    "photoPage": "https://commons.wikimedia.org/wiki/File:Cerro_Rico_over_Potos%C3%AD%2C_Bolivia.jpg"
+    "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSo6Lw9gCZDX5VUiRzmOdWgDcS21q6jhfJdK_3SBy__jTe1JNtQbpmfdM&s=10",
+    "photoPage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSo6Lw9gCZDX5VUiRzmOdWgDcS21q6jhfJdK_3SBy__jTe1JNtQbpmfdM&s=10",
+    "photoFallbackUrl": "assets/photos/potosi.jpg",
+    "photoFallbackPage": "https://commons.wikimedia.org/wiki/File:Cerro_Rico_over_Potos%C3%AD%2C_Bolivia.jpg",
+    "photoFallbackCredit": "Jbmurray · CC BY-SA 4.0"
   },
   {
     "icon": "🗣️",

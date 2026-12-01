@@ -22,7 +22,7 @@ const PHOTO_CAPTIONS=[
   'Cebrita traffic educator · La Paz',
   'Titicaca water frog · Aquarium photograph',
   'Salar de Uyuni · Potosí Department',
-  'Cerro Rico · Potosí',
+  'Mining landscape · location unverified',
   'Aymara community · La Paz Department',
   'Bolivian river dolphin · Amazon Basin',
   'Gate of the Sun · Tiwanaku',
@@ -30,7 +30,7 @@ const PHOTO_CAPTIONS=[
 ];
 function photo(url,page,caption,credit,index,label){
   return '<div class="visual">'+
-    '<img alt="'+esc(caption)+'" src="'+esc(url)+'" loading="eager"'+(url===COVER.url?' data-cover-trial="1"':url===FACTS[0].photoUrl?' data-navy-trial="1"':url===FACTS[1].photoUrl?' data-clock-trial="1"':url===FACTS[2].photoUrl?' data-dino-trial="1"':url===FACTS[3].photoUrl?' data-zebra-trial="1"':url===FACTS[10].photoUrl?' data-teleferico-trial="1"':url===FACTS[4].photoUrl?' data-frog-trial="1"':url===FACTS[5].photoUrl?' data-salar-trial="1"':'')+'>'+
+    '<img alt="'+esc(caption)+'" src="'+esc(url)+'" loading="eager"'+(url===COVER.url?' data-cover-trial="1"':url===FACTS[0].photoUrl?' data-navy-trial="1"':url===FACTS[1].photoUrl?' data-clock-trial="1"':url===FACTS[2].photoUrl?' data-dino-trial="1"':url===FACTS[3].photoUrl?' data-zebra-trial="1"':url===FACTS[10].photoUrl?' data-teleferico-trial="1"':url===FACTS[4].photoUrl?' data-frog-trial="1"':url===FACTS[5].photoUrl?' data-salar-trial="1"':url===FACTS[6].photoUrl?' data-potosi-trial="1"':'')+'>'+
     '<div class="photo-fallback" hidden>Photograph unavailable</div>'+
     '<div class="photo-footer"><div class="photo-caption">'+esc(caption)+'</div></div>'+
     '</div>';
@@ -145,6 +145,14 @@ function render(){
       if(img.dataset.salarTrial==='1' && img.dataset.fallbackAttempted!=='1'){
         img.dataset.fallbackAttempted='1';
         img.src=FACTS[5].photoFallbackUrl;
+        return;
+      }
+      if(img.dataset.potosiTrial==='1' && img.dataset.fallbackAttempted!=='1'){
+        img.dataset.fallbackAttempted='1';
+        img.src=FACTS[6].photoFallbackUrl;
+        img.alt='Cerro Rico · Potosí';
+        const caption=img.parentElement.querySelector('.photo-caption');
+        if(caption)caption.textContent='Cerro Rico · Potosí';
         return;
       }
       img.hidden=true;
