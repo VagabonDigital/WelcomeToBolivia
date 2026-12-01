@@ -342,9 +342,9 @@ const FACTS=[
   }
 ];
 const COVER={
-  "url": "https://a0.muscache.com/im/pictures/Mt/MtTemplate-7323423/original/fa805080-66c2-4fbf-a82b-6e4e38e3e7de.jpeg?im_w=1440&im_q=highq",
-  "page": "https://a0.muscache.com/im/pictures/Mt/MtTemplate-7323423/original/fa805080-66c2-4fbf-a82b-6e4e38e3e7de.jpeg?im_w=1440&im_q=highq",
-  "credit": "Airbnb-hosted image · author unverified",
+  "url": "https://southamericaplanet.com/wp-content/uploads/2020/10/nevado-sajama-tomarapi-church-sajama-volcano-evening.jpg",
+  "page": "https://southamericaplanet.com/sajama-national-park-tour-bolivia-2-days/",
+  "credit": "South America Planet · photographer unverified",
   "fallbackUrl": "assets/photos/cover.jpg",
   "fallbackPage": "https://commons.wikimedia.org/wiki/File:Mi_Telef%C3%A9rico%2C_La_Paz%2C_Bolivia_%28cropped%29.jpg",
   "fallbackCredit": "Parallelepiped09 · CC0"
