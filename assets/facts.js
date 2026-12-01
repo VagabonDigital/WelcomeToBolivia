@@ -211,12 +211,15 @@ const FACTS=[
         "an image formed by light bouncing from a surface"
       ]
     ],
-    "photo": "SAL - Reflections in shallow water at Salar de Uyuni, Bolivia, 2013.jpg",
-    "credit": "Josep M. Gracia · CC BY-SA 4.0",
-    "caption": "The remarkable mirror effect on Salar de Uyuni.",
+    "photo": "salar-de-uyuni-8047872_1280.jpg",
+    "credit": "Pixabay · photographer and applicable licence not yet verified",
+    "caption": "A visitor doing a handstand in the mirror-like waters of Salar de Uyuni.",
     "source": "https://science.nasa.gov/",
-    "photoUrl": "assets/photos/salar.jpg",
-    "photoPage": "https://commons.wikimedia.org/wiki/File:SAL_-_Reflections_in_shallow_water_at_Salar_de_Uyuni%2C_Bolivia%2C_2013.jpg"
+    "photoUrl": "https://cdn.pixabay.com/photo/2023/06/07/18/36/salar-de-uyuni-8047872_1280.jpg",
+    "photoPage": "https://cdn.pixabay.com/photo/2023/06/07/18/36/salar-de-uyuni-8047872_1280.jpg",
+    "photoFallbackUrl": "assets/photos/salar.jpg",
+    "photoFallbackPage": "https://commons.wikimedia.org/wiki/File:SAL_-_Reflections_in_shallow_water_at_Salar_de_Uyuni%2C_Bolivia%2C_2013.jpg",
+    "photoFallbackCredit": "Josep M. Gracia · CC BY-SA 4.0"
   },
   {
     "icon": "⛰️",
