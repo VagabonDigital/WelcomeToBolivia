@@ -10,12 +10,12 @@ const FACTS=[
     "story": "Bolivia had more than 400 km of Pacific coastline before Chile occupied its port of Antofagasta in 1879 during the War of the Pacific. Chile retained the territory after an 1884 truce, and a 1904 treaty established the border. Today, landlocked Bolivia still has a navy operating on Lake Titicaca and inland waterways.",
     "extra": "Every 23 March, Bolivia commemorates Día del Mar (Day of the Sea). The issue is still emotionally significant to many Bolivians.",
     "q": [
-      "How would losing access to the ocean change everyday life in a country?",
-      "Is a coastline mainly an economic advantage, or can it be part of national identity?"
+      "Imagine you could sail anywhere on Lake Titicaca. Who would you take with you?",
+      "Would you rather captain a ship, fly a plane or drive a train? Why?"
     ],
     "home": [
-      "If you were leading Bolivia, what would you hope the navy could achieve today?",
-      "What historical event still causes strong feelings in your country?"
+      "What is the strangest thing a country could have that you would never expect?",
+      "If you could magically add one natural feature to your city, what would you choose?"
     ],
     "words": [
       [
@@ -46,12 +46,12 @@ const FACTS=[
     "story": "In 2014, the clock on Bolivia’s Legislative Palace was changed so its numerals and hands ran anticlockwise. Known as the Clock of the South, it symbolised a challenge to Northern Hemisphere conventions and recognised southern and Andean perspectives. On 6 November 2025, it returned to the conventional clockwise direction.",
     "extra": "The symbolism is more interesting than the mechanics: why do we treat one cultural convention as universal?",
     "q": [
-      "Is changing a clock a clever symbol, or an unnecessary complication?",
-      "What everyday rule would you reverse just to make people think?"
+      "Imagine you wake up and every clock in the world runs backwards. How would your morning go?",
+      "What everyday rule would you reverse just to make life more interesting?"
     ],
     "home": [
-      "What custom in your city seems strange to foreigners but normal to locals?",
-      "What symbol of national identity would you choose to put on a public building?"
+      "What feels completely normal to you but might confuse a visitor?",
+      "If you could invent a new hour of the day, what would you call it and how would you spend it?"
     ],
     "words": [
       [
@@ -83,12 +83,12 @@ const FACTS=[
     "story": "At Cal Orck’o near Sucre, thousands of dinosaur footprints have survived on a huge limestone face. Roughly 68 million years ago, dinosaurs crossed soft ground here. Later geological forces pushed and tilted the layers until the former surface became a steep wall.",
     "extra": "It is a spectacular example of how geology can completely change the orientation of a landscape.",
     "q": [
-      "What could the size and spacing of these footprints tell us about the animals that made them?",
+      "If you found a giant dinosaur footprint in your garden, what would you do first?",
       "Would you rather discover a new dinosaur species or a lost ancient city? Why?"
     ],
     "home": [
-      "If a fossil site were discovered beneath a planned housing development, what should take priority?",
-      "If construction workers discovered ancient footprints in your city, what should happen next?"
+      "If you could safely watch one dinosaur in real life, which would you choose?",
+      "Imagine someone finds your footprints in 68 million years. Where would you want them to lead?"
     ],
     "words": [
       [
@@ -120,12 +120,12 @@ const FACTS=[
     "story": "La Paz launched its Cebras Educadores Urbanos programme in 2001. Young educators dressed as zebras help people cross roads, encourage drivers to respect crossings, and promote kindness and civic responsibility. The zebra stripes are a joke with a purpose.",
     "extra": "It turns public education into street theatre — a surprisingly human response to an ordinary transport problem.",
     "q": [
-      "Why might humour be more effective than fines at changing people's behaviour?",
+      "If a giant zebra stopped you at a crossing, how would you react?",
       "What funny costume would you choose to teach people an important lesson?"
     ],
     "home": [
-      "What is the most unusual solution your city has found to a problem?",
-      "If you could change one habit of drivers or pedestrians in your city, what would it be?"
+      "What animal mascot would be perfect for your city, and what would its job be?",
+      "If you could make one annoying daily chore into a game, how would it work?"
     ],
     "words": [
       [
@@ -154,12 +154,12 @@ const FACTS=[
     "story": "The Titicaca water frog (Telmatobius culeus) is a large, fully aquatic amphibian adapted to life in a cold, oxygen-poor high-altitude lake. Its loose, folded skin increases the area through which it can absorb oxygen underwater.",
     "extra": "This remarkable frog faces serious threats, including pollution and disease.",
     "q": [
-      "Why do you think people are more willing to protect some endangered animals than others?",
-      "If you could give yourself one animal adaptation, what would it be?"
+      "If this frog entered a fashion show, what would you call its outfit?",
+      "If you could borrow one animal's superpower, what would you choose?"
     ],
     "home": [
-      "Imagine you had to persuade people to protect this frog. What would you tell them?",
-      "How could a community protect its wildlife without making life harder for local people?"
+      "What is the weirdest animal you have ever seen in real life?",
+      "Imagine discovering an animal nobody has seen before. What would you name it?"
     ],
     "words": [
       [
@@ -188,12 +188,12 @@ const FACTS=[
     "story": "Salar de Uyuni is the largest salt flat on Earth, covering roughly 10,000 square kilometres. In wetter periods, a shallow film of water reflects clouds and mountains so clearly that the horizon almost disappears. The broad, uniform surface has also been useful for checking measurements made by satellites.",
     "extra": "It is both a photographer’s dream and a useful natural laboratory.",
     "q": [
-      "Would you prefer to visit it when it is dry, or when the sky is reflected everywhere? Why?",
-      "Do you think photographs can ever capture what makes a place extraordinary?"
+      "Would you rather watch the sunrise or the stars reflected in this enormous natural mirror?",
+      "If you could spend a night anywhere in nature, where would you go?"
     ],
     "home": [
-      "What landscape have you seen that felt completely different from its photographs?",
-      "Where would you take a traveller who had only one day to experience your city?"
+      "If you were taking a funny photo here, what illusion would you try to create?",
+      "What place have you visited that felt like another planet?"
     ],
     "words": [
       [
@@ -217,17 +217,17 @@ const FACTS=[
     "tag": "POTOSÍ / HISTORY",
     "place": "CERRO RICO, POTOSÍ",
     "title": "The mountain that changed global history",
-    "hook": "How could a single mountain change the economy of an empire?",
+    "hook": "What could be hidden inside a mountain that would make it famous around the world?",
     "tease": "This one played a huge role in world trade.",
     "story": "Cerro Rico, overlooking Potosí, supplied enormous amounts of silver to colonial Spain. By the 16th century, Potosí had become a major mining and industrial centre. The silver influenced global trade — but the wealth also depended in part on brutal systems of forced Indigenous labour.",
     "extra": "The story is about technological ambition, enormous wealth and the people who paid the human cost.",
     "q": [
-      "Can a place be called prosperous if much of its wealth leaves the country?",
-      "How should museums tell the story of wealth built through forced labour?"
+      "If you could safely visit Potosí five hundred years ago for one afternoon, what would you want to see?",
+      "Imagine a mountain made of something other than silver. What would you love it to contain?"
     ],
     "home": [
-      "If a foreign company discovered a valuable resource near your city, who should benefit most?",
-      "How should a country remember achievements from its past that came at a great human cost?"
+      "If you could bring one object from the past into the present, what would it be?",
+      "What ordinary object today might have seemed like an incredible treasure five hundred years ago?"
     ],
     "words": [
       [
@@ -251,17 +251,17 @@ const FACTS=[
     "tag": "IDENTITY / LANGUAGES",
     "place": "ACROSS BOLIVIA",
     "title": "One country. Thirty-seven official languages.",
-    "hook": "Why might a country recognise dozens of languages as official?",
+    "hook": "Take a guess: how many official languages does Bolivia have?",
     "tease": "The answer is much, much higher than two.",
     "story": "Bolivia’s 2009 Constitution recognises Spanish and 36 Indigenous languages, including Aymara, Quechua and Guaraní. That does not mean every Bolivian speaks them all; the languages belong to different communities, and some are endangered.",
     "extra": "This is one of the clearest reminders that a national border does not define a single culture or way of speaking.",
     "q": [
-      "Does making a language official actually help keep it alive?",
-      "If parents stop teaching their children a language, what can be lost besides words?"
+      "If you could wake up tomorrow speaking any three languages fluently, which would you choose?",
+      "What word in any language do you simply love the sound of?"
     ],
     "home": [
       "What expression in a language you speak is particularly difficult to translate into English?",
-      "Are there accents, dialects or local expressions that outsiders misunderstand?"
+      "If you invented a word for a feeling that has no name, what feeling would you choose?"
     ],
     "words": [
       [
@@ -290,12 +290,12 @@ const FACTS=[
     "story": "The bufeo, or Bolivian river dolphin (Inia boliviensis), lives in freshwater rivers in Bolivia’s Amazon basin. It can show greyish to pink colouration. River rapids and other natural barriers helped isolate these dolphins from related populations downstream.",
     "extra": "Bolivia contains very different ecosystems: high-altitude Andean lakes in the west and tropical lowlands in the east.",
     "q": [
-      "Why do you think so many people associate dolphins exclusively with the ocean?",
-      "Why might river dolphins be especially vulnerable to changes in waterways?"
+      "Imagine a pink dolphin swims right up to your boat. What would you do?",
+      "Would you rather explore the Amazon by boat, fly over the Andes or dive beneath Lake Titicaca?"
     ],
     "home": [
-      "What would surprise a visitor about the wildlife or landscapes of a place you know well?",
-      "If protecting a river meant limiting fishing or boat traffic, how would you balance those interests?"
+      "What animal would you love to encounter in the wild?",
+      "If you could spend a day as any aquatic animal, which would you choose?"
     ],
     "words": [
       [
@@ -319,17 +319,17 @@ const FACTS=[
     "tag": "TIWANAKU / ANCIENT WORLD",
     "place": "NEAR LAKE TITICACA",
     "title": "The civilisation before the Incas",
-    "hook": "What might the ruins in this photograph tell us about life before the Incas?",
+    "hook": "Imagine this stone gateway could talk. How old do you think it is?",
     "tease": "The Incas were not the beginning of Andean civilisation.",
     "story": "Tiwanaku was the centre of a powerful pre-Inca society near Lake Titicaca. Its influence flourished especially around AD 500–900. Monumental stone architecture, ceremonial sites and ingenious farming systems reveal a sophisticated civilisation centuries before the Inca expansion.",
     "extra": "The striking Gate of the Sun is one of the best-known surviving monuments.",
     "q": [
-      "Why do some ancient civilisations become famous while others are largely forgotten?",
+      "If you could spend a day in Tiwanaku when it was a living city, what would you want to discover?",
       "If only one object from our time survived for a thousand years, what would you want it to be?"
     ],
     "home": [
-      "What part of your country's history deserves more international attention?",
-      "Which historical place would you take a visitor to, and what story would you tell them?"
+      "What modern invention would you take back in time to amaze the people of Tiwanaku?",
+      "If you discovered a secret room in an ancient ruin, what would you hope to find inside?"
     ],
     "words": [
       [
