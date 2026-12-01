@@ -15,12 +15,23 @@ const endingQuestions=[
   'If your country had its own Truth Trap, what would the first question be?'
 ];
 
+const PHOTO_CAPTIONS=[
+  'Bolivian Navy · Lake Titicaca',
+  'Backwards clock · La Paz',
+  'Dinosaur footprints · Cal Orck’o, Sucre',
+  'Cebrita traffic educator · La Paz',
+  'Titicaca water frog · Aquarium photograph',
+  'Salar de Uyuni · Potosí Department',
+  'Cerro Rico · Potosí',
+  'Aymara community · La Paz Department',
+  'Bolivian river dolphin · Amazon Basin',
+  'Gate of the Sun · Tiwanaku'
+];
 function photo(url,page,caption,credit,index,label){
   return '<div class="visual">'+
     '<img alt="'+esc(caption)+'" src="'+esc(url)+'" loading="eager"'+(url===COVER.url?' data-cover-trial="1"':'')+'>'+
-    '<div class="photo-fallback" hidden>Photograph unavailable<br><a style="color:white;font:14px DM Sans,Arial,sans-serif" href="'+esc(page)+'" target="_blank" rel="noopener noreferrer">Open original photo ↗</a></div>'+
-    '<div class="photo-footer"><div class="photo-caption">'+esc(caption)+' · '+esc(credit)+'</div>'+
-    '<a class="photo-link" href="'+esc(page)+'" target="_blank" rel="noopener noreferrer" aria-label="Open photograph and licence">↗</a></div>'+
+    '<div class="photo-fallback" hidden>Photograph unavailable</div>'+
+    '<div class="photo-footer"><div class="photo-caption">'+esc(caption)+'</div></div>'+
     '</div>';
 }
 function panel(html){
@@ -30,7 +41,7 @@ function button(text,action,kind){
   return '<button class="'+(kind==='text'?'text-button':'primary')+'" data-action="'+esc(action)+'">'+text+'</button>';
 }
 function intro(){
-  const img=photo(COVER.url,COVER.page,'Tomarapi church beneath Nevado Sajama, Bolivia',COVER.credit,'00 / 10','AN UNLIKELY FIELD GUIDE');
+  const img=photo(COVER.url,COVER.page,'Tomarapi church · Nevado Sajama, Bolivia',COVER.credit,'00 / 10','AN UNLIKELY FIELD GUIDE');
   const right='<h1 class="display hero">Welcome<br>to <em>Bolivia.</em></h1>'+
     '<p class="dek">A country of improbable things.</p>'+
     '<p class="lead">Ten extraordinary stories. Real photographs. And a few questions about your part of the world.</p>'+
@@ -42,7 +53,7 @@ function chapterLabel(n,f,which){
 }
 function fact(n){
   const f=FACTS[n-1],phase=phases[n-1],qIndex=questionNumbers[n-1];
-  const img=photo(f.photoUrl,f.photoPage,f.caption,f.credit,String(n).padStart(2,'0')+' / 10',f.place);
+  const img=photo(f.photoUrl,f.photoPage,PHOTO_CAPTIONS[n-1],f.credit,String(n).padStart(2,'0')+' / 10',f.place);
   const meta='<div class="inline-meta">'+esc(f.place)+'<span class="sep"></span>'+esc(f.tag)+'</div>';
   let right='';
   if(phase===0){
@@ -68,7 +79,7 @@ function fact(n){
   return img+panel(right);
 }
 function ending(){
-  const img=photo(COVER.fallbackUrl,COVER.fallbackPage,'Cable cars above the mountains of La Paz',COVER.fallbackCredit,'FIN / 10','ONE COUNTRY, A THOUSAND STORIES');
+  const img=photo(COVER.fallbackUrl,COVER.fallbackPage,'Mi Teleférico · La Paz, Bolivia',COVER.fallbackCredit,'FIN / 10','ONE COUNTRY, A THOUSAND STORIES');
   const right='<h1 class="display">Every country has an <em>extraordinary story.</em></h1>'+
     '<p class="prompt">'+esc(endingQuestions[closingQuestion%endingQuestions.length])+'</p>'+
     '<div class="ctas">'+button('Another question ↻','ending-next')+
@@ -90,9 +101,7 @@ function render(){
         img.dataset.fallbackAttempted='1';
         img.src=COVER.fallbackUrl;
         const caption=img.parentElement.querySelector('.photo-caption');
-        if(caption)caption.textContent='Mi Teleférico over La Paz · '+COVER.fallbackCredit;
-        const link=img.parentElement.querySelector('.photo-link');
-        if(link)link.href=COVER.fallbackPage;
+        if(caption)caption.textContent='Mi Teleférico · La Paz, Bolivia';
         return;
       }
       img.hidden=true;
@@ -129,9 +138,6 @@ function initDialogs(){
     '<button data-slide="0"><span class="no">00</span> Welcome to Bolivia</button>'+
     FACTS.map((f,i)=>'<button data-slide="'+(i+1)+'"><span class="no">'+String(i+1).padStart(2,'0')+'</span>'+esc(f.title)+'</button>').join('')+
     '<button data-slide="'+(total-1)+'"><span class="no">11</span> Your extraordinary story</button>';
-  $('creditsList').innerHTML=
-    '<div class="credit-row"><b>Intro photo trial:</b> Tomarapi church and Nevado Sajama, hosted by South America Planet; photographer and reuse rights not verified. <a target="_blank" rel="noopener noreferrer" href="'+esc(COVER.page)+'">Source ↗</a>. If unavailable, the lesson shows the original photograph by '+esc(COVER.fallbackCredit)+' (<a target="_blank" rel="noopener noreferrer" href="'+esc(COVER.fallbackPage)+'">licence ↗</a>).</div>'+
-    FACTS.map((f,i)=>'<div class="credit-row"><b>'+String(i+1).padStart(2,'0')+'. '+esc(f.title)+':</b> '+esc(f.credit)+'. <a target="_blank" rel="noopener noreferrer" href="'+esc(f.photoPage)+'">Original & licence ↗</a></div>').join('');
   document.querySelectorAll('.drawer').forEach(dialog=>{
     dialog.addEventListener('click',e=>{
       if(e.target===dialog||e.target.closest('[data-close]'))closeDialog(dialog.id);
@@ -148,7 +154,7 @@ function buildPrint(){
     '<p>'+esc(f.story)+'</p><p>'+esc(f.extra)+'</p><h2>THINK DEEPER</h2>'+
     f.q.map(q=>'<p class="pq">• '+esc(q)+'</p>').join('')+
     '<h2>BACK TO YOUR COUNTRY</h2>'+f.home.map(q=>'<p class="pq">• '+esc(q)+'</p>').join('')+
-    '<p><small>Photo: '+esc(f.credit)+' · '+esc(f.photoPage)+'</small></p></div></div>').join('');
+    '</div></div>').join('');
 }
 $('screen').addEventListener('click',e=>{
   const btn=e.target.closest('[data-action]');
@@ -157,7 +163,6 @@ $('screen').addEventListener('click',e=>{
 $('prev').addEventListener('click',()=>go(slide-1));
 $('next').addEventListener('click',()=>go(slide+1));
 $('indexBtn').addEventListener('click',()=>openDialog('indexDialog'));
-$('creditsBtn').addEventListener('click',()=>{closeDialog('indexDialog');openDialog('creditDialog')});
 $('printBtn').addEventListener('click',()=>{closeDialog('indexDialog');window.print()});
 $('fullBtn').addEventListener('click',()=>{
   if(document.fullscreenElement)document.exitFullscreen();
