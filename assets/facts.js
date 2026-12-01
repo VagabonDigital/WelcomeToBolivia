@@ -14,7 +14,7 @@ const FACTS=[
       "Is a coastline mainly an economic advantage, or can it be part of national identity?"
     ],
     "home": [
-      "Does your country have a coastline? How important is the sea to your culture?",
+      "If you were leading Bolivia, what would you hope the navy could achieve today?",
       "What historical event still causes strong feelings in your country?"
     ],
     "words": [
@@ -41,7 +41,7 @@ const FACTS=[
     "tag": "LA PAZ / CULTURE",
     "place": "PLAZA MURILLO, LA PAZ",
     "title": "The clock that went backwards",
-    "hook": "What if a government decided that clocks should run the other way?",
+    "hook": "Why would a government deliberately make a clock run backwards?",
     "tease": "This one really happened in La Paz.",
     "story": "In 2014, the clock on Bolivia’s Legislative Palace was changed so its numerals and hands ran anticlockwise. Known as the Clock of the South, it symbolised a challenge to Northern Hemisphere conventions and recognised southern and Andean perspectives. On 6 November 2025, it returned to the conventional clockwise direction.",
     "extra": "The symbolism is more interesting than the mechanics: why do we treat one cultural convention as universal?",
@@ -51,7 +51,7 @@ const FACTS=[
     ],
     "home": [
       "What custom in your city seems strange to foreigners but normal to locals?",
-      "Do you know a public building in your country with a surprising story?"
+      "What symbol of national identity would you choose to put on a public building?"
     ],
     "words": [
       [
@@ -80,11 +80,11 @@ const FACTS=[
     "story": "At Cal Orck’o near Sucre, thousands of dinosaur footprints have survived on a huge limestone face. Roughly 68 million years ago, dinosaurs crossed soft ground here. Later geological forces pushed and tilted the layers until the former surface became a steep wall.",
     "extra": "It is a spectacular example of how geology can completely change the orientation of a landscape.",
     "q": [
-      "What clues could scientists use to identify the dinosaurs that left the tracks?",
-      "Would you rather discover a new dinosaur species or a lost ancient city?"
+      "What could the size and spacing of these footprints tell us about the animals that made them?",
+      "Would you rather discover a new dinosaur species or a lost ancient city? Why?"
     ],
     "home": [
-      "Are there dinosaur fossils, unusual rocks or famous caves in your country?",
+      "If a fossil site were discovered beneath a planned housing development, what should take priority?",
       "If construction workers discovered ancient footprints in your city, what should happen next?"
     ],
     "words": [
@@ -114,12 +114,12 @@ const FACTS=[
     "story": "La Paz launched its Cebras Educadores Urbanos programme in 2001. Young educators dressed as zebras help people cross roads, encourage drivers to respect crossings, and promote kindness and civic responsibility. The zebra stripes are a joke with a purpose.",
     "extra": "It turns public education into street theatre — a surprisingly human response to an ordinary transport problem.",
     "q": [
-      "Would you be more likely to follow a traffic rule if a zebra reminded you?",
+      "Why might humour be more effective than fines at changing people's behaviour?",
       "What funny costume would you choose to teach people an important lesson?"
     ],
     "home": [
       "What is the most unusual solution your city has found to a problem?",
-      "Are drivers courteous in your city? What would you change first?"
+      "If you could change one habit of drivers or pedestrians in your city, what would it be?"
     ],
     "words": [
       [
@@ -148,12 +148,12 @@ const FACTS=[
     "story": "The Titicaca water frog (Telmatobius culeus) is a large, fully aquatic amphibian adapted to life in a cold, oxygen-poor high-altitude lake. Its loose, folded skin increases the area through which it can absorb oxygen underwater.",
     "extra": "This remarkable frog faces serious threats, including pollution and disease.",
     "q": [
-      "What seems stranger: an animal that adapts to its environment, or humans changing the environment?",
+      "Why do you think people are more willing to protect some endangered animals than others?",
       "If you could give yourself one animal adaptation, what would it be?"
     ],
     "home": [
-      "What unusual or endangered animal lives in your country?",
-      "Do people in your city protect local wildlife, or mostly ignore it?"
+      "Imagine you had to persuade people to protect this frog. What would you tell them?",
+      "How could a community protect its wildlife without making life harder for local people?"
     ],
     "words": [
       [
@@ -177,16 +177,16 @@ const FACTS=[
     "tag": "UYUNI / LANDSCAPES",
     "place": "SALAR DE UYUNI",
     "title": "The place where you walk through the sky",
-    "hook": "Where on Earth can the ground reflect the entire sky?",
+    "hook": "What could turn a vast desert into a mirror of the sky?",
     "tease": "The answer is a gigantic salt desert.",
     "story": "Salar de Uyuni is the largest salt flat on Earth, covering roughly 10,000 square kilometres. In wetter periods, a shallow film of water reflects clouds and mountains so clearly that the horizon almost disappears. The broad, uniform surface has also been useful for checking measurements made by satellites.",
     "extra": "It is both a photographer’s dream and a useful natural laboratory.",
     "q": [
-      "Would you prefer to visit it when it is dry, or when the sky is reflected everywhere?",
+      "Would you prefer to visit it when it is dry, or when the sky is reflected everywhere? Why?",
       "Do you think photographs can ever capture what makes a place extraordinary?"
     ],
     "home": [
-      "What is the most surreal natural landscape in your country?",
+      "What landscape have you seen that felt completely different from its photographs?",
       "Where would you take a traveller who had only one day to experience your city?"
     ],
     "words": [
@@ -211,17 +211,17 @@ const FACTS=[
     "tag": "POTOSÍ / HISTORY",
     "place": "CERRO RICO, POTOSÍ",
     "title": "The mountain that changed global history",
-    "hook": "Can one mountain make an empire rich?",
+    "hook": "How could a single mountain change the economy of an empire?",
     "tease": "This one played a huge role in world trade.",
     "story": "Cerro Rico, overlooking Potosí, supplied enormous amounts of silver to colonial Spain. By the 16th century, Potosí had become a major mining and industrial centre. The silver influenced global trade — but the wealth also depended in part on brutal systems of forced Indigenous labour.",
     "extra": "The story is about technological ambition, enormous wealth and the people who paid the human cost.",
     "q": [
       "Can a place be called prosperous if much of its wealth leaves the country?",
-      "Which matters more in history: technological achievement or who benefited from it?"
+      "How should museums tell the story of wealth built through forced labour?"
     ],
     "home": [
-      "What resource or industry helped your city become important?",
-      "Does your country have a historical success story with a difficult side to it?"
+      "If a foreign company discovered a valuable resource near your city, who should benefit most?",
+      "How should a country remember achievements from its past that came at a great human cost?"
     ],
     "words": [
       [
@@ -245,16 +245,16 @@ const FACTS=[
     "tag": "IDENTITY / LANGUAGES",
     "place": "ACROSS BOLIVIA",
     "title": "One country. Thirty-seven official languages.",
-    "hook": "How many official languages can a single country have?",
+    "hook": "Why might a country recognise dozens of languages as official?",
     "tease": "The answer is much, much higher than two.",
     "story": "Bolivia’s 2009 Constitution recognises Spanish and 36 Indigenous languages, including Aymara, Quechua and Guaraní. That does not mean every Bolivian speaks them all; the languages belong to different communities, and some are endangered.",
     "extra": "This is one of the clearest reminders that a national border does not define a single culture or way of speaking.",
     "q": [
       "Does making a language official actually help keep it alive?",
-      "If you could learn one disappearing language, would you? Why?"
+      "If parents stop teaching their children a language, what can be lost besides words?"
     ],
     "home": [
-      "Which languages do people speak in your country or your own family?",
+      "What expression in a language you speak is particularly difficult to translate into English?",
       "Are there accents, dialects or local expressions that outsiders misunderstand?"
     ],
     "words": [
@@ -279,17 +279,17 @@ const FACTS=[
     "tag": "BENI / AMAZON",
     "place": "BOLIVIAN AMAZON BASIN",
     "title": "Pink dolphins in a landlocked country",
-    "hook": "Where would you look for a pink dolphin in a country with no sea?",
+    "hook": "How could dolphins end up living in a country with no coastline?",
     "tease": "Definitely not in an ocean.",
     "story": "The bufeo, or Bolivian river dolphin (Inia boliviensis), lives in freshwater rivers in Bolivia’s Amazon basin. It can show greyish to pink colouration. River rapids and other natural barriers helped isolate these dolphins from related populations downstream.",
     "extra": "Bolivia contains very different ecosystems: high-altitude Andean lakes in the west and tropical lowlands in the east.",
     "q": [
-      "Which is more surprising: pink dolphins or a giant high-altitude lake frog?",
+      "Why do you think so many people associate dolphins exclusively with the ocean?",
       "Why might river dolphins be especially vulnerable to changes in waterways?"
     ],
     "home": [
-      "What animal would surprise visitors to your country?",
-      "Does your country contain very different climates or ecosystems?"
+      "What would surprise a visitor about the wildlife or landscapes of a place you know well?",
+      "If protecting a river meant limiting fishing or boat traffic, how would you balance those interests?"
     ],
     "words": [
       [
@@ -313,17 +313,17 @@ const FACTS=[
     "tag": "TIWANAKU / ANCIENT WORLD",
     "place": "NEAR LAKE TITICACA",
     "title": "The civilisation before the Incas",
-    "hook": "Who built monumental cities here long before the Incas?",
+    "hook": "What might the ruins in this photograph tell us about life before the Incas?",
     "tease": "The Incas were not the beginning of Andean civilisation.",
     "story": "Tiwanaku was the centre of a powerful pre-Inca society near Lake Titicaca. Its influence flourished especially around AD 500–900. Monumental stone architecture, ceremonial sites and ingenious farming systems reveal a sophisticated civilisation centuries before the Inca expansion.",
     "extra": "The striking Gate of the Sun is one of the best-known surviving monuments.",
     "q": [
       "Why do some ancient civilisations become famous while others are largely forgotten?",
-      "What do you think is the greatest clue about how people lived centuries ago?"
+      "If only one object from our time survived for a thousand years, what would you want it to be?"
     ],
     "home": [
-      "Which civilisation or culture shaped your country before the modern nation existed?",
-      "What ancient site near your city would you most like to visit?"
+      "What part of your country's history deserves more international attention?",
+      "Which historical place would you take a visitor to, and what story would you tell them?"
     ],
     "words": [
       [
