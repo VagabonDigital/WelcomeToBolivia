@@ -137,12 +137,15 @@ const FACTS=[
         "polite and considerate towards others"
       ]
     ],
-    "photo": "La Paz traffic zebra.jpg",
-    "credit": "Dvortygirl · CC BY-SA 2.0",
-    "caption": "A real Cebrita helping educate pedestrians and drivers.",
+    "photo": "cebras.jpg",
+    "credit": "Kanoo Tours · photographer and reuse rights unverified",
+    "caption": "Cebritas educating pedestrians and drivers in La Paz.",
     "source": "https://lapaz.bo/",
-    "photoUrl": "assets/photos/zebras.jpg",
-    "photoPage": "https://commons.wikimedia.org/wiki/File:La_Paz_traffic_zebra.jpg"
+    "photoUrl": "https://cdn.kanootours.com/articles/wp-content/uploads/2015/09/cebras.jpg",
+    "photoPage": "https://cdn.kanootours.com/articles/wp-content/uploads/2015/09/cebras.jpg",
+    "photoFallbackUrl": "assets/photos/zebras.jpg",
+    "photoFallbackPage": "https://commons.wikimedia.org/wiki/File:La_Paz_traffic_zebra.jpg",
+    "photoFallbackCredit": "Dvortygirl · CC BY-SA 2.0"
   },
   {
     "icon": "🐸",
