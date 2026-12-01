@@ -1,0 +1,42 @@
+name: Download and store Bolivia photographs
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/fetch_commons_photos.py"
+      - ".github/workflows/fetch-photos.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bolivia-photo-assets
+  cancel-in-progress: false
+
+jobs:
+  fetch-photos:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download real Wikimedia photographs
+        run: python scripts/fetch_commons_photos.py
+      - name: Commit downloaded photos and attribution
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/photos PHOTO_CREDITS.md
+          if git diff --cached --quiet; then
+            echo "Images already up to date."
+          else
+            git commit -m "Add 11 licensed Wikimedia photographs as local assets"
+            git push
+          fi
