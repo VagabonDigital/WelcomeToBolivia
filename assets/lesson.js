@@ -35,15 +35,32 @@ function intro(){
   const img=photo(COVER.url,COVER.page,'Tomarapi church · Nevado Sajama, Bolivia',COVER.credit,'00 / '+FACTS.length,'AN UNLIKELY FIELD GUIDE');
   const right='<h1 class="display hero">Welcome to<br><em>Bolivia.</em></h1>'+
     '<p class="dek">A country of improbable things.</p>'+
-    '<p class="lead">Eleven extraordinary stories. Remarkable images. And a few questions about your part of the world.</p>'+
+    '<p class="lead">Twelve extraordinary discoveries. Remarkable images. And a few questions about your part of the world.</p>'+
     '<div class="ctas">'+button('Explore Bolivia','begin')+'</div>';
   return img+panel(right);
 }
 function chapterLabel(n,f,which){
   return '<div class="kicker">'+String(n).padStart(2,'0')+' / '+FACTS.length+' &nbsp; · &nbsp; '+esc(which || f.tag)+'</div>';
 }
+function mosaic(f,print=false){
+  return '<div class="culture-mosaic">'+f.themes.map(x=>'<figure class="culture-tile"><img src="'+esc(x.url)+'" data-culture-fallback="'+esc(x.fallback)+'" alt="'+esc(x.alt)+'" style="object-position:'+esc(x.position)+'" loading="eager"><figcaption>'+esc(x.alt)+'</figcaption></figure>').join('')+'</div>';
+}
+function cultureContent(f){
+  return '<h1 class="display">The living <em>Andes.</em></h1><p class="culture-intro">'+esc(f.intro)+'</p><div class="culture-topics">'+f.themes.map(x=>'<div class="culture-topic"><h2>'+esc(x.title)+'</h2><p>'+esc(x.body)+'</p></div>').join('')+'</div><p class="culture-question">'+esc(f.question)+'</p>';
+}
+function culture(f){
+  return '<div class="visual culture-visual">'+mosaic(f)+'<div class="photo-footer"><div class="photo-caption">'+esc(f.caption)+'</div></div></div>'+panel(cultureContent(f));
+}
+function bindCultureImages(root){
+  root.querySelectorAll('img[data-culture-fallback]').forEach(img=>{
+    const onError=()=>{if(!img.dataset.tried){img.dataset.tried='1';img.src=img.dataset.cultureFallback;}else{img.hidden=true;img.parentElement.classList.add('unavailable');}};
+    img.addEventListener('error',onError);
+    if(img.complete&&!img.naturalWidth)onError();
+  });
+}
 function fact(n){
   const f=FACTS[n-1],phase=phases[n-1],qIndex=questionNumbers[n-1];
+  if(f.feature)return culture(f);
   const img=photo(f.photoUrl,f.photoPage,f.displayCaption||f.caption,f.credit,String(n).padStart(2,'0')+' / '+FACTS.length,f.place);
   const meta='<div class="inline-meta">'+esc(f.place)+'<span class="sep"></span>'+esc(f.tag)+'</div>';
   let right='';
@@ -79,7 +96,7 @@ function ending(){
   return img+panel(right);
 }
 function render(){
-  $('screen').dataset.phase=slide===0?'intro':slide===total-1?'ending':['clue','story','discuss'][phases[slide-1]];
+  $('screen').dataset.phase=slide===0?'intro':slide===total-1?'ending':FACTS[slide-1].feature?'culture':['clue','story','discuss'][phases[slide-1]];
   $('screen').innerHTML=slide===0?intro():slide===total-1?ending():fact(slide);
   $('progressFill').style.width=(100*(slide+1)/total)+'%';
   $('progress').setAttribute('aria-valuemax',String(total));
@@ -89,7 +106,8 @@ function render(){
   $('prev').disabled=slide===0;
   $('next').disabled=slide===total-1;
   $('next').textContent=slide===total-2?'Final thoughts':'Next story';
-  $('screen').querySelectorAll('.visual img').forEach(img=>{
+  bindCultureImages($('screen'));
+  $('screen').querySelectorAll('.visual img:not([data-culture-fallback])').forEach(img=>{
     const handleError=()=>{
       if(img.dataset.fallbackUrl && img.dataset.fallbackAttempted!=='1'){
         img.dataset.fallbackAttempted='1';
@@ -114,7 +132,7 @@ function go(n){
   render();
 }
 function setPhase(n){
-  if(slide<=0||slide>=total-1)return;
+  if(slide<=0||slide>=total-1||FACTS[slide-1].feature)return;
   phases[slide-1]=Math.max(0,Math.min(2,n));
   render();
 }
@@ -146,14 +164,15 @@ function initDialogs(){
   });
 }
 function buildPrint(){
-  $('onlyPrint').innerHTML='<div class="printpage"><img src="'+esc(COVER.url)+'" onerror="this.onerror=null;this.src=\'assets/photos/cover.jpg\'" alt=""><div class="printtext"><h2>AN UNLIKELY FIELD GUIDE</h2><h1>Welcome to Bolivia</h1><p>Eleven surprising true stories, remarkable images, and interesting questions linking Bolivia to a student’s own city, country and culture.</p><h2>TEACHING FLOW</h2><p>01 · Ask for a prediction</p><p>02 · Reveal the fascinating story</p><p>03 · Explore a question about the student’s world</p></div></div>'+
-    FACTS.map((f,i)=>'<div class="printpage"><img src="'+esc(f.photoUrl)+'" alt=""'+(f.photoFraming?' data-photo-framing="'+esc(f.photoFraming)+'"':'')+'><div class="printtext">'+
+  $('onlyPrint').innerHTML='<div class="printpage"><img src="'+esc(COVER.url)+'" onerror="this.onerror=null;this.src=\'assets/photos/cover.jpg\'" alt=""><div class="printtext"><h2>AN UNLIKELY FIELD GUIDE</h2><h1>Welcome to Bolivia</h1><p>Twelve cultural and natural discoveries, remarkable images, and interesting questions linking Bolivia to a student’s own city, country and culture.</p><h2>TEACHING FLOW</h2><p>01 · Ask for a prediction</p><p>02 · Reveal the fascinating story</p><p>03 · Explore a question about the student’s world</p></div></div>'+
+    FACTS.map((f,i)=>f.feature?'<div class="printpage culture-print">'+mosaic(f,true)+'<div class="printtext">'+cultureContent(f)+'</div></div>':'<div class="printpage"><img src="'+esc(f.photoUrl)+'" alt=""'+(f.photoFraming?' data-photo-framing="'+esc(f.photoFraming)+'"':'')+'><div class="printtext">'+
     '<h2>'+String(i+1).padStart(2,'0')+' · '+esc(f.tag)+'</h2>'+
     '<h1>'+esc(f.title)+'</h1><p class="pq">GUESS: '+esc(f.hook)+'</p>'+
     '<p>'+esc(f.story)+'</p><p>'+esc(f.extra)+'</p><h2>THINK DEEPER</h2>'+
     f.q.map(q=>'<p class="pq">• '+esc(q)+'</p>').join('')+
     '<h2>A DIFFERENT ANGLE</h2>'+f.home.map(q=>'<p class="pq">• '+esc(q)+'</p>').join('')+
     '</div></div>').join('');
+  bindCultureImages($('onlyPrint'));
 }
 $('screen').addEventListener('click',e=>{
   const btn=e.target.closest('[data-action]');
@@ -173,7 +192,7 @@ document.addEventListener('keydown',e=>{
   if(e.target.closest('button,a'))return;
   if(e.key==='ArrowRight'||e.key==='PageDown')go(slide+1);
   else if(e.key==='ArrowLeft'||e.key==='PageUp')go(slide-1);
-  else if((e.key===' '||e.key==='Enter')&&slide>0&&slide<total-1){
+  else if((e.key===' '||e.key==='Enter')&&slide>0&&slide<total-1&&!FACTS[slide-1].feature){
     e.preventDefault();setPhase((phases[slide-1]+1)%3);
   }
 });

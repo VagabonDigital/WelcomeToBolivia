@@ -91,14 +91,29 @@ try:
     assert driver.execute_script("return slide")==5,"Chapter navigation failed"
     photo_fails=[]
     fact_count=driver.execute_script("return FACTS.length")
-    assert fact_count==11, "Expected eleven stories"
-    expected_order=["The place where you walk through the sky","The flying cholitas","The city that commutes through the clouds","The vertical dinosaur highway","The frog wearing a baggy suit","The navy with no ocean","The zebra crossing… with actual zebras","Pink dolphins in a landlocked country","The clock that went backwards","The civilisation before the Incas","The mountain that changed global history"]
+    assert fact_count==12, "Expected twelve chapters"
+    expected_order=["The place where you walk through the sky","The flying cholitas","The city that commutes through the clouds","The vertical dinosaur highway","The frog wearing a baggy suit","The navy with no ocean","The zebra crossing… with actual zebras","Pink dolphins in a landlocked country","The clock that went backwards","The civilisation before the Incas","The living Andes.","The mountain that changed global history"]
     assert driver.execute_script("return FACTS.map(f=>f.title)")==expected_order,"Story order changed"
     assert driver.execute_script("return Array.from(document.querySelectorAll('#chaptersList [data-slide]')).slice(1,-1).map(b=>b.textContent.trim().replace(/^\\d+\\s*/,''))")==expected_order,"Chapter menu out of order"
     assert driver.execute_script("return Array.from(document.querySelectorAll('#onlyPrint .printpage h1')).slice(1).map(h=>h.textContent)")==expected_order,"Print order incorrect"
     # Start each story in clue mode; earlier interaction checks leave story one in discussion mode.
     for i in range(1,fact_count+1):
         driver.execute_script("phases[arguments[0]-1]=0; go(arguments[0])",i)
+        if driver.execute_script("return !!FACTS[slide-1].feature"):
+            assert driver.execute_script("return document.querySelector('#screen').dataset.phase")=="culture"
+            assert driver.execute_script("return document.querySelector('.panel .display').textContent")==expected_order[i-1]
+            assert driver.execute_script("return document.querySelectorAll('.culture-mosaic img').length")==4
+            assert driver.execute_script("return document.querySelectorAll('.culture-topic').length")==4
+            assert driver.execute_script("return !document.querySelector('[data-action=reveal]')")
+            wait.until(lambda d:d.execute_script("return Array.from(document.querySelectorAll('#screen .culture-mosaic img')).every(im=>im.naturalWidth>0||im.hidden)"))
+            print("CULTURE IMAGES:",driver.execute_script("return Array.from(document.querySelectorAll('#screen .culture-mosaic img')).map(im=>({loaded:im.naturalWidth>0,src:im.currentSrc}))"),flush=True)
+            for w,h in [(1774,862),(1366,768),(1024,768),(390,844)]:
+                size(w,h)
+                assert driver.execute_script("return document.documentElement.scrollHeight-innerHeight")<=2
+                assert driver.execute_script("return document.querySelector('.culture-mosaic').getBoundingClientRect().height")>0
+                assert driver.execute_script("return parseFloat(getComputedStyle(document.querySelector('.culture-topic p')).fontSize)")>=16
+            size(1774,862)
+            continue
         wait.until(lambda d:d.execute_script("return document.querySelector('.visual img').complete"))
         natural=driver.execute_script("return document.querySelector('.visual img').naturalWidth")
         assert driver.execute_script("return document.querySelector('.panel .display').textContent")==expected_order[i-1], "Wrong story rendered"

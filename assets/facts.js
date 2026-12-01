@@ -394,6 +394,70 @@ const FACTS=[
     "displayCaption": "Kalasasaya Temple · Tiwanaku, Bolivia"
   },
   {
+    "title": "The living Andes.",
+    "feature": true,
+    "tag": "CULTURE / HERITAGE",
+    "caption": "Heritage and traditions · The Andes",
+    "intro": "An ancient heritage. A living culture.",
+    "themes": [
+      {
+        "title": "The people",
+        "body": "Aymara and Quechua communities keep their languages and identities alive. Bolivia is also home to many Indigenous peoples beyond the Andes.",
+        "alt": "Women in traditional dress celebrating in La Paz",
+        "author": "José Millán (Jmillan325)",
+        "license": "CC BY-SA 4.0",
+        "position": "50% 36%",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Cholitas_bolivianas_en_la_fiesta_del_El_Preste_La_Paz_Bolivia.jpg/960px-Cholitas_bolivianas_en_la_fiesta_del_El_Preste_La_Paz_Bolivia.jpg",
+        "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Cholitas_bolivianas_en_la_fiesta_del_El_Preste_La_Paz_Bolivia.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cholitas_bolivianas_en_la_fiesta_del_El_Preste_La_Paz_Bolivia.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      {
+        "title": "The Inca legacy",
+        "body": "The Incas ruled much of the Andes, including parts of Bolivia. Isla del Sol on Lake Titicaca was sacred in their traditions.",
+        "alt": "Inca palace ruins at Pilko Kaina, Isla del Sol",
+        "author": "Dan Lundberg",
+        "license": "CC BY-SA 2.0",
+        "position": "50% 35%",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/20170811_Bolivia_1727_Pilko_Kaina_sRGB_(26204428469).jpg/960px-20170811_Bolivia_1727_Pilko_Kaina_sRGB_(26204428469).jpg",
+        "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/fc/20170811_Bolivia_1727_Pilko_Kaina_sRGB_(26204428469).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:20170811_Bolivia_1727_Pilko_Kaina_sRGB_(26204428469).jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      {
+        "title": "Pachamama",
+        "body": "Many Andean communities make offerings to Mother Earth, expressing gratitude for the land and its gifts.",
+        "alt": "A ceremonial offering to Pachamama",
+        "author": "Casi metro y medio",
+        "license": "CC BY-SA 4.0",
+        "position": "50% 50%",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Mesa_de_khoa%2C_quema_de_ofrenda_a_la_Pachamama.jpg/960px-Mesa_de_khoa%2C_quema_de_ofrenda_a_la_Pachamama.jpg",
+        "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Mesa_de_khoa%2C_quema_de_ofrenda_a_la_Pachamama.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Mesa_de_khoa%2C_quema_de_ofrenda_a_la_Pachamama.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      {
+        "title": "Living traditions",
+        "body": "Weaving, music and festivals carry knowledge across generations. Ayni, or mutual help, connects families and communities.",
+        "alt": "A Bolivian family with a colourful traditional weaving loom",
+        "author": "Pixelchic1994",
+        "license": "CC BY-SA 4.0",
+        "position": "60% 50%",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Bolivia_Andean_Women_weaving_a_blanket.jpg/960px-Bolivia_Andean_Women_weaving_a_blanket.jpg",
+        "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Bolivia_Andean_Women_weaving_a_blanket.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Bolivia_Andean_Women_weaving_a_blanket.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "question": "Which traditions from your ancestors are still part of your everyday life?",
+    "sources": [
+      "https://americanindian.si.edu/inkaroad/inkaroadtoday/tawantinsuyu-today.html",
+      "https://americanindian.si.edu/nk360/inka-water/reciprocity/reciprocity",
+      "https://whc.unesco.org/en/statesparties/bo",
+      "https://www.unesco.org/en/countries/bo/lists-and-nominations"
+    ]
+  },
+  {
     "icon": "⛰️",
     "tag": "POTOSÍ / HISTORY",
     "place": "CERRO RICO, POTOSÍ",

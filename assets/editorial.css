@@ -91,3 +91,19 @@ button:focus-visible,a:focus-visible{outline:3px solid #e49c53;outline-offset:3p
 
 /* Mirror the selected dolphin photograph without modifying the source. */
 img[data-photo-framing="mirror"]{scale:-1 1}
+
+/* Special editorial feature: four still photographs, one cultural overview. */
+.culture-mosaic{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:3px;min-width:0;min-height:0;height:100%;background:var(--paper);overflow:hidden}
+.culture-tile{position:relative;overflow:hidden;margin:0;min-height:0;min-width:0;background:#233c34;color:#f7f5ee}
+.culture-tile img{width:100%;height:100%;object-fit:cover;display:block;animation:none}
+.culture-tile figcaption{display:none}
+.culture-tile.unavailable figcaption{display:flex;height:100%;align-items:center;justify-content:center;padding:12px;text-align:center;font-size:14px}
+#screen[data-phase="culture"] .display{margin-bottom:8px;font-size:clamp(39px,3.2vw,60px)}
+.culture-intro{font-size:clamp(16px,1.2vw,20px);color:var(--accent);margin:0 0 15px;line-height:1.35}
+.culture-topics{display:grid;gap:10px}
+.culture-topic h2{font-size:clamp(17px,1.2vw,21px);line-height:1.25;margin:0 0 3px;font-weight:700;color:var(--ink)}
+.culture-topic p{font-size:clamp(16px,1.17vw,20px);line-height:1.4;margin:0;color:#34473f}
+.culture-question{font-size:clamp(18px,1.4vw,24px);line-height:1.4;font-weight:500;border-top:1px solid var(--line);padding-top:14px;margin:17px 0 0;color:var(--ink)}
+@media(max-height:720px) and (min-width:861px){#screen[data-phase="culture"] .panel{padding:20px clamp(18px,2.2vw,38px)}.culture-topics{gap:7px}.culture-intro{margin-bottom:10px}.culture-question{margin-top:12px;padding-top:10px}}
+@media(max-width:860px){#screen[data-phase="culture"]{grid-template-rows:42% minmax(0,58%)}#screen[data-phase="culture"] .panel-inner{margin:0}.culture-topic p{font-size:17px}}
+@media print{.culture-print .culture-mosaic{height:175mm}.culture-print .culture-tile img{height:100%}.culture-print .culture-intro{font-size:12pt}.culture-print .culture-topic h2{font-size:12pt;letter-spacing:0;text-transform:none;color:#20302a;margin:0 0 3pt}.culture-print .culture-topic p{font-size:10.5pt;margin:0}.culture-print .culture-question{font-size:12pt}.culture-print .culture-topics{gap:8pt}}
