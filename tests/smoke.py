@@ -33,6 +33,7 @@ def stats():
         panelScroll:panel.scrollHeight-panel.clientHeight,
         titleTop:h.top-panel.getBoundingClientRect().top,
         titleBottom:h.bottom-p.bottom,
+        titleLines:h.height/parseFloat(getComputedStyle(title).lineHeight),
         screen:Math.round(rect(document.querySelector('.screen')).height),
         imageWidth:document.querySelector('.visual img').naturalWidth
       };
@@ -47,6 +48,14 @@ def check_layout(width,height,strict_intro=True):
     assert info["titleTop"]>=-1,"Intro title starts above panel"
     assert info["titleBottom"]<=1,"Intro title extends below panel"
     assert info["imageWidth"]>100,"Cover image failed to load"
+    assert 1.8<=info["titleLines"]<=2.15,"Intro title is not exactly two lines"
+    alignment = driver.execute_script("""
+      const button=document.getElementById('indexBtn').getBoundingClientRect();
+      const chevron=document.querySelector('#indexBtn .chevron').getBoundingClientRect();
+      return Math.abs((button.top+button.bottom)/2-(chevron.top+chevron.bottom)/2);
+    """)
+    assert alignment<3, f"Chapters chevron misaligned: {alignment}px"
+
     cover = driver.execute_script("""
       const im=document.querySelector('.visual img');
       return {source:im.currentSrc, fallback:im.dataset.fallbackAttempted==='1', loaded:im.naturalWidth>100}
@@ -68,6 +77,9 @@ try:
     assert driver.execute_script("return phases[0]") == 0
     driver.execute_script("document.querySelector('[data-action=reveal]').click()")
     assert driver.execute_script("return phases[0]") == 1,"Reveal does not work"
+    story_font=driver.execute_script("return parseFloat(getComputedStyle(document.querySelector('.story-copy')).fontSize)")
+    assert story_font>=20, f"Story body remains too small for screen sharing: {story_font}px"
+    assert driver.execute_script("return document.documentElement.scrollHeight-innerHeight")<=2, "Story causes outer page scrolling"
     driver.execute_script("document.querySelector('[data-action=discuss]').click()")
     assert driver.execute_script("return phases[0]") == 2,"Discussion mode does not work"
     before=driver.execute_script("return questionNumbers[0]")
@@ -85,6 +97,6 @@ try:
         if natural<100:photo_fails.append(i)
     assert not photo_fails,f"Photo failures: {photo_fails}"
     assert driver.execute_script("return document.querySelectorAll('#onlyPrint .printpage').length")==11,"Print pages missing"
-    print("PASS: 4 viewport layouts, 11 local photographs, reveal, discuss, question, chapter navigation and print content.",flush=True)
+    print("PASS: two-line intro, aligned chevron, readable story type, 4 viewports, all photographs, reveal, discuss, questions, chapter navigation and print.",flush=True)
 finally:
     driver.quit()
