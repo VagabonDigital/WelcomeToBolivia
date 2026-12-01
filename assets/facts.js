@@ -362,7 +362,7 @@ const FACTS=[
     "hook": "Imagine this stone gateway could talk. How old do you think it is?",
     "tease": "The Incas were not the beginning of Andean civilisation.",
     "story": "Tiwanaku was the centre of a powerful pre-Inca society near Lake Titicaca. Its influence flourished especially around AD 500–900. Monumental stone architecture, ceremonial sites and ingenious farming systems reveal a sophisticated civilisation centuries before the Inca expansion.",
-    "extra": "The striking Gate of the Sun is one of the best-known surviving monuments.",
+    "extra": "The entrance to the Kalasasaya Temple frames the Ponce monolith, one of Tiwanaku’s striking stone sculptures.",
     "q": [
       "If you could spend a day in Tiwanaku when it was a living city, what would you want to discover?",
       "If only one object from our time survived for a thousand years, what would you want it to be?"
@@ -381,13 +381,17 @@ const FACTS=[
         "very large, impressive or historically important"
       ]
     ],
-    "photo": "Puerta del Sol, Tiwanaku.jpg",
-    "credit": "Fabricio Nina · CC BY 4.0",
-    "caption": "The Gate of the Sun at Tiwanaku, Bolivia.",
+    "photo": "Kalasasaya Temple, Tiwanaku",
+    "credit": "GetYourGuide · photographer unverified",
+    "caption": "Kalasasaya Temple entrance viewed from the Semi-Subterranean Temple at Tiwanaku, Bolivia.",
     "source": "https://whc.unesco.org/en/list/567/",
-    "photoUrl": "assets/photos/tiwanaku.jpg",
-    "photoPage": "https://commons.wikimedia.org/wiki/File:Puerta_del_Sol%2C_Tiwanaku.jpg",
-    "displayCaption": "Gate of the Sun · Tiwanaku"
+    "photoUrl": "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cwidth=400%2Cheight=265%2Cdpr=2/tour_img/7561d6192d11c66bec527001a10ab4fdc04989ed14947bcdb44f6bfb88f850ad.jpg",
+    "photoPage": "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cwidth=400%2Cheight=265%2Cdpr=2/tour_img/7561d6192d11c66bec527001a10ab4fdc04989ed14947bcdb44f6bfb88f850ad.jpg",
+    "photoFallbackUrl": "assets/photos/tiwanaku.jpg",
+    "photoFallbackPage": "https://commons.wikimedia.org/wiki/File:Puerta_del_Sol%2C_Tiwanaku.jpg",
+    "photoFallbackCredit": "Fabricio Nina · CC BY 4.0",
+    "photoFallbackCaption": "Gate of the Sun · Tiwanaku, Bolivia",
+    "displayCaption": "Kalasasaya Temple · Tiwanaku, Bolivia"
   },
   {
     "icon": "⛰️",
