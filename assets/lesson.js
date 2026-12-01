@@ -18,8 +18,9 @@ const endingQuestions=[
 function photo(url,page,caption,credit,index,label){
   const source=url===COVER.url?{photoFallbackUrl:COVER.fallbackUrl,photoFallbackCaption:'Mi Teleférico · La Paz, Bolivia'}:FACTS.find(f=>f.photoUrl===url);
   const fallback=source?.photoFallbackUrl?' data-fallback-url="'+esc(source.photoFallbackUrl)+'" data-fallback-caption="'+esc(source.photoFallbackCaption||caption)+'"':'';
+  const framing=source?.photoFraming?' data-photo-framing="'+esc(source.photoFraming)+'"':'';
   return '<div class="visual">'+
-    '<img alt="'+esc(caption)+'" src="'+esc(url)+'" loading="eager"'+fallback+'>'+
+    '<img alt="'+esc(caption)+'" src="'+esc(url)+'" loading="eager"'+fallback+framing+'>'+
     '<div class="photo-fallback" hidden>Photograph unavailable</div>'+
     '<div class="photo-footer"><div class="photo-caption">'+esc(caption)+'</div></div>'+
     '</div>';
@@ -95,6 +96,7 @@ function render(){
         img.alt=text;
         const caption=img.parentElement.querySelector('.photo-caption');
         if(caption)caption.textContent=text;
+        delete img.dataset.photoFraming;
         img.src=img.dataset.fallbackUrl;
         return;
       }

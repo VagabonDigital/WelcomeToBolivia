@@ -105,17 +105,18 @@ const FACTS=[
         "a cabin that carries people along a suspended cable"
       ]
     ],
-    "photo": "User-selected Mi Teleférico photograph",
-    "credit": "Google image thumbnail · original photographer and reuse rights unverified",
-    "caption": "Mi Teleférico above La Paz, Bolivia.",
+    "photo": "Yellow gondolas above the clouds with Illimani",
+    "credit": "Related version bears Alexis Fotografía watermark · original attribution and reuse rights unverified",
+    "caption": "Mi Teleférico gondolas above clouds with Illimani in the background.",
     "source": "https://www.guinnessworldrecords.com/world-records/451860-largest-public-transit-cable-car-network",
-    "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQooQEQcP338MnEwHr4lJ8gy7PZyaIc5HUQStqgZ6QYXfRRAPAjOyLYqm7a&s=10",
-    "photoPage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQooQEQcP338MnEwHr4lJ8gy7PZyaIc5HUQStqgZ6QYXfRRAPAjOyLYqm7a&s=10",
+    "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUbS0eIrVhcT4UvgcR4WMm1OdhSj-yHOuy7BteN2_zrZElCtNW05R_8rsM&s=10",
+    "photoPage": "https://www.pinterest.com/pin/804455552170199248/",
     "photoFallbackUrl": "assets/photos/cover.jpg",
     "photoFallbackPage": "https://commons.wikimedia.org/wiki/File:Mi_Telef%C3%A9rico%2C_La_Paz%2C_Bolivia_%28cropped%29.jpg",
     "photoFallbackCredit": "Parallelepiped09 · CC0",
-    "displayCaption": "Mi Teleférico · La Paz, Bolivia",
-    "photoFallbackCaption": "Mi Teleférico · La Paz, Bolivia"
+    "displayCaption": "Mi Teleférico · Illimani, La Paz",
+    "photoFallbackCaption": "Mi Teleférico · La Paz, Bolivia",
+    "photoFraming": "clouds"
   },
   {
     "icon": "🦖",

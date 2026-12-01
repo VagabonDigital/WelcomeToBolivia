@@ -87,3 +87,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #e49c53;outline-offset:3p
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.001ms!important;transition-duration:.001ms!important}}
 /* Compact slide position beside the existing progress bar. */
 .progress-group{display:flex;align-items:center;justify-content:center;gap:10px;flex:1;min-width:0}.progress-group .progress{margin:0;min-width:0;flex-shrink:1}.progress-count{font:500 11px 'DM Mono',monospace;color:var(--ink);white-space:nowrap;flex-shrink:0}@media(max-width:540px){.progress-group{gap:6px}.progress-count{font-size:10px}}
+
+/* Keep the peak and gondolas visible in the square cloud photograph. */
+.visual img[data-photo-framing="clouds"]{object-position:50% 35%}
+@media(max-width:860px),(min-aspect-ratio:2/1){.visual img[data-photo-framing="clouds"]{object-fit:contain;object-position:center;background:#b5c6e6}}
