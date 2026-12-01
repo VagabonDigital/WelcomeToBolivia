@@ -114,7 +114,7 @@ const FACTS=[
     "photoFallbackUrl": "assets/photos/cover.jpg",
     "photoFallbackPage": "https://commons.wikimedia.org/wiki/File:Mi_Telef%C3%A9rico%2C_La_Paz%2C_Bolivia_%28cropped%29.jpg",
     "photoFallbackCredit": "Parallelepiped09 · CC0",
-    "displayCaption": "Mi Teleférico · AI-assisted reconstruction",
+    "displayCaption": "Mi Teleférico · La Paz, Bolivia",
     "photoFallbackCaption": "Mi Teleférico · La Paz, Bolivia",
     "photoOriginalUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUbS0eIrVhcT4UvgcR4WMm1OdhSj-yHOuy7BteN2_zrZElCtNW05R_8rsM&s=10",
     "photoOriginalPage": "https://www.pinterest.com/pin/804455552170199248/",
