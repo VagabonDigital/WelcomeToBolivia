@@ -102,8 +102,8 @@ try:
         if driver.execute_script("return !!FACTS[slide-1].feature"):
             assert driver.execute_script("return document.querySelector('#screen').dataset.phase")=="culture"
             assert driver.execute_script("return document.querySelector('.panel .display').textContent")==expected_order[i-1]
-            assert driver.execute_script("return document.querySelectorAll('.culture-mosaic img').length")==4
-            assert driver.execute_script("return document.querySelectorAll('.culture-topic').length")==4
+            assert driver.execute_script("return document.querySelectorAll('#screen .culture-mosaic img').length")==4
+            assert driver.execute_script("return document.querySelectorAll('#screen .culture-topic').length")==4
             assert driver.execute_script("return !document.querySelector('[data-action=reveal]')")
             wait.until(lambda d:d.execute_script("return Array.from(document.querySelectorAll('#screen .culture-mosaic img')).every(im=>im.naturalWidth>0||im.hidden)"))
             print("CULTURE IMAGES:",driver.execute_script("return Array.from(document.querySelectorAll('#screen .culture-mosaic img')).map(im=>({loaded:im.naturalWidth>0,src:im.currentSrc}))"),flush=True)
