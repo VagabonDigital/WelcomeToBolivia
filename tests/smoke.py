@@ -94,6 +94,11 @@ try:
         driver.execute_script("go(arguments[0])",i)
         wait.until(lambda d:d.execute_script("return document.querySelector('.visual img').complete"))
         natural=driver.execute_script("return document.querySelector('.visual img').naturalWidth")
+        if i==1:
+            print("NAVY IMAGE:",json.dumps(driver.execute_script("""
+              const im=document.querySelector('.visual img');
+              return {source:im.currentSrc, fallback:im.dataset.fallbackAttempted==='1', naturalWidth:im.naturalWidth}
+            """)),flush=True)
         if natural<100:photo_fails.append(i)
     assert not photo_fails,f"Photo failures: {photo_fails}"
     assert driver.execute_script("return document.querySelectorAll('#onlyPrint .printpage').length")==11,"Print pages missing"
