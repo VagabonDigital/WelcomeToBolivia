@@ -262,7 +262,7 @@ const FACTS=[
     "icon": "🗣️",
     "tag": "IDENTITY / LANGUAGES",
     "place": "ACROSS BOLIVIA",
-    "title": "One country. Thirty-seven official languages.",
+    "title": "One country. Many voices.",
     "hook": "Take a guess: how many official languages does Bolivia have?",
     "tease": "The answer is much, much higher than two.",
     "story": "Bolivia’s 2009 Constitution recognises Spanish and 36 Indigenous languages, including Aymara, Quechua and Guaraní. That does not mean every Bolivian speaks them all; the languages belong to different communities, and some are endangered.",
