@@ -30,7 +30,7 @@ function button(text,action,kind){
   return '<button class="'+(kind==='text'?'text-button':'primary')+'" data-action="'+esc(action)+'">'+text+'</button>';
 }
 function intro(){
-  const img=photo(COVER.url,COVER.page,'La Paz, Bolivia',COVER.credit,'00 / 10','AN UNLIKELY FIELD GUIDE');
+  const img=photo(COVER.url,COVER.page,'Tomarapi church beneath Nevado Sajama, Bolivia',COVER.credit,'00 / 10','AN UNLIKELY FIELD GUIDE');
   const right='<h1 class="display hero">Welcome<br>to <em>Bolivia.</em></h1>'+
     '<p class="dek">A country of improbable things.</p>'+
     '<p class="lead">Ten extraordinary stories. Real photographs. And a few questions about your part of the world.</p>'+
@@ -130,7 +130,7 @@ function initDialogs(){
     FACTS.map((f,i)=>'<button data-slide="'+(i+1)+'"><span class="no">'+String(i+1).padStart(2,'0')+'</span>'+esc(f.title)+'</button>').join('')+
     '<button data-slide="'+(total-1)+'"><span class="no">11</span> Your extraordinary story</button>';
   $('creditsList').innerHTML=
-    '<div class="credit-row"><b>Intro photo trial:</b> Airbnb-hosted image; photographer and reuse rights not verified. <a target="_blank" rel="noopener noreferrer" href="'+esc(COVER.page)+'">Source ↗</a>. If unavailable, the lesson shows the original photograph by '+esc(COVER.fallbackCredit)+' (<a target="_blank" rel="noopener noreferrer" href="'+esc(COVER.fallbackPage)+'">licence ↗</a>).</div>'+
+    '<div class="credit-row"><b>Intro photo trial:</b> Tomarapi church and Nevado Sajama, hosted by South America Planet; photographer and reuse rights not verified. <a target="_blank" rel="noopener noreferrer" href="'+esc(COVER.page)+'">Source ↗</a>. If unavailable, the lesson shows the original photograph by '+esc(COVER.fallbackCredit)+' (<a target="_blank" rel="noopener noreferrer" href="'+esc(COVER.fallbackPage)+'">licence ↗</a>).</div>'+
     FACTS.map((f,i)=>'<div class="credit-row"><b>'+String(i+1).padStart(2,'0')+'. '+esc(f.title)+':</b> '+esc(f.credit)+'. <a target="_blank" rel="noopener noreferrer" href="'+esc(f.photoPage)+'">Original & licence ↗</a></div>').join('');
   document.querySelectorAll('.drawer').forEach(dialog=>{
     dialog.addEventListener('click',e=>{
