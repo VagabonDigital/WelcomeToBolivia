@@ -302,17 +302,16 @@ const FACTS=[
         "the natural environment where an animal lives"
       ]
     ],
-    "photo": "User-selected pink river dolphin photograph",
-    "photoFraming": "mirror",
-    "credit": "User-selected Google image thumbnail · original photographer and location unverified",
-    "caption": "Pink river dolphin surfacing.",
+    "photo": "pink-dolphin.webp",
+    "credit": "Kontiki Hikes · original photographer and location unverified",
+    "caption": "Two pink dolphins emerging from the water.",
     "source": "https://bolivia.conservation.org/concursos/especies-amenazadas/delfin-boliviano-de-rio",
-    "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyfq6wFfVjMN_tJhpT49gsky5AG-W8WU5c8TgQkY35RSxhJo6EAPW0a2ul&s=10",
-    "photoPage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyfq6wFfVjMN_tJhpT49gsky5AG-W8WU5c8TgQkY35RSxhJo6EAPW0a2ul&s=10",
+    "photoUrl": "https://kontikihikes.com/wp-content/uploads/2026/08/pink-dolphin.webp",
+    "photoPage": "https://kontikihikes.com/wp-content/uploads/2026/08/pink-dolphin.webp",
     "photoFallbackUrl": "assets/photos/dolphin.jpg",
     "photoFallbackPage": "https://commons.wikimedia.org/wiki/File:Inia_geoffrensis_boliviensis_9274062.jpg",
     "photoFallbackCredit": "Ramon and Suzanne Vargas · CC BY-SA 4.0",
-    "displayCaption": "Pink river dolphin · Amazon Basin",
+    "displayCaption": "Pink river dolphins · Amazon Basin",
     "photoFallbackCaption": "Bolivian river dolphin · Amazon Basin"
   },
   {
