@@ -42,10 +42,10 @@ function button(text,action,kind){
 }
 function intro(){
   const img=photo(COVER.url,COVER.page,'Tomarapi church · Nevado Sajama, Bolivia',COVER.credit,'00 / 10','AN UNLIKELY FIELD GUIDE');
-  const right='<h1 class="display hero">Welcome<br>to <em>Bolivia.</em></h1>'+
+  const right='<h1 class="display hero">Welcome to<br><em>Bolivia.</em></h1>'+
     '<p class="dek">A country of improbable things.</p>'+
     '<p class="lead">Ten extraordinary stories. Real photographs. And a few questions about your part of the world.</p>'+
-    '<div class="ctas">'+button('Explore Bolivia <span aria-hidden="true">↗</span>','begin')+'</div>';
+    '<div class="ctas">'+button('Explore Bolivia','begin')+'</div>';
   return img+panel(right);
 }
 function chapterLabel(n,f,which){
@@ -59,13 +59,13 @@ function fact(n){
   if(phase===0){
     right='<h1 class="display">'+esc(f.title)+'</h1>'+
       '<p class="prompt">'+esc(f.hook)+'</p>'+
-      '<div class="ctas">'+button('Reveal the story <span aria-hidden="true">↗</span>','reveal')+'</div>';
+      '<div class="ctas">'+button('Reveal the story','reveal')+'</div>';
   }else if(phase===1){
     right='<h1 class="display">'+esc(f.title)+'</h1>'+
       '<p class="story-copy">'+esc(f.story)+'</p>'+
       '<p class="story-extra">'+esc(f.extra)+'</p>'+
-      '<div class="ctas">'+button('Let’s talk about it <span aria-hidden="true">↗</span>','discuss')+
-      button('← The question','clue','text')+'</div>';
+      '<div class="ctas">'+button('Let’s talk about it','discuss')+
+      button('Back to question','clue','text')+'</div>';
   }else{
     right='<h1 class="display">Over to <em>you.</em></h1>'+
       '<div class="discuss-block"><div class="discuss-label">Something to consider</div>'+
@@ -73,8 +73,8 @@ function fact(n){
       '<div class="discuss-block"><div class="discuss-label">In your country</div>'+
       '<p class="discuss-question">'+esc(f.home[qIndex%f.home.length])+'</p></div>'+
       '<div class="vocab-line">'+f.words.map(w=>'<b>'+esc(w[0])+'</b> — '+esc(w[1])).join(' &nbsp; · &nbsp; ')+'</div>'+
-      '<div class="ctas">'+button('Another question <span aria-hidden="true">↻</span>','angle')+
-      button('← The story','story','text')+'</div>';
+      '<div class="ctas">'+button('Another question','angle')+
+      button('Back to story','story','text')+'</div>';
   }
   return img+panel(right);
 }
@@ -82,8 +82,8 @@ function ending(){
   const img=photo(COVER.fallbackUrl,COVER.fallbackPage,'Mi Teleférico · La Paz, Bolivia',COVER.fallbackCredit,'FIN / 10','ONE COUNTRY, A THOUSAND STORIES');
   const right='<h1 class="display">Every country has an <em>extraordinary story.</em></h1>'+
     '<p class="prompt">'+esc(endingQuestions[closingQuestion%endingQuestions.length])+'</p>'+
-    '<div class="ctas">'+button('Another question ↻','ending-next')+
-    button('Explore the stories →','chapters','text')+'</div>';
+    '<div class="ctas">'+button('Another question','ending-next')+
+    button('Explore the stories','chapters','text')+'</div>';
   return img+panel(right);
 }
 function render(){
@@ -94,7 +94,7 @@ function render(){
   $('progress').setAttribute('aria-valuetext',String(slide+1)+' of '+total+' slides');
   $('prev').disabled=slide===0;
   $('next').disabled=slide===total-1;
-  $('next').textContent=slide===total-2?'Final thoughts →':'Next story →';
+  $('next').textContent=slide===total-2?'Final thoughts':'Next story';
   $('screen').querySelectorAll('.visual img').forEach(img=>{
     img.addEventListener('error',()=>{
       if(img.dataset.coverTrial==='1' && img.dataset.fallbackAttempted!=='1'){
