@@ -29,7 +29,7 @@ const PHOTO_CAPTIONS=[
 ];
 function photo(url,page,caption,credit,index,label){
   return '<div class="visual">'+
-    '<img alt="'+esc(caption)+'" src="'+esc(url)+'" loading="eager"'+(url===COVER.url?' data-cover-trial="1"':url===FACTS[0].photoUrl?' data-navy-trial="1"':url===FACTS[1].photoUrl?' data-clock-trial="1"':'')+'>'+
+    '<img alt="'+esc(caption)+'" src="'+esc(url)+'" loading="eager"'+(url===COVER.url?' data-cover-trial="1"':url===FACTS[0].photoUrl?' data-navy-trial="1"':url===FACTS[1].photoUrl?' data-clock-trial="1"':url===FACTS[2].photoUrl?' data-dino-trial="1"':'')+'>'+
     '<div class="photo-fallback" hidden>Photograph unavailable</div>'+
     '<div class="photo-footer"><div class="photo-caption">'+esc(caption)+'</div></div>'+
     '</div>';
@@ -117,6 +117,11 @@ function render(){
         img.alt='Backwards clock · La Paz';
         const caption=img.parentElement.querySelector('.photo-caption');
         if(caption)caption.textContent='Backwards clock · La Paz';
+        return;
+      }
+      if(img.dataset.dinoTrial==='1' && img.dataset.fallbackAttempted!=='1'){
+        img.dataset.fallbackAttempted='1';
+        img.src=FACTS[2].photoFallbackUrl;
         return;
       }
       img.hidden=true;
