@@ -94,7 +94,6 @@ function render(){
   $('pageCount').textContent=String(slide+1).padStart(2,'0')+' / '+String(total).padStart(2,'0');
   $('pageLabel').textContent=slide===0?'INTRODUCTION':slide===total-1?'THE FINALE':'STORY '+String(slide).padStart(2,'0')+' OF '+FACTS.length;
   $('progressFill').style.width=(100*(slide+1)/total)+'%';
-  $('progressLabel').textContent=String(Math.round(100*(slide+1)/total))+'%';
   $('prev').disabled=slide===0;
   $('next').disabled=slide===total-1;
   $('next').textContent=slide===total-2?'Final thoughts →':'Next story →';
