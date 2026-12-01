@@ -1,0 +1,85 @@
+#!/usr/bin/env python3
+"""Smoke-test the hosted-style local lesson in headless Chrome."""
+import json
+import time
+from selenium import webdriver
+from selenium.webdriver.chrome.options import Options
+from selenium.webdriver.support.ui import WebDriverWait
+
+opts = Options()
+opts.add_argument("--headless=new")
+opts.add_argument("--no-sandbox")
+opts.add_argument("--disable-dev-shm-usage")
+opts.add_argument("--hide-scrollbars")
+opts.add_argument("--disable-gpu")
+driver = webdriver.Chrome(options=opts)
+wait = WebDriverWait(driver, 12)
+url = "http://127.0.0.1:8765/"
+
+def size(width, height):
+    driver.execute_cdp_cmd("Emulation.setDeviceMetricsOverride", {
+        "width": width, "height": height, "deviceScaleFactor": 1, "mobile": False
+    })
+
+def stats():
+    return driver.execute_script("""
+      const panel=document.querySelector('.panel');
+      const title=panel.querySelector('.display');
+      const rect=x=>x.getBoundingClientRect();
+      const p=rect(panel),h=rect(title);
+      return {
+        viewport:[innerWidth,innerHeight],
+        bodyScroll:document.documentElement.scrollHeight-innerHeight,
+        panelScroll:panel.scrollHeight-panel.clientHeight,
+        titleTop:h.top-panel.getBoundingClientRect().top,
+        titleBottom:h.bottom-p.bottom,
+        screen:Math.round(rect(document.querySelector('.screen')).height),
+        imageWidth:document.querySelector('.visual img').naturalWidth
+      };
+    """)
+
+def check_layout(width,height,strict_intro=True):
+    size(width,height);driver.get(url)
+    wait.until(lambda d: d.execute_script("return !!document.querySelector('.panel .display')"))
+    info=stats()
+    print(f"INTRO {width}x{height}: {json.dumps(info)}",flush=True)
+    assert info["bodyScroll"]<=2,"Body is vertically scrollable"
+    assert info["titleTop"]>=-1,"Intro title starts above panel"
+    assert info["titleBottom"]<=1,"Intro title extends below panel"
+    assert info["imageWidth"]>100,"Cover image failed to load"
+    if strict_intro:
+        assert info["panelScroll"]<=3,"Intro requires scrolling on desktop"
+    return info
+
+try:
+    check_layout(1774,862)
+    check_layout(1366,768)
+    check_layout(1024,768)
+    check_layout(390,844,strict_intro=False)
+    size(1774,862);driver.get(url)
+    wait.until(lambda d: d.execute_script("return !!document.querySelector('.panel .display')"))
+    driver.execute_script("document.querySelector('[data-action=begin]').click()")
+    assert driver.execute_script("return slide") == 1,"Start button does not work"
+    assert driver.execute_script("return phases[0]") == 0
+    driver.execute_script("document.querySelector('[data-action=reveal]').click()")
+    assert driver.execute_script("return phases[0]") == 1,"Reveal does not work"
+    driver.execute_script("document.querySelector('[data-action=discuss]').click()")
+    assert driver.execute_script("return phases[0]") == 2,"Discussion mode does not work"
+    before=driver.execute_script("return questionNumbers[0]")
+    driver.execute_script("document.querySelector('[data-action=angle]').click()")
+    assert driver.execute_script("return questionNumbers[0]")==before+1,"New question does not work"
+    driver.execute_script("document.querySelector('#indexBtn').click()")
+    assert driver.execute_script("return document.querySelector('#indexDialog').classList.contains('open')")
+    driver.execute_script("document.querySelector('[data-slide=\"5\"]').click()")
+    assert driver.execute_script("return slide")==5,"Chapter navigation failed"
+    photo_fails=[]
+    for i in range(1,11):
+        driver.execute_script("go(arguments[0])",i)
+        wait.until(lambda d:d.execute_script("return document.querySelector('.visual img').complete"))
+        natural=driver.execute_script("return document.querySelector('.visual img').naturalWidth")
+        if natural<100:photo_fails.append(i)
+    assert not photo_fails,f"Photo failures: {photo_fails}"
+    assert driver.execute_script("return document.querySelectorAll('#onlyPrint .printpage').length")==11,"Print pages missing"
+    print("PASS: 4 viewport layouts, 11 local photographs, reveal, discuss, question, chapter navigation and print content.",flush=True)
+finally:
+    driver.quit()
