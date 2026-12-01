@@ -76,6 +76,7 @@ function ending(){
   return img+panel(right);
 }
 function render(){
+  $('screen').dataset.phase=slide===0?'intro':slide===total-1?'ending':['clue','story','discuss'][phases[slide-1]];
   $('screen').innerHTML=slide===0?intro():slide===total-1?ending():fact(slide);
   $('progressFill').style.width=(100*(slide+1)/total)+'%';
   $('progress').setAttribute('aria-valuenow',String(slide+1));
@@ -147,8 +148,8 @@ $('screen').addEventListener('click',e=>{
 $('prev').addEventListener('click',()=>go(slide-1));
 $('next').addEventListener('click',()=>go(slide+1));
 $('indexBtn').addEventListener('click',()=>openDialog('indexDialog'));
-$('creditsBtn').addEventListener('click',()=>openDialog('creditDialog'));
-$('printBtn').addEventListener('click',()=>window.print());
+$('creditsBtn').addEventListener('click',()=>{closeDialog('indexDialog');openDialog('creditDialog')});
+$('printBtn').addEventListener('click',()=>{closeDialog('indexDialog');window.print()});
 $('fullBtn').addEventListener('click',()=>{
   if(document.fullscreenElement)document.exitFullscreen();
   else document.documentElement.requestFullscreen?.();
