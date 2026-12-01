@@ -9,10 +9,10 @@ const phases=Array(FACTS.length).fill(0);
 const questionNumbers=Array(FACTS.length).fill(0);
 let closingQuestion=0;
 const endingQuestions=[
-  'What story about a place you know would make a visitor want to go there?',
-  'What do foreigners often misunderstand about your city or country?',
-  'Which tradition from your own life would you most enjoy sharing with a visitor?',
-  'If you were creating a lesson like this about your country, what surprising story would you tell first?'
+  "If you could teleport to one of the places we explored today, which would you choose?",
+  "What is one thing about your part of the world that sounds made up but is actually true?",
+  "If Bolivia had to give you a souvenir based on one of today's stories, what would you choose?",
+  "If you could take me on a mystery tour of a place you know well, where would we end up?"
 ];
 
 const PHOTO_CAPTIONS=[
