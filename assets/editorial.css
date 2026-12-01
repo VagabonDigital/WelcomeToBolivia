@@ -4,7 +4,7 @@
 html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--canvas);color:var(--ink);font-family:'DM Sans',Arial,sans-serif}
 button{font:inherit;cursor:pointer;color:inherit}a{color:inherit}
 button:focus-visible,a:focus-visible{outline:3px solid #e49c53;outline-offset:3px}
-.shell{height:100vh;height:100dvh;min-height:0;display:grid;grid-template-rows:66px minmax(0,1fr) 70px;max-width:1900px;margin:auto;background:var(--canvas)}
+.shell{height:100vh;height:100dvh;min-height:0;display:grid;grid-template-rows:62px minmax(0,1fr) 62px;max-width:1900px;margin:auto;background:var(--canvas)}
 .top{display:flex;align-items:center;gap:18px;padding:0 clamp(20px,3.2vw,58px);border-bottom:1px solid var(--line);background:var(--paper);z-index:2}
 .brand{display:flex;align-items:center;gap:13px;text-decoration:none;white-space:nowrap}
 .brandmark{width:29px;height:29px;display:grid;place-items:center;background:#16352e;color:#f5f0e4;border-radius:50%;font:italic 600 22px 'Playfair Display',Georgia,serif;line-height:1}
@@ -14,7 +14,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #e49c53;outline-offset:3p
 .header-page{font:500 11px 'DM Mono',monospace;color:#7c857a;letter-spacing:.02em;padding-right:19px}
 .utility{border:0;background:transparent;border-radius:2px;padding:11px 13px;color:#3a4d44;font-size:12px;letter-spacing:.01em;font-weight:700;display:flex;align-items:center;gap:8px;white-space:nowrap}
 .utility:hover{background:#e8e9df}.utility .symbol{font-size:15px;font-weight:400}
-.stage{padding:clamp(10px,1.35vw,24px) clamp(12px,2.3vw,42px);min-width:0;min-height:0;overflow:hidden;display:flex}
+.stage{padding:12px clamp(12px,2.1vw,34px);min-width:0;min-height:0;overflow:hidden;display:flex}
 .screen{height:100%;width:100%;min-height:0;min-width:0;margin:auto;display:grid;grid-template-columns:minmax(0,56fr) minmax(0,44fr);overflow:hidden;background:var(--paper);box-shadow:0 17px 52px rgba(25,47,38,.08)}
 .visual{height:100%;min-height:0;position:relative;overflow:hidden;background:#1b332e;isolation:isolate}
 .visual img{height:100%;width:100%;display:block;object-fit:cover;object-position:center center;filter:saturate(.86) contrast(1.04);animation:imageEnter .65s ease both}
@@ -35,17 +35,17 @@ button:focus-visible,a:focus-visible{outline:3px solid #e49c53;outline-offset:3p
 .kicker{display:flex;align-items:center;gap:12px;margin-bottom:clamp(20px,2.5vh,27px);font:600 10px 'DM Mono',monospace;letter-spacing:.17em;text-transform:uppercase;color:var(--accent)}
 .kicker:before{content:"";width:22px;height:1px;background:var(--accent)}
 .display{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:clamp(43px,3.4vw,64px);letter-spacing:-.047em;line-height:1.11;margin:0 0 26px;color:#1b3029}
-.display em{font-weight:500;color:var(--accent);font-style:italic}.display.hero{font-size:clamp(56px,4.75vw,89px);line-height:1.06;margin-bottom:26px}.display.hero em{display:block}
+.display em{font-weight:500;color:var(--accent);font-style:italic}.display.hero{font-size:clamp(54px,4.55vw,82px);line-height:1.06;margin-bottom:20px}.display.hero em{display:block}
 .dek{font-size:clamp(18px,1.35vw,23px);font-weight:500;line-height:1.55;letter-spacing:-.025em;color:#34473f;margin:0 0 18px}
 .lead{font-size:clamp(16px,1.18vw,19px);color:#4b5950;line-height:1.6;max-width:520px;margin:0 0 19px}
 .micro{font:500 11px 'DM Mono',monospace;color:#7e877d;letter-spacing:.02em;line-height:1.6}
-.rule{height:1px;background:var(--line);width:100%;margin:23px 0}
+.rule{height:1px;background:var(--line);width:100%;margin:17px 0}
 .inline-meta{display:flex;align-items:center;gap:12px;font:600 10px 'DM Mono',monospace;letter-spacing:.13em;color:#6d776c;text-transform:uppercase;margin:0 0 24px}
 .inline-meta .sep{width:19px;height:1px;background:#a9afa6}
 .primary{min-height:47px;border:1px solid var(--ink);border-radius:2px;background:var(--ink);color:#f7f5ee;padding:0 21px;display:inline-flex;align-items:center;justify-content:center;gap:22px;font-size:13px;font-weight:700;letter-spacing:.015em;transition:background .16s,transform .16s}
 .primary:hover{background:#335648;transform:translateY(-1px)}
 .text-button{border:none;background:transparent;padding:12px 1px;color:var(--ink);font-size:13px;font-weight:700;display:inline-flex;align-items:center;gap:8px}
-.text-button:hover{color:var(--accent)}.ctas{display:flex;align-items:center;flex-wrap:wrap;gap:22px;margin-top:26px}
+.text-button:hover{color:var(--accent)}.ctas{display:flex;align-items:center;flex-wrap:wrap;gap:22px;margin-top:20px}
 .guide-row{display:flex;gap:13px;align-items:flex-start;font-size:13px;color:#526058;line-height:1.65;margin-top:24px}
 .guide-row .index{color:var(--accent);font:500 12px 'DM Mono',monospace;flex-shrink:0;padding-top:2px}
 .hero-quote{font-size:clamp(17px,1.3vw,21px);line-height:1.6;font-weight:500;color:#41564b;max-width:490px;margin:0}
