@@ -82,6 +82,10 @@ try:
     assert driver.execute_script("return document.documentElement.scrollHeight-innerHeight")<=2, "Story causes outer page scrolling"
     driver.execute_script("document.querySelector('[data-action=discuss]').click()")
     assert driver.execute_script("return phases[0]") == 2,"Discussion mode does not work"
+    assert driver.execute_script("""
+        const entries=Array.from(document.querySelectorAll('#screen .vocab-line li'));
+        return entries.length===FACTS[0].words.length && entries.every((el,i)=>el.textContent.startsWith(FACTS[0].words[i][0]) && (i===0 || el.getBoundingClientRect().top>=entries[i-1].getBoundingClientRect().bottom));
+    """),"Vocabulary entries should appear on separate lines"
     before=driver.execute_script("return questionNumbers[0]")
     driver.execute_script("document.querySelector('[data-action=angle]').click()")
     assert driver.execute_script("return questionNumbers[0]")==before+1,"New question does not work"

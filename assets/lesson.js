@@ -80,7 +80,7 @@ function fact(n){
       '<p class="discuss-question">'+esc(f.q[qIndex%f.q.length])+'</p></div>'+
       '<div class="discuss-block"><div class="discuss-label">A different angle</div>'+
       '<p class="discuss-question">'+esc(f.home[qIndex%f.home.length])+'</p></div>'+
-      '<div class="vocab-line">'+f.words.map(w=>'<b>'+esc(w[0])+'</b> — '+esc(w[1])).join(' &nbsp; · &nbsp; ')+'</div>'+
+      '<ul class="vocab-line">'+f.words.map(w=>'<li><b>'+esc(w[0])+'</b> — '+esc(w[1])+'</li>').join('')+'</ul>'+
       '<div class="ctas">'+button('Another question','angle')+
       button('Back to story','story','text')+'</div>';
   }
