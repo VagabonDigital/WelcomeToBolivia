@@ -10,11 +10,11 @@ const FACTS=[
     "story": "Salar de Uyuni is the largest salt flat on Earth, covering roughly 10,000 square kilometres. In wetter periods, a shallow film of water reflects clouds and mountains so clearly that the horizon almost disappears. The broad, uniform surface has also been useful for checking measurements made by satellites.",
     "extra": "It is both a photographer’s dream and a useful natural laboratory.",
     "q": [
-      "If you had an entire day at Salar de Uyuni, how would you spend it?",
-      "If you could take just one photograph here to remember the experience, what would it show?"
+      "Would you rather watch the sunrise or the stars reflected in this enormous natural mirror?",
+      "If you had an entire day at Salar de Uyuni, how would you spend it?"
     ],
     "home": [
-      "What place have you visited that felt like another planet?",
+      "If you were taking a funny photo here, what illusion would you try to create?",
       "What natural wonder in your country would you take a visitor to, and why?"
     ],
     "words": [
@@ -50,7 +50,7 @@ const FACTS=[
     "extra": "For many of the wrestlers, wearing the pollera in the ring is also a celebration of Aymara identity and a way to challenge stereotypes about Indigenous women.",
     "q": [
       "If you became a professional wrestler, what would your stage name and signature move be?",
-      "Why do you think watching people wrestle in traditional clothing attracts such enthusiastic crowds?"
+      "What song would play as you made your spectacular entrance into the ring?"
     ],
     "home": [
       "What unusual sport or form of entertainment is popular where you live?",
@@ -93,7 +93,7 @@ const FACTS=[
     ],
     "home": [
       "How do people usually get around your city? What would you change about it?",
-      "What is the most memorable journey you have ever taken on public transport?"
+      "Who would you love to share a cable car with for an hour?"
     ],
     "words": [
       [
@@ -169,8 +169,8 @@ const FACTS=[
     "story": "The Titicaca water frog (Telmatobius culeus) is a large, fully aquatic amphibian adapted to life in a cold, oxygen-poor high-altitude lake. Its loose, folded skin increases the area through which it can absorb oxygen underwater.",
     "extra": "This remarkable frog faces serious threats, including pollution and disease.",
     "q": [
-      "If this frog entered a fashion show, how would you describe its outfit to the audience?",
-      "If humans could develop an adaptation to survive in an extreme environment, which environment and adaptation would you choose?"
+      "If this frog entered a fashion show, what would you call its outfit?",
+      "If you could borrow one animal's superpower, what would you choose?"
     ],
     "home": [
       "What is the strangest animal you have ever seen in real life?",
@@ -285,12 +285,12 @@ const FACTS=[
     "story": "The bufeo, or Bolivian river dolphin (Inia boliviensis), lives in freshwater rivers in Bolivia’s Amazon basin. It can show greyish to pink colouration. River rapids and other natural barriers helped isolate these dolphins from related populations downstream.",
     "extra": "Bolivia contains very different ecosystems: high-altitude Andean lakes in the west and tropical lowlands in the east.",
     "q": [
-      "If a pink dolphin appeared beside your boat, how would you describe the encounter to someone who didn't believe you?",
+      "Imagine a pink dolphin swims right up to your boat. What would you do?",
       "What do you think would surprise you most about spending a week exploring the Amazon by river?"
     ],
     "home": [
       "What animal would you love to encounter in the wild, and where would you go to find it?",
-      "What wild animals live near your hometown? Have you ever had a memorable encounter with one?"
+      "If you could spend a day as any aquatic animal, which would you choose?"
     ],
     "words": [
       [
@@ -325,7 +325,7 @@ const FACTS=[
     "extra": "The symbolism is more interesting than the mechanics: why do we treat one cultural convention as universal?",
     "q": [
       "If you were redesigning a public clock to represent your culture, what would make it distinctive?",
-      "When is it worth challenging an established convention, and when is it better to keep things familiar?"
+      "What everyday rule would you reverse just to make life more interesting?"
     ],
     "home": [
       "What feels completely normal to you but might confuse a visitor to your country?",
