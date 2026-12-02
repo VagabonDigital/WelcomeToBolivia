@@ -1,0 +1,45 @@
+name: Prepare high-resolution dolphin photograph
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/upscale-dolphins.yml'
+permissions:
+  contents: write
+concurrency:
+  group: dolphin-photo-upscale
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow
+      - name: Resize original without generative edits
+        run: |
+          python - <<'PY'
+          import io, urllib.request
+          from PIL import Image, ImageFilter
+          req=urllib.request.Request('https://kontikihikes.com/wp-content/uploads/2026/08/pink-dolphin.webp', headers={'User-Agent':'Mozilla/5.0'})
+          with urllib.request.urlopen(req,timeout=45) as response:
+              source=Image.open(io.BytesIO(response.read())).convert('RGB')
+          image=source.resize((2910,1455),Image.Resampling.LANCZOS)
+          image=image.filter(ImageFilter.UnsharpMask(radius=1.2,percent=100,threshold=3))
+          image.save('assets/photos/pink-dolphins-upscaled.png',optimize=True)
+          print('Original:',source.size,'Output:',image.size)
+          PY
+      - name: Store prepared image
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/photos/pink-dolphins-upscaled.png
+          if ! git diff --cached --quiet; then
+            git commit -m 'Store faithful high-resolution dolphin photograph'
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi
