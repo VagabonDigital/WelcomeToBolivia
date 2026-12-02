@@ -462,7 +462,7 @@ const FACTS=[
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF1mw60rJfLdyVyqe3T877kP1VzmtTdVjfGwlFO6iVeFVFTEyGlOALp9OK&s=10",
         "alt": "Carved ancient Andean stone gateway against a mountain sunset",
         "author": "User-selected image · provenance unverified",
-        "position": "50% 65%",
+        "position": "50% 55%",
         "page": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF1mw60rJfLdyVyqe3T877kP1VzmtTdVjfGwlFO6iVeFVFTEyGlOALp9OK&s=10",
         "license": "Reuse rights unverified",
         "fallback": "https://i.natgeofe.com/n/e0cbf6ef-cb1c-457a-9a8a-c41c9738975e/llama-isladelsol-bolivia.jpg",
