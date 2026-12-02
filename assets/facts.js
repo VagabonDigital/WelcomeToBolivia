@@ -341,17 +341,17 @@ const FACTS=[
         "treating people unfairly for someone else’s gain"
       ]
     ],
-    "photo": "User-selected mining landscape",
-    "credit": "Google image thumbnail · location, photographer and reuse rights unverified",
-    "caption": "Mining landscape · location unverified",
+    "photo": "Cerro Rico over Potosí, Bolivia.jpg",
+    "credit": "Jbmurray · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+    "caption": "Cerro Rico overlooking Potosí, Bolivia.",
     "source": "https://whc.unesco.org/en/list/420/",
-    "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSo6Lw9gCZDX5VUiRzmOdWgDcS21q6jhfJdK_3SBy__jTe1JNtQbpmfdM&s=10",
-    "photoPage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSo6Lw9gCZDX5VUiRzmOdWgDcS21q6jhfJdK_3SBy__jTe1JNtQbpmfdM&s=10",
-    "photoFallbackUrl": "assets/photos/potosi.jpg",
+    "photoUrl": "assets/photos/potosi.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Cerro_Rico_over_Potos%C3%AD%2C_Bolivia.jpg",
+    "photoFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Cerro_Rico_over_Potos%C3%AD%2C_Bolivia.jpg",
     "photoFallbackPage": "https://commons.wikimedia.org/wiki/File:Cerro_Rico_over_Potos%C3%AD%2C_Bolivia.jpg",
     "photoFallbackCredit": "Jbmurray · CC BY-SA 4.0",
-    "displayCaption": "Mining landscape · location unverified",
-    "photoFallbackCaption": "Cerro Rico · Potosí"
+    "displayCaption": "Cerro Rico · Potosí, Bolivia",
+    "photoFallbackCaption": "Cerro Rico · Potosí, Bolivia"
   },
   {
     "icon": "🐬",
