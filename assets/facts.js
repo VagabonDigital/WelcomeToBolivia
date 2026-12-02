@@ -10,12 +10,12 @@ const FACTS=[
     "story": "Salar de Uyuni is the largest salt flat on Earth, covering roughly 10,000 square kilometres. In wetter periods, a shallow film of water reflects clouds and mountains so clearly that the horizon almost disappears. The broad, uniform surface has also been useful for checking measurements made by satellites.",
     "extra": "It is both a photographer’s dream and a useful natural laboratory.",
     "q": [
-      "Would you rather watch the sunrise or the stars reflected in this enormous natural mirror?",
-      "If you could spend a night anywhere in nature, where would you go?"
+      "If you had an entire day at Salar de Uyuni, how would you spend it?",
+      "If you could take just one photograph here to remember the experience, what would it show?"
     ],
     "home": [
-      "If you were taking a funny photo here, what illusion would you try to create?",
-      "What place have you visited that felt like another planet?"
+      "What place have you visited that felt like another planet?",
+      "What natural wonder in your country would you take a visitor to, and why?"
     ],
     "words": [
       [
@@ -49,12 +49,12 @@ const FACTS=[
     "story": "In El Alto, high above La Paz, Indigenous women known as cholitas became stars of professional wrestling in the early 2000s. They leap from the ropes, perform dramatic throws and entertain cheering crowds while wearing traditional layered skirts called polleras. The matches combine choreographed theatre with real athletic skill.",
     "extra": "For many of the wrestlers, wearing the pollera in the ring is also a celebration of Aymara identity and a way to challenge stereotypes about Indigenous women.",
     "q": [
-      "If you became a professional wrestler, what would your stage name be?",
-      "What song would play as you made your spectacular entrance into the ring?"
+      "If you became a professional wrestler, what would your stage name and signature move be?",
+      "Why do you think watching people wrestle in traditional clothing attracts such enthusiastic crowds?"
     ],
     "home": [
-      "Which famous person would you love to see in a wrestling match?",
-      "If you could invent a wild new sport that people would actually pay to watch, what would it be?"
+      "What unusual sport or form of entertainment is popular where you live?",
+      "If you could turn a tradition from your country into a live show, what would the audience see?"
     ],
     "words": [
       [
@@ -89,11 +89,11 @@ const FACTS=[
     "extra": "The cabins offer a spectacular view of the city and the Andes — without needing to be a tourist.",
     "q": [
       "If you could build a cable car from your front door to anywhere in your city, where would it go?",
-      "Would you rather travel to work by cable car, boat or hot-air balloon?"
+      "What would you enjoy about commuting by cable car, and what might you miss about travelling at street level?"
     ],
     "home": [
-      "Who would you love to share a cable car with for an hour?",
-      "If you could design your own cable car cabin, what would it look like inside?"
+      "How do people usually get around your city? What would you change about it?",
+      "What is the most memorable journey you have ever taken on public transport?"
     ],
     "words": [
       [
@@ -131,11 +131,11 @@ const FACTS=[
     "extra": "It is a spectacular example of how geology can completely change the orientation of a landscape.",
     "q": [
       "If you found a giant dinosaur footprint in your garden, what would you do first?",
-      "Would you rather discover a new dinosaur species or a lost ancient city? Why?"
+      "Would you rather discover a new dinosaur species or a lost ancient city? What would you hope to learn?"
     ],
     "home": [
-      "If you could safely watch one dinosaur in real life, which would you choose?",
-      "Imagine someone finds your footprints in 68 million years. Where would you want them to lead?"
+      "What prehistoric animal would you most like to see alive, and why?",
+      "What traces of the past can people discover near where you grew up?"
     ],
     "words": [
       [
@@ -169,12 +169,12 @@ const FACTS=[
     "story": "The Titicaca water frog (Telmatobius culeus) is a large, fully aquatic amphibian adapted to life in a cold, oxygen-poor high-altitude lake. Its loose, folded skin increases the area through which it can absorb oxygen underwater.",
     "extra": "This remarkable frog faces serious threats, including pollution and disease.",
     "q": [
-      "If this frog entered a fashion show, what would you call its outfit?",
-      "If you could borrow one animal's superpower, what would you choose?"
+      "If this frog entered a fashion show, how would you describe its outfit to the audience?",
+      "If humans could develop an adaptation to survive in an extreme environment, which environment and adaptation would you choose?"
     ],
     "home": [
-      "What is the weirdest animal you have ever seen in real life?",
-      "Imagine discovering an animal nobody has seen before. What would you name it?"
+      "What is the strangest animal you have ever seen in real life?",
+      "What animal from your country would surprise a foreign visitor?"
     ],
     "words": [
       [
@@ -208,12 +208,12 @@ const FACTS=[
     "story": "Bolivia had more than 400 km of Pacific coastline before Chile occupied its port of Antofagasta in 1879 during the War of the Pacific. Chile retained the territory after an 1884 truce, and a 1904 treaty established the border. Today, landlocked Bolivia still has a navy operating on Lake Titicaca and inland waterways.",
     "extra": "Every 23 March, Bolivia commemorates Día del Mar (Day of the Sea). The issue is still emotionally significant to many Bolivians.",
     "q": [
-      "Imagine you could sail anywhere on Lake Titicaca. Who would you take with you?",
-      "Would you rather captain a ship, fly a plane or drive a train? Why?"
+      "If your country lost access to the sea, what do you think people would miss most?",
+      "If you were responsible for a navy in a landlocked country, what useful jobs would you give it?"
     ],
     "home": [
-      "What is the strangest thing a country could have that you would never expect?",
-      "If you could magically add one natural feature to your city, what would you choose?"
+      "How does the geography of your country affect everyday life?",
+      "If you could add one natural feature to your hometown, what would it be and how would it change the place?"
     ],
     "words": [
       [
@@ -246,12 +246,12 @@ const FACTS=[
     "story": "La Paz launched its Cebras Educadores Urbanos programme in 2001. Young educators dressed as zebras help people cross roads, encourage drivers to respect crossings, and promote kindness and civic responsibility. The zebra stripes are a joke with a purpose.",
     "extra": "It turns public education into street theatre — a surprisingly human response to an ordinary transport problem.",
     "q": [
-      "If a giant zebra stopped you at a crossing, how would you react?",
-      "What funny costume would you choose to teach people an important lesson?"
+      "Would a giant friendly zebra persuade you to follow a rule more effectively than a police officer? Why or why not?",
+      "What other everyday problem could be solved using humour instead of warnings or fines?"
     ],
     "home": [
       "What animal mascot would be perfect for your city, and what would its job be?",
-      "If you could make one annoying daily chore into a game, how would it work?"
+      "What public behaviour in your city would you improve, and how would you encourage people to change?"
     ],
     "words": [
       [
@@ -285,12 +285,12 @@ const FACTS=[
     "story": "The bufeo, or Bolivian river dolphin (Inia boliviensis), lives in freshwater rivers in Bolivia’s Amazon basin. It can show greyish to pink colouration. River rapids and other natural barriers helped isolate these dolphins from related populations downstream.",
     "extra": "Bolivia contains very different ecosystems: high-altitude Andean lakes in the west and tropical lowlands in the east.",
     "q": [
-      "Imagine a pink dolphin swims right up to your boat. What would you do?",
-      "Would you rather explore the Amazon by boat, fly over the Andes or dive beneath Lake Titicaca?"
+      "If a pink dolphin appeared beside your boat, how would you describe the encounter to someone who didn't believe you?",
+      "What do you think would surprise you most about spending a week exploring the Amazon by river?"
     ],
     "home": [
-      "What animal would you love to encounter in the wild?",
-      "If you could spend a day as any aquatic animal, which would you choose?"
+      "What animal would you love to encounter in the wild, and where would you go to find it?",
+      "What wild animals live near your hometown? Have you ever had a memorable encounter with one?"
     ],
     "words": [
       [
@@ -324,12 +324,12 @@ const FACTS=[
     "story": "In 2014, the clock on Bolivia’s Legislative Palace was changed so its numerals and hands ran anticlockwise. Known as the Clock of the South, it symbolised a challenge to Northern Hemisphere conventions and recognised southern and Andean perspectives. On 6 November 2025, it returned to the conventional clockwise direction.",
     "extra": "The symbolism is more interesting than the mechanics: why do we treat one cultural convention as universal?",
     "q": [
-      "Imagine you wake up and every clock in the world runs backwards. How would your morning go?",
-      "What everyday rule would you reverse just to make life more interesting?"
+      "If you were redesigning a public clock to represent your culture, what would make it distinctive?",
+      "When is it worth challenging an established convention, and when is it better to keep things familiar?"
     ],
     "home": [
-      "What feels completely normal to you but might confuse a visitor?",
-      "If you could invent a new hour of the day, what would you call it and how would you spend it?"
+      "What feels completely normal to you but might confuse a visitor to your country?",
+      "What everyday custom from another culture have you adopted or would you like to try?"
     ],
     "words": [
       [
@@ -364,11 +364,11 @@ const FACTS=[
     "extra": "The entrance to the Kalasasaya Temple frames the Ponce monolith, one of Tiwanaku’s striking stone sculptures.",
     "q": [
       "If you could spend a day in Tiwanaku when it was a living city, what would you want to discover?",
-      "If only one object from our time survived for a thousand years, what would you want it to be?"
+      "If only one object from our time survived for a thousand years, what would you choose to represent our civilisation?"
     ],
     "home": [
-      "What modern invention would you take back in time to amaze the people of Tiwanaku?",
-      "If you discovered a secret room in an ancient ruin, what would you hope to find inside?"
+      "What ancient civilisation, monument or historical mystery from your country fascinates you?",
+      "If you could show the people of Tiwanaku one invention from your daily life, what would it be and how would you explain it?"
     ],
     "words": [
       [
@@ -466,12 +466,12 @@ const FACTS=[
     "story": "Cerro Rico, overlooking Potosí, supplied enormous amounts of silver to colonial Spain. By the 16th century, Potosí had become a major mining and industrial centre. The silver influenced global trade — but the wealth also depended in part on brutal systems of forced Indigenous labour.",
     "extra": "The story is about technological ambition, enormous wealth and the people who paid the human cost.",
     "q": [
-      "If you could safely visit Potosí five hundred years ago for one afternoon, what would you want to see?",
-      "Imagine a mountain made of something other than silver. What would you love it to contain?"
+      "If you could safely visit Potosí five hundred years ago for one afternoon, whose life would you most want to understand?",
+      "Imagine a valuable resource is discovered beneath your town. How might it change life for the people who live there?"
     ],
     "home": [
-      "If you could bring one object from the past into the present, what would it be?",
-      "What ordinary object today might have seemed like an incredible treasure five hundred years ago?"
+      "What resource, industry or invention has shaped the history of your country?",
+      "What ordinary object today might have seemed like an incredible treasure five hundred years ago, and why?"
     ],
     "words": [
       [
