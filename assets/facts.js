@@ -386,11 +386,11 @@ const FACTS=[
     "source": "https://bolivia.conservation.org/concursos/especies-amenazadas/delfin-boliviano-de-rio",
     "photoUrl": "assets/photos/pink-dolphins-upscaled.png",
     "photoPage": "https://kontikihikes.com/wp-content/uploads/2026/08/pink-dolphin.webp",
-    "photoFallbackUrl": "https://kontikihikes.com/wp-content/uploads/2026/08/pink-dolphin.webp",
-    "photoFallbackPage": "https://kontikihikes.com/wp-content/uploads/2026/08/pink-dolphin.webp",
-    "photoFallbackCredit": "Kontiki Hikes · original photographer and location unverified",
+    "photoFallbackUrl": "assets/photos/dolphin.jpg",
+    "photoFallbackPage": "https://commons.wikimedia.org/wiki/File:Inia_geoffrensis_boliviensis_9274062.jpg",
+    "photoFallbackCredit": "Ramon and Suzanne Vargas · CC BY-SA 4.0",
     "displayCaption": "Pink river dolphins · Amazon Basin",
-    "photoFallbackCaption": "Pink river dolphins · Amazon Basin"
+    "photoFallbackCaption": "Bolivian river dolphin · Amazon Basin"
   },
   {
     "icon": "🕰️",

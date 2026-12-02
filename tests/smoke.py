@@ -120,6 +120,8 @@ try:
             continue
         wait.until(lambda d:d.execute_script("return document.querySelector('.visual img').complete"))
         natural=driver.execute_script("return document.querySelector('.visual img').naturalWidth")
+        if expected_order[i-1]=="Pink dolphins in a landlocked country":
+            assert driver.execute_script("return document.querySelector('.visual img').naturalWidth===2910 && document.querySelector('.visual img').naturalHeight===1455 && !document.querySelector('.visual img').dataset.fallbackAttempted"), "Remastered dolphin image must load at 2910 × 1455 without fallback"
         assert driver.execute_script("return document.querySelector('.panel .display').textContent")==expected_order[i-1], "Wrong story rendered"
         assert driver.execute_script("""
             const f=FACTS[slide-1], im=document.querySelector('.visual img');
