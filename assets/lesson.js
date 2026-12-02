@@ -43,7 +43,7 @@ function chapterLabel(n,f,which){
   return '<div class="kicker">'+String(n).padStart(2,'0')+' / '+FACTS.length+' &nbsp; · &nbsp; '+esc(which || f.tag)+'</div>';
 }
 function mosaic(f,print=false){
-  return '<div class="culture-mosaic">'+f.themes.map(x=>'<figure class="culture-tile"><img src="'+esc(x.url)+'" data-culture-fallback="'+esc(x.fallback)+'" alt="'+esc(x.alt)+'" style="object-position:'+esc(x.position)+'" loading="eager"><figcaption>'+esc(x.alt)+'</figcaption></figure>').join('')+'</div>';
+  return '<div class="culture-mosaic">'+f.themes.map(x=>'<figure class="culture-tile"><img src="'+esc(x.url)+'" data-culture-fallback="'+esc(x.fallback)+'" data-culture-fallback-alt="'+esc(x.fallbackAlt||x.alt)+'" data-culture-fallback-position="'+esc(x.fallbackPosition||x.position)+'" alt="'+esc(x.alt)+'" style="object-position:'+esc(x.position)+'" loading="eager"><figcaption>'+esc(x.alt)+'</figcaption></figure>').join('')+'</div>';
 }
 function cultureContent(f){
   return '<h1 class="display">The living <em>Andes.</em></h1><p class="culture-intro">'+esc(f.intro)+'</p><div class="culture-topics">'+f.themes.map(x=>'<div class="culture-topic"><h2>'+esc(x.title)+'</h2><p>'+esc(x.body)+'</p></div>').join('')+'</div><p class="culture-question">'+esc(f.question)+'</p>';
@@ -53,7 +53,7 @@ function culture(f){
 }
 function bindCultureImages(root){
   root.querySelectorAll('img[data-culture-fallback]').forEach(img=>{
-    const onError=()=>{if(!img.dataset.tried){img.dataset.tried='1';img.src=img.dataset.cultureFallback;}else{img.hidden=true;img.parentElement.classList.add('unavailable');}};
+    const onError=()=>{if(!img.dataset.tried){img.dataset.tried='1';img.alt=img.dataset.cultureFallbackAlt;img.style.objectPosition=img.dataset.cultureFallbackPosition;img.parentElement.querySelector('figcaption').textContent=img.alt;img.src=img.dataset.cultureFallback;}else{img.hidden=true;img.parentElement.classList.add('unavailable');}};
     img.addEventListener('error',onError);
     if(img.complete&&!img.naturalWidth)onError();
   });
