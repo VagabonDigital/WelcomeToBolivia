@@ -276,6 +276,84 @@ const FACTS=[
     "photoFallbackCaption": "Cebrita traffic educator · La Paz"
   },
   {
+    "icon": "🗿",
+    "tag": "TIWANAKU / ANCIENT WORLD",
+    "place": "NEAR LAKE TITICACA",
+    "title": "The civilisation before the Incas",
+    "hook": "Imagine this stone gateway could talk. How old do you think it is?",
+    "tease": "The Incas were not the beginning of Andean civilisation.",
+    "story": "Tiwanaku was the centre of a powerful pre-Inca society near Lake Titicaca. Its influence flourished especially around AD 500–900. Monumental stone architecture, ceremonial sites and ingenious farming systems reveal a sophisticated civilisation centuries before the Inca expansion.",
+    "extra": "The entrance to the Kalasasaya Temple frames the Ponce monolith, one of Tiwanaku’s striking stone sculptures.",
+    "q": [
+      "If you could spend a day in Tiwanaku when it was a living city, what would you want to discover?",
+      "If only one object from our time survived for a thousand years, what would you choose to represent our civilisation?"
+    ],
+    "home": [
+      "What ancient civilisation, monument or historical mystery from your country fascinates you?",
+      "If you could show the people of Tiwanaku one invention from your daily life, what would it be and how would you explain it?"
+    ],
+    "words": [
+      [
+        "civilisation",
+        "a complex society with institutions, settlements and culture"
+      ],
+      [
+        "monumental",
+        "very large, impressive or historically important"
+      ]
+    ],
+    "photo": "Kalasasaya Temple, Tiwanaku",
+    "credit": "GetYourGuide · photographer unverified",
+    "caption": "Kalasasaya Temple entrance viewed from the Semi-Subterranean Temple at Tiwanaku, Bolivia.",
+    "source": "https://whc.unesco.org/en/list/567/",
+    "photoUrl": "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cwidth=400%2Cheight=265%2Cdpr=2/tour_img/7561d6192d11c66bec527001a10ab4fdc04989ed14947bcdb44f6bfb88f850ad.jpg",
+    "photoPage": "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cwidth=400%2Cheight=265%2Cdpr=2/tour_img/7561d6192d11c66bec527001a10ab4fdc04989ed14947bcdb44f6bfb88f850ad.jpg",
+    "photoFallbackUrl": "assets/photos/tiwanaku.jpg",
+    "photoFallbackPage": "https://commons.wikimedia.org/wiki/File:Puerta_del_Sol%2C_Tiwanaku.jpg",
+    "photoFallbackCredit": "Fabricio Nina · CC BY 4.0",
+    "photoFallbackCaption": "Gate of the Sun · Tiwanaku, Bolivia",
+    "displayCaption": "Kalasasaya Temple · Tiwanaku, Bolivia"
+  },
+  {
+    "icon": "⛰️",
+    "tag": "POTOSÍ / HISTORY",
+    "place": "CERRO RICO, POTOSÍ",
+    "title": "The mountain that changed global history",
+    "hook": "What could be hidden inside a mountain that would make it famous around the world?",
+    "tease": "This one played a huge role in world trade.",
+    "story": "Cerro Rico, overlooking Potosí, supplied enormous amounts of silver to colonial Spain. By the 16th century, Potosí had become a major mining and industrial centre. The silver influenced global trade — but the wealth also depended in part on brutal systems of forced Indigenous labour.",
+    "extra": "The story is about technological ambition, enormous wealth and the people who paid the human cost.",
+    "q": [
+      "If you could safely visit Potosí five hundred years ago for one afternoon, whose life would you most want to understand?",
+      "Imagine a valuable resource is discovered beneath your town. How might it change life for the people who live there?"
+    ],
+    "home": [
+      "What resource, industry or invention has shaped the history of your country?",
+      "What ordinary object today might have seemed like an incredible treasure five hundred years ago, and why?"
+    ],
+    "words": [
+      [
+        "prosperity",
+        "wealth and economic success"
+      ],
+      [
+        "exploitation",
+        "treating people unfairly for someone else’s gain"
+      ]
+    ],
+    "photo": "User-selected mining landscape",
+    "credit": "Google image thumbnail · location, photographer and reuse rights unverified",
+    "caption": "Mining landscape · location unverified",
+    "source": "https://whc.unesco.org/en/list/420/",
+    "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSo6Lw9gCZDX5VUiRzmOdWgDcS21q6jhfJdK_3SBy__jTe1JNtQbpmfdM&s=10",
+    "photoPage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSo6Lw9gCZDX5VUiRzmOdWgDcS21q6jhfJdK_3SBy__jTe1JNtQbpmfdM&s=10",
+    "photoFallbackUrl": "assets/photos/potosi.jpg",
+    "photoFallbackPage": "https://commons.wikimedia.org/wiki/File:Cerro_Rico_over_Potos%C3%AD%2C_Bolivia.jpg",
+    "photoFallbackCredit": "Jbmurray · CC BY-SA 4.0",
+    "displayCaption": "Mining landscape · location unverified",
+    "photoFallbackCaption": "Cerro Rico · Potosí"
+  },
+  {
     "icon": "🐬",
     "tag": "BENI / AMAZON",
     "place": "BOLIVIAN AMAZON BASIN",
@@ -354,45 +432,6 @@ const FACTS=[
     "photoFallbackCaption": "Backwards clock · La Paz"
   },
   {
-    "icon": "🗿",
-    "tag": "TIWANAKU / ANCIENT WORLD",
-    "place": "NEAR LAKE TITICACA",
-    "title": "The civilisation before the Incas",
-    "hook": "Imagine this stone gateway could talk. How old do you think it is?",
-    "tease": "The Incas were not the beginning of Andean civilisation.",
-    "story": "Tiwanaku was the centre of a powerful pre-Inca society near Lake Titicaca. Its influence flourished especially around AD 500–900. Monumental stone architecture, ceremonial sites and ingenious farming systems reveal a sophisticated civilisation centuries before the Inca expansion.",
-    "extra": "The entrance to the Kalasasaya Temple frames the Ponce monolith, one of Tiwanaku’s striking stone sculptures.",
-    "q": [
-      "If you could spend a day in Tiwanaku when it was a living city, what would you want to discover?",
-      "If only one object from our time survived for a thousand years, what would you choose to represent our civilisation?"
-    ],
-    "home": [
-      "What ancient civilisation, monument or historical mystery from your country fascinates you?",
-      "If you could show the people of Tiwanaku one invention from your daily life, what would it be and how would you explain it?"
-    ],
-    "words": [
-      [
-        "civilisation",
-        "a complex society with institutions, settlements and culture"
-      ],
-      [
-        "monumental",
-        "very large, impressive or historically important"
-      ]
-    ],
-    "photo": "Kalasasaya Temple, Tiwanaku",
-    "credit": "GetYourGuide · photographer unverified",
-    "caption": "Kalasasaya Temple entrance viewed from the Semi-Subterranean Temple at Tiwanaku, Bolivia.",
-    "source": "https://whc.unesco.org/en/list/567/",
-    "photoUrl": "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cwidth=400%2Cheight=265%2Cdpr=2/tour_img/7561d6192d11c66bec527001a10ab4fdc04989ed14947bcdb44f6bfb88f850ad.jpg",
-    "photoPage": "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cwidth=400%2Cheight=265%2Cdpr=2/tour_img/7561d6192d11c66bec527001a10ab4fdc04989ed14947bcdb44f6bfb88f850ad.jpg",
-    "photoFallbackUrl": "assets/photos/tiwanaku.jpg",
-    "photoFallbackPage": "https://commons.wikimedia.org/wiki/File:Puerta_del_Sol%2C_Tiwanaku.jpg",
-    "photoFallbackCredit": "Fabricio Nina · CC BY 4.0",
-    "photoFallbackCaption": "Gate of the Sun · Tiwanaku, Bolivia",
-    "displayCaption": "Kalasasaya Temple · Tiwanaku, Bolivia"
-  },
-  {
     "title": "The living Andes.",
     "feature": true,
     "tag": "CULTURE / HERITAGE",
@@ -455,45 +494,6 @@ const FACTS=[
       "https://whc.unesco.org/en/statesparties/bo",
       "https://www.unesco.org/en/countries/bo/lists-and-nominations"
     ]
-  },
-  {
-    "icon": "⛰️",
-    "tag": "POTOSÍ / HISTORY",
-    "place": "CERRO RICO, POTOSÍ",
-    "title": "The mountain that changed global history",
-    "hook": "What could be hidden inside a mountain that would make it famous around the world?",
-    "tease": "This one played a huge role in world trade.",
-    "story": "Cerro Rico, overlooking Potosí, supplied enormous amounts of silver to colonial Spain. By the 16th century, Potosí had become a major mining and industrial centre. The silver influenced global trade — but the wealth also depended in part on brutal systems of forced Indigenous labour.",
-    "extra": "The story is about technological ambition, enormous wealth and the people who paid the human cost.",
-    "q": [
-      "If you could safely visit Potosí five hundred years ago for one afternoon, whose life would you most want to understand?",
-      "Imagine a valuable resource is discovered beneath your town. How might it change life for the people who live there?"
-    ],
-    "home": [
-      "What resource, industry or invention has shaped the history of your country?",
-      "What ordinary object today might have seemed like an incredible treasure five hundred years ago, and why?"
-    ],
-    "words": [
-      [
-        "prosperity",
-        "wealth and economic success"
-      ],
-      [
-        "exploitation",
-        "treating people unfairly for someone else’s gain"
-      ]
-    ],
-    "photo": "User-selected mining landscape",
-    "credit": "Google image thumbnail · location, photographer and reuse rights unverified",
-    "caption": "Mining landscape · location unverified",
-    "source": "https://whc.unesco.org/en/list/420/",
-    "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSo6Lw9gCZDX5VUiRzmOdWgDcS21q6jhfJdK_3SBy__jTe1JNtQbpmfdM&s=10",
-    "photoPage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSo6Lw9gCZDX5VUiRzmOdWgDcS21q6jhfJdK_3SBy__jTe1JNtQbpmfdM&s=10",
-    "photoFallbackUrl": "assets/photos/potosi.jpg",
-    "photoFallbackPage": "https://commons.wikimedia.org/wiki/File:Cerro_Rico_over_Potos%C3%AD%2C_Bolivia.jpg",
-    "photoFallbackCredit": "Jbmurray · CC BY-SA 4.0",
-    "displayCaption": "Mining landscape · location unverified",
-    "photoFallbackCaption": "Cerro Rico · Potosí"
   }
 ];
 const COVER={

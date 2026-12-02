@@ -96,7 +96,7 @@ try:
     photo_fails=[]
     fact_count=driver.execute_script("return FACTS.length")
     assert fact_count==12, "Expected twelve chapters"
-    expected_order=["The place where you walk through the sky","The flying cholitas","The city that commutes through the clouds","The vertical dinosaur highway","The frog wearing a baggy suit","The navy with no ocean","The zebra crossing… with actual zebras","Pink dolphins in a landlocked country","The clock that went backwards","The civilisation before the Incas","The living Andes.","The mountain that changed global history"]
+    expected_order=["The place where you walk through the sky","The flying cholitas","The city that commutes through the clouds","The vertical dinosaur highway","The frog wearing a baggy suit","The navy with no ocean","The zebra crossing… with actual zebras","The civilisation before the Incas","The mountain that changed global history","Pink dolphins in a landlocked country","The clock that went backwards","The living Andes."]
     assert driver.execute_script("return FACTS.map(f=>f.title)")==expected_order,"Story order changed"
     assert driver.execute_script("return Array.from(document.querySelectorAll('#chaptersList [data-slide]')).slice(1,-1).map(b=>b.textContent.trim().replace(/^\\d+\\s*/,''))")==expected_order,"Chapter menu out of order"
     assert driver.execute_script("return Array.from(document.querySelectorAll('#onlyPrint .printpage h1')).slice(1).map(h=>h.textContent)")==expected_order,"Print order incorrect"
