@@ -419,12 +419,12 @@ const FACTS=[
         "moving in the opposite direction from clock hands"
       ]
     ],
-    "photo": "Palacio Quemado y Plaza Murillo (2).JPG",
-    "credit": "José Porras (Elemaki) · CC BY 3.0 · https://creativecommons.org/licenses/by/3.0/",
-    "caption": "Legislative Palace and Plaza Murillo, La Paz (2007; before the clock was reversed).",
+    "photo": "Legislative Palace and pigeons in Plaza Murillo",
+    "credit": "Bloomberg image CDN · photographer attribution and reuse rights unverified",
+    "caption": "Legislative Palace and pigeons in Plaza Murillo, La Paz.",
     "source": "https://www.unitel.bo/",
-    "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Palacio_Quemado_y_Plaza_Murillo_%282%29.JPG",
-    "photoPage": "https://commons.wikimedia.org/wiki/File:Palacio_Quemado_y_Plaza_Murillo_(2).JPG",
+    "photoUrl": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iQM1AtU9u8kY/v1/-1x-1.webp",
+    "photoPage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iQM1AtU9u8kY/v1/-1x-1.webp",
     "photoFallbackUrl": "assets/photos/clock.jpg",
     "photoFallbackPage": "https://commons.wikimedia.org/wiki/File:Reloj_con_n%C3%BAmeros_en_orden_antihorario_del_Palacio_de_gobierno.jpg",
     "photoFallbackCredit": "Camila Villarroel Montaño · CC BY-SA 4.0",
